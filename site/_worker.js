@@ -1,6 +1,6 @@
 // Only /admin and /admin/* invoke this function. No credentials in static files.
 const headers = { 'cache-control': 'private, no-store', 'x-frame-options': 'DENY',
-  'referrer-policy': 'no-referrer', 'x-content-type-options': 'nosniff' }
+  'referrer-policy': 'same-origin', 'x-content-type-options': 'nosniff' }
 const reply = (text, status) => new Response(text, {status, headers})
 const encoder = new TextEncoder()
 const cookie = '__Host-heartaccess'
@@ -60,6 +60,7 @@ export default {
     const url = new URL(request.url)
     if (!/^\/admin(?:\/|$)/.test(url.pathname)) return env.ASSETS.fetch(request)
     if (url.origin !== 'https://heartaccess.org') return reply('Unavailable',404)
+    if (request.method === 'GET' && url.pathname === '/admin/') return Response.redirect(url.origin+'/admin',302)
     let user
     try { user = await authenticate(request,env,url.pathname) }
     catch { return reply('Admin access unavailable.',503) }
