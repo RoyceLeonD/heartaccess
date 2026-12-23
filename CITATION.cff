@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite HeartAccess and identify the release, geographic level and analysis layer you used."
+title: "HeartAccess: U.S. driving access to adult congenital heart care"
+authors:
+  - family-names: "DSouza"
+    given-names: "Royce"
+    website: "https://github.com/RoyceLeonD"
+version: "2026.12.23"
+date-released: 2026-12-23
+url: "https://github.com/RoyceLeonD/heartaccess"
+repository-code: "https://github.com/RoyceLeonD/heartaccess"
+abstract: "Independent U.S. analysis of modeled travel to ACHA-listed sites and individually accredited centers. The study reports residential parcel summaries, equal-area estimates for ZIP areas without parcel data, and a separate Census housing comparison."
+keywords:
+  - congenital heart disease
+  - accessibility
+  - travel time
+  - geographic information systems
