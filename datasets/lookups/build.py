@@ -90,7 +90,7 @@ def assemble(version, root):
         write_csv(data/'zip_areas.csv',ordered)
         print(basis, len(records), 'state/ZIP rows')
     publish(root, meta, version)
-    for name in ('_worker.js', '_routes.json', 'admin-tools.js'):
+    for name in ('_worker.js', '_routes.json', 'admin-tools.js', 'dx-review.js'):
         shutil.copyfile(ROOT/'site'/name, root/name)
     outputs = [p for p in root.rglob('*') if p.is_file()]
     check(all(p.stat().st_size < 25*1024*1024 for p in outputs),'Oversized web file')

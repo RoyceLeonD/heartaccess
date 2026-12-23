@@ -71,6 +71,7 @@ export default {
       return new Response((await page.text()).replace('</body>', '<script type="module" src="/admin-tools.js"></script></body>'),
         {headers:{...headers,'content-type':'text/html; charset=utf-8'}})
     }
+    if (url.pathname === '/admin/threads') return threads(request,env.REVIEW_THREADS,user)
     if (url.pathname !== '/admin/feedback' || request.method !== 'POST') return reply('Not found',404)
     if (request.headers.get('origin') !== url.origin ||
         !request.headers.get('content-type')?.startsWith('application/json')) return reply('Forbidden',403)
@@ -78,7 +79,7 @@ export default {
     if (Number(request.headers.get('content-length') || Infinity) > 16384) return reply('Report too large',413)
     const data = await request.json().catch(()=>null)
     if (typeof data?.note !== 'string' || !data.note.trim() || data.note.length > 2000 ||
-        typeof data.target !== 'string' || !/^[a-zA-Z][\w-]{0,79}$/.test(data.target)) return reply('Invalid report',400)
+        typeof data.target !== 'string' || !validTargets(data.target)) return reply('Invalid report',400)
     const receipt=crypto.randomUUID()
     const submitted=new Date().toISOString()
     const entry={receipt,submitted,reviewer:user,target:data.target,note:data.note.trim()}
@@ -87,4 +88,43 @@ export default {
       return Response.json({receipt},{status:201,headers})
     }catch{return reply('Could not confirm submission.',503)}
   },
+}
+
+// dxStudio review adapter
+function validTargets(value){
+  return typeof value==='string' && value.split(',').length<=8 &&
+    value.split(',').every(id=>/^[a-zA-Z][\w-]{0,79}$/.test(id))
+}
+// Mount behind the host's session and origin checks. Use one database per site.
+async function threads(request,db,user) {
+  const headers={'cache-control':'private, no-store'}
+  const respond=(data,status=200)=>Response.json(data,{headers,status})
+  if(!user)return respond(null,401)
+  if(!db)return respond(null,503)
+  try{
+    if(request.method==='GET'){
+      const {results}=await db.prepare(`WITH recent AS (
+        SELECT coalesce(parent,receipt) AS id FROM comments
+        GROUP BY id ORDER BY max(submitted) DESC LIMIT 30
+      ) SELECT * FROM comments WHERE coalesce(parent,receipt) IN (SELECT id FROM recent)
+        ORDER BY submitted, rowid`).all()
+      return respond({comments:results})
+    }
+    if(request.method!=='POST')return respond(null,405)
+    if(request.headers.get('origin')!==new URL(request.url).origin ||
+       !request.headers.get('content-type')?.startsWith('application/json'))return respond(null,403)
+    if(Number(request.headers.get('content-length')||Infinity)>16384)return respond(null,413)
+    const data=await request.json().catch(()=>null)
+    if(typeof data?.note!=='string'||!data.note.trim()||data.note.length>2000)return respond(null,400)
+    const {parent=null,target}=data
+    if(parent!==null){
+      if(typeof parent!=='string'||!/^[a-f0-9-]{36}$/.test(parent))return respond(null,400)
+    }else if(typeof target!=='string'||!validTargets(target))return respond(null,400)
+    const receipt=crypto.randomUUID(), time=new Date().toISOString()
+    const result=await db.prepare(`INSERT INTO comments(receipt,submitted,reviewer,note,parent,target)
+      SELECT ?,?,?,?,NULL,? WHERE ? IS NULL
+      UNION ALL SELECT ?,?,?,?,receipt,target FROM comments WHERE receipt=? AND parent IS NULL`)
+      .bind(receipt,time,user,data.note.trim(),parent?null:target,parent,receipt,time,user,data.note.trim(),parent).run()
+    return result.meta.changes===1?respond({receipt},201):respond(null,404)
+  }catch{return respond(null,503)}
 }

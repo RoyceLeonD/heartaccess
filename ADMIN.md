@@ -35,3 +35,17 @@ Reviewers submit general or element-specific comments. The private entry
 contains the note, control ID, username, time, and a receipt UUID. Only the
 receipt is returned. No browser or server connection to any tracker is needed.
 Comments remain in the namespace until the owner removes them.
+
+## Embedded reviews
+
+Bind a dedicated D1 database as REVIEW_THREADS and apply scripts/threads.sql.
+The toolbar loads only on the authenticated atlas. Mark Up selects up to
+eight objects. Open Comment to inspect IDs and remove selections. Private
+to owner writes only to KV. All reviewers starts a shared thread in D1.
+Feedback shows the latest 30 active threads. Select a target to locate it,
+or Reply to continue the discussion. Existing private entries stay in KV.
+
+The review adapter maps state codes, state-specific five-digit ZIP areas,
+clinic IDs and corresponding table rows to stable keys after each redraw.
+Examples include state-CO, zip-CO-80202 and clinic-CO-7397. The map position,
+search text, location and page contents are never included automatically.
