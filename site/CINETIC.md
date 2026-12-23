@@ -1,6 +1,6 @@
 # How the atlas explains a result
 
-Open **How it works** for the current place, or use an information button to start at the relevant step. The guide keeps the area, layer, destination and measure in view. Switch between Guide, Sources, Methods, Examples and Export within the same dialog. Closing the explanation leaves the selected area intact.
+Open **How Tos** for guided examples in **Guide**, or switch to **Methodology**, **Exports** or **Cite** in the same dialog. Each guided example restores the previous view on exit. Open **Trace the data** for the selected place or an information button for the relevant step. **Sources for this view** links the result to its evidence. Closing the explanation leaves the selected area intact.
 
 ## Motion and accessibility
 
@@ -12,5 +12,5 @@ A local 60 fps SVG timing study used the [Cinetic pace checker](https://github.c
 
 ## Verification
 
-Run `node --test tests/guide.test.mjs` from the repository root. With Playwright Chromium installed, serve `site/` locally and run `node tests/smoke.mjs http://127.0.0.1:8000/`. The smoke test supplies synthetic summaries and map geometry for both supported manifest formats.
+Run `node --test tests/guide.test.mjs` from the repository root. With Playwright Chromium installed, run `make build`, serve `build/site/` locally and run `node tests/smoke.mjs http://127.0.0.1:8000/`. The smoke test supplies synthetic summaries and map geometry for both supported manifest formats.
 

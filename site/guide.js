@@ -143,14 +143,16 @@ export function setupTours({housing,openDialog,feeds,exportOptions,getState,fmt,
  let before,flow=[],at=0,epoch=0,anchor,startingURL,scroll,model
  const example=(type,title,desc,symbol)=>'<button class="example" data-example="'+type+'"><span class="exampleIcon">'+symbol+'</span><span><b>'+title+'</b><small>'+desc+'</small></span><span aria-hidden="true">›</span></button>'
  $('guide').onclick=()=>{
-  openDialog('Guided examples','<p>Follow a real ZIP area through the map. Exit at any step to return to your view.</p>'+
-   example('compare','Compare two drives','Annandale, VA · From state coverage to the difference between destinations','01')+
-   (meta.estimates&&!housing?example('estimate','Explore a ZIP without parcels','Texas · See how grid cells become an estimate and check for missing drives','02'):'')+
-   example('sources','Trace a result to its sources','See the sources behind the current view and how to check them.',meta.estimates&&!housing?'03':'02'),'examples')
+  openDialog('How Tos','<h3 class="guideTitle">Guided examples</h3><p>Follow a real ZIP area through the map. Exit at any step to return to your view.</p>'+
+   example('compare','Compare two drives','Annandale, VA · Find the extra time to an accredited center and trace the result to its sources.','01')+
+   (housing?example('weight','Read a housing estimate','Brenham, TX · See how blocks are weighted, check missing routes and export the result.','02'):'')+
+   (meta.estimates?(housing?
+    '<a class="example" target="_blank" rel="noopener" href="./?basis=parcels&amp;example=estimate#TX/77833"><span class="exampleIcon">03</span><span><b>Explore a ZIP without parcels</b><small>Texas · Inspect a grid estimate in the parcel layer. Opens in a new tab.</small></span><span aria-hidden="true">↗</span></a>':
+    example('estimate','Explore a ZIP without parcels','Texas · See how grid cells become an estimate and check for missing drives.','02')):'')+
+   '<div class="referenceLinks"><button class="jump" data-trace>Explain my current result</button><button class="jump" data-section="sources">Sources for this view</button></div>','examples')
   $('dialogContent').querySelectorAll('[data-example]').forEach(b=>b.onclick=()=>{
    const type=b.dataset.example
    $('dialog').close()
-   if(type==='sources')return feeds()
    start(type)
   })
  }
@@ -174,6 +176,13 @@ export function setupTours({housing,openDialog,feeds,exportOptions,getState,fmt,
      lesson('VA','22003','.stats','Compare the two destinations',r=>'The accredited-center median is '+fmt(r.median_accredited_minutes)+' minutes. Both use the fastest connected route for each origin. The mileage shown follows that same route.'),
      lesson('VA','22003','.extra','Calculate the difference first',r=>'For each of the '+fmt(r.accredited_routes)+' '+number+' with both routes, subtract its any-site time from its accredited time. Those differences have a median of '+fmt(r.median_extra_minutes)+' minutes. Subtracting area medians can give a different answer.','extra'),
      lesson('VA','22003','.detailHead','Follow the evidence',()=>housing?'Open the Census file list and see which block counts and network files support the estimate.':'Open the local publisher records to see which fields qualified a parcel and how the results were checked.','extra')
+    ]
+   }else if(kind==='weight'){
+    flow=[
+     lesson('TX','77833','#basisHelp','Count homes in each block',r=>'In ZIP area 77833, '+fmt(r.blocks_with_housing)+' block points represent '+fmt(r.records)+' housing units. A drive from a block with 40 units contributes 40 times as much as a drive from a block with one.'),
+     lesson('TX','77833','.coverage','Check which drives are possible',r=>fmt(r.accredited_routes)+' units have both drives. '+fmt(r.records-r.accredited_routes)+' have no route to an accredited center in the model. We leave those units out of the drive-time median.','missing'),
+     lesson('TX','77833','.stats','Read the median',r=>'The median accredited drive is '+fmt(r.median_accredited_minutes)+' minutes. Half the housing units with a route are at or below this time. The mileage follows the fastest route for each block.'),
+     lesson('TX','77833','#export','Keep a copy',()=> 'Open Exports and choose Selected area for this ZIP. The CSV and JSON files include the housing count, paired routes, both drive times and the snapshot version.')
     ]
    }else{
     const [,parcel,rows]=await getState('TX')

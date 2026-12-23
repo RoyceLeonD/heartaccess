@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology · HeartAccess</title>
+<meta name="description" content="How HeartAccess collected clinic, housing, parcel and road data, calculated travel time and compared access to adult congenital heart care.">
+<link rel="canonical" href="https://heartaccess.org/methodology">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./reader.css">
+</head>
+<body class="methodsPage">
+<header><div class="paperBar">
+<a class="brand" href="./" aria-label="HeartAccess map"><svg viewBox="0 0 38 40" fill="none" aria-hidden="true"><path fill="#006D66" d="M19 39C15 35 2 22 2 16.5a17 16.5 0 1 1 34 0C36 23 23 36 19 39Z"/><path d="M6 17h7l3-7 5 14 3-7h8" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>HeartAccess</a>
+<nav aria-label="Atlas"><a href="./">Map</a><a href="./?panel=cite">Cite</a><a class="strongButton" href="./?panel=files">Exports</a></nav>
+</div></header>
+<main class="paper">
+<div class="paperTitle"><div class="paperTag">Study methods &nbsp; / &nbsp; @@snapshot@@</div>
+<h1>How we measure access to care</h1>
+<p>How long is the fastest drive to an adult congenital heart care site? How much time does it add to choose an individually accredited center?</p></div>
+<article class="methodReader" data-methodology>
+<nav aria-label="Methodology chapters" class="chapters">
+<strong>On this page</strong>
+<a href="#design">What we measure</a>
+<a href="#directory">Clinic directory</a>
+<a href="#housing">Census housing</a>
+<a href="#parcels">Parcel collection</a>
+<a href="#geography">Geography and gaps</a>
+<a href="#roads">Roads and speeds</a>
+<a href="#routing">Travel time and distance</a>
+<a href="#statistics">Comparisons</a>
+<a href="#validation">Checks and limits</a>
+<a href="#sources">Sources and citation</a>
+</nav>
+<div class="chaptersBody">
+<section id="design"><h2>What we measure</h2>
+<p>We model two drives from the same starting point. The first can end at any eligible Adult Congenital Heart Association (ACHA) location. The second can end only at an individually accredited center. An accredited center can win both searches, giving a genuine zero for extra time.</p>
+<div class="methodStats"><div><b>@@units@@</b>2020 housing units</div><div><b>@@sites@@</b>eligible sites</div><div><b>@@accredited@@</b>accredited centers</div></div>
+<p>The map opens on Census housing because it provides a common basis for comparing all 50 states and Washington, D.C. The parcel layer describes places with qualifying property records. Each layer has its own denominator. Combining their counts would count many of the same locations twice.</p>
+</section>
+<section id="directory"><h2>Collect the clinic directory</h2>
+<p>Our starting file is the December 19, 2026 snapshot of the <a href="https://www.achaheart.org/your-heart/resources/clinic-directory/">ACHA clinic directory</a>. Each row preserves the listing ID, program ID, site type, address, profile link, coordinates and the source of the position. Main and satellite locations remain separate. We use the accreditation flag on the individual location.</p>
+<p>We checked the @@listed@@ listings against their location evidence. Of the eligible points, @@positions@@. We excluded Scarsdale listing 7673 because its address and mapped location conflicted. The <a href="./data/clinics.csv">location audit</a> retains the excluded row, corrections and distance to the matched road. The public <a href="./data/clinics.json">map file</a> includes only eligible sites.</p>
+<p>The archived input begins with the extracted directory table. It does not preserve a page-by-page scraping log. Profile links let readers check each listing against its publisher. The directory may have changed since collection.</p>
+</section>
+<section id="housing"><h2>Turn Census blocks into starting points</h2>
+<p>For each state and D.C., we downloaded the 2020 tabulation block file from the Census Bureau’s 2025 TIGER/Line release. We recorded its URL and SHA-256 checksum, read its attributes, and kept the block ID, internal longitude and latitude, and housing count.</p>
+<p>We checked that block IDs were unique within the state and that counts were present and nonnegative. We retained @@blocks@@ blocks with at least one housing unit. Coordinates are stored as integer millionths of a degree. Each block’s internal point represents its housing units, including vacant units.</p>
+<div class="worked"><b>Example of weighting</b><p>A block with 40 units contributes its drive 40 times to the distribution. A neighboring block with two units contributes twice. The two drives alone cannot tell us where people live within either block.</p></div>
+<p>We joined each block’s 15-digit GEOID to the <a href="https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tabblock20_natl.txt">Census block-to-ZCTA relationship file</a> and verified the number of blocks, total units and coordinate order after the join. <a href="./data/housing/sources.csv">Census file register</a></p>
+</section>
+<section id="parcels"><h2>Collect, clean and standardize parcels</h2>
+<p>The broader <a href="./data/openaddresses_parcel_catalog.csv">candidate catalog</a> helps locate government property data. The <a href="./data/sources.csv">contributing register</a> identifies the @@sources@@ sources used here. Vintages, field names, geographic coverage and reuse terms differ across publishers.</p>
+<ol>
+<li><strong>Retrieve records.</strong> For ArcGIS layers, inspect the service schema and query object-ID ranges in batches. Request the fields required for identification and residential screening. Depending on the service, use published coordinates, a point, the service centroid or polygon geometry. Record expected and retrieved page and feature counts.</li>
+<li><strong>Standardize fields.</strong> Map local columns onto common identifiers, land use, evidence and location fields. Preserve local identifiers as text and keep a source ID and feature ID as the record key within the release. Normalize locations to WGS84. For polygons, use an interior point where appropriate.</li>
+<li><strong>Screen for housing.</strong> Apply each publisher’s <a href="./data/selection.csv">field mappings, query filter and selection SQL</a>. Evidence includes use and class codes, text descriptions, housing or improvement fields and homestead exemptions. In Fairfax County’s source 290, positive year built or living area supplies evidence, and the rule excludes descriptions such as vacant land and parking.</li>
+<li><strong>Check boundary-only sources.</strong> Where the parcel lacks attributes, require an explicitly residential OpenStreetMap building point strictly inside its polygon. A generic building tag alone is insufficient. The lowest OSM way ID breaks multiple matches. This screen supplied @@building@@ records.</li>
+<li><strong>Reduce duplicates.</strong> Avoid overlapping backup layers. For records with a usable local ID, the standard rule groups by that ID, locality, county and rounded coordinates, retaining the lowest feature ID. D.C. was prepared separately. Condo interests and shared addresses can still yield multiple tax records for one structure.</li>
+</ol>
+<p>Each of the @@parcels@@ retained parcel records counts once. At least one qualified in @@counties@@ of @@countyTotal@@ counties or equivalents. Even one record can color an area. <a href="./data/validation.csv">Check the retrieval counts</a> or <a href="./data/county_coverage.csv">inspect individual counties</a>.</p>
+</section>
+<section id="geography"><h2>Assign ZIP areas and identify gaps</h2>
+<p>ZIP Code Tabulation Areas (ZCTAs) approximate postal ZIP codes. We use 2020 definitions in 2025 TIGER/Line and preserve all five digits. A ZCTA can cross state lines, so look up both the state and ZCTA. Map outlines are simplified for display.</p>
+<p>For parcels, we intersect representative points with ZCTA polygons and choose the lowest matching code on boundary ties. County assignment uses the 2024 cartographic boundaries with a flagged nearest in-state match within 0.015 degrees for small gaps. Unassigned ZIP records remain in state and national totals.</p>
+<div data-grid-method>@@grid@@</div>
+</section>
+<section id="roads"><h2>Build the drivable network</h2>
+<p>We read @@roadCount@@ U.S. <a href="./data/road_extracts.csv">OpenStreetMap extracts from Geofabrik</a> dated December 18–19, 2026. Shared node IDs connect roads across state boundaries. We split road ways at junctions and endpoints and keep the shape along each segment to measure distance.</p>
+<p>Access rules look first at motorcar restrictions, then motor vehicle, vehicle and general access. The graph excludes restricted or private roads, area polygons, driveways, parking aisles, drive-throughs and emergency-only service links. It honors one-way and reverse directions. Motorways and roundabouts default to one way where a direction is unspecified.</p>
+<h3>Where the speed comes from</h3>
+<p>A directional speed tag takes priority over the road’s general limit. The parser reads the leading integer, converts mph to km/h using 1.609344 and rounds the conversion. Missing values and numbers outside 5–145 km/h fall back to the general limit or the class default. The model caps speeds at 130 km/h, and at 25 km/h for service roads and living streets.</p>
+<table class="speeds"><caption>Fallback speeds in km/h</caption><thead><tr><th scope="col">Road class</th><th scope="col">Road</th><th scope="col">Link</th></tr></thead><tbody>@@speeds@@</tbody></table>
+<p>Links are the connecting ramps classified separately in OpenStreetMap. These assumptions describe uncongested travel. <a href="https://github.com/RoyceLeonD/heartaccess/blob/main/datasets/roads/extract.cpp">Read the extraction rules</a>.</p>
+</section>
+<section id="routing"><h2>Calculate travel time and distance</h2>
+<p>Match each origin to an eligible road within 300 meters and each clinic within 500 meters. For endpoint matching, exclude motorways, trunks, links, bridges and tunnels tagged “yes” and connected components with fewer than 200 graph nodes. A through route can still use a motorway. The gap from the point to the road contributes no time or mileage.</p>
+<p>For consecutive points along a road, approximate east–west distance as 111,320 meters per degree of longitude times the cosine of their midpoint latitude. Use 111,160 meters per degree of latitude north–south. Take the hypotenuse and sum these short lengths to follow the bends in the road.</p>
+<div class="worked"><b>Travel time on one segment</b><p class="formula">Seconds = 3.6 × meters ÷ speed in km/h</p>
+<p>For example, driving 400 meters at 32 km/h takes 45 seconds. This illustrative trip crosses three road segments.</p>
+<ol class="roadExample"><li><b>Residential</b><span>400 m at 32 km/h</span><strong>45 s</strong></li><li><b>Posted limit</b><span>2,000 m at 80 km/h</span><strong>90 s</strong></li><li><b>Service road</b><span>200 m at 16 km/h</span><strong>45 s</strong></li></ol>
+<p><strong>3 minutes and 1.62 miles</strong> come from 180 seconds divided by 60 and 2,600 meters divided by 1,609.344.</p></div>
+<p>We run two reverse multi-source Dijkstra searches, one from all eligible sites and one from accredited sites. Each search follows incoming road connections to find the quickest reachable destination for every origin. A trip includes the appropriate partial segments at both ends. The calculation checks whether both points share a segment and respects its direction.</p>
+<p>When times tie, shorter distance wins, then the lower clinic ID. The mileage follows the fastest route, which may take a longer road. The router rounds final trip seconds and meters to whole numbers after the search. <a href="https://github.com/RoyceLeonD/heartaccess/tree/main/services/routing">Inspect the routing code</a>.</p>
+</section>
+<section id="statistics"><h2>Compare the two drives</h2>
+<p>Each destination’s median and share over one hour use successful routes to that destination. “Over an hour” means strictly longer than 60 minutes. Missing-route shares divide failures by all eligible origins, with the appropriate weights. The model distinguishes a missing position, no eligible road within range and no connected path.</p>
+<p>For extra time, subtract each starting point’s any-site seconds from its accredited seconds. Divide by 60 and take the median across pairs. For parcels, store this difference to hundredths of a minute before aggregation. For housing, sort successful block values and interpolate between the two ranks that bracket the desired percentile, counting each block by its housing weight.</p>
+<div class="worked"><b>Why the two medians don’t subtract</b><p>In <a href="./?basis=housing&amp;metric=extra#VA/22003">Annandale, Virginia, 22003</a>, 19,769 housing units have both routes. The two time medians are 6.48 and 24.18 minutes. Their difference is 17.70 minutes. The median of the individual differences is <strong>17.85 minutes</strong> because the middle-ranked trips can come from different origins.</p></div>
+<p>We calculate each state and national result from its underlying observations. Averaging ZIP medians would give a different statistic. A blank value means unavailable. Report the number with a successful drive alongside any reported time.</p>
+</section>
+<section id="validation"><h2>Check results and interpret coverage</h2>
+<p>We reconcile source counts, check that each successful drive has a valid destination and distance, verify accredited status, and check that a restricted search cannot produce a faster route than the unrestricted search. The build verifies file hashes, geography, route totals and the separation of analysis layers.</p>
+<p>@@paired@@ of @@units@@ housing units and @@parcelPairs@@ of @@parcels@@ covered parcels have both drives. The study measures modeled geographic access. It cannot estimate patient demand, appointments, clinical quality or an individual’s actual journey. Source dates and geographic completeness vary.</p>
+<p>Traffic, intersection delays, turn restrictions, parking, ferries and foreign roads are omitted. Block points and parcel centroids can be far from a driveway. Some remote areas have many unmatched points. These times have not been calibrated against observed trips. A small routed subset may describe only the best-connected places.</p>
+</section>
+<section id="sources"><h2>Sources and citation</h2>
+<p>DSouza, Royce. (2026). <em>HeartAccess: U.S. driving access to adult congenital heart care</em> (Version @@version@@) [Data set and interactive atlas]. <a href="https://heartaccess.org/">https://heartaccess.org/</a></p>
+<ul>
+<li>Adult Congenital Heart Association. <a href="https://www.achaheart.org/your-heart/resources/clinic-directory/">Clinic directory</a>. December 19, 2026 snapshot.</li>
+<li>U.S. Census Bureau. <a href="https://www2.census.gov/geo/tiger/TIGER2025/TABBLOCK20/">2020 tabulation blocks</a>, <a href="https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html">ZCTAs</a>, block relationships and county boundaries.</li>
+<li><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. Roads and residential buildings under ODbL via <a href="https://download.geofabrik.de/north-america/us.html">Geofabrik</a>.</li>
+<li><a href="https://www.geonames.org/">GeoNames</a> postal place labels under CC BY. <a href="./data/OpenAddresses-LICENSE.txt">OpenAddresses</a> and <a href="./data/Basesheet-LICENSE.txt">Basesheet</a> notices.</li>
+<li>Local authorities and parcel publishers. See <a href="./data/credits.csv">all credits and terms</a>, <a href="./data/sources.csv">source URLs and vintages</a> and <a href="./data/selection.csv">field-level selection rules</a>.</li>
+</ul>
+<p>Release @@version@@ · Lookup @@lookup@@ · <a href="https://github.com/RoyceLeonD/heartaccess/blob/main/releases/@@version@@/manifest.json">Release checksums</a> · <a href="./data/manifest.json">Map files</a></p>
+</section>
+</div>
+</article>
+</main>
+<footer class="paperBar"><a href="./">Back to the atlas</a><a href="#design">Back to top ↑</a></footer>
+</body></html>

@@ -2,15 +2,16 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HeartAccess · Travel to adult congenital heart care</title>
-<meta name="description" content="Explore the driving distance and time from U.S. residential parcels and Census housing units to ACHA-listed clinics and accredited centers by state and ZIP area.">
+<meta name="description" content="Explore the driving distance and time from U.S. Census housing units and residential parcels to ACHA-listed clinics and accredited centers by state and ZIP area.">
 <link rel="stylesheet" href="./style.css">
 <link rel="stylesheet" href="./guide.css">
 <link rel="stylesheet" href="./journey.css">
+<link rel="stylesheet" href="./reader.css">
 </head><body>
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></symbol>
 <symbol id="gps" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></symbol>
-<symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+<symbol id="quote" viewBox="0 0 24 24"><path d="M3 12q0-7 7-8v3q-3 1-3 4h3v8H3zM14 12q0-7 7-8v3q-3 1-3 4h3v8h-7z"/></symbol>
 <symbol id="save" viewBox="0 0 24 24"><path d="M4 9v11h16V9M9 11l3 3 3-3M12 2v12"/></symbol>
 <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
@@ -23,7 +24,7 @@
 <input type="search" id="query" aria-label="Find a location" autocomplete="off" placeholder="Search state, city, ZIP or coordinates" role="combobox" aria-expanded="false" aria-controls="matches" aria-autocomplete="list">
 <button class="plain" id="locate" aria-label="Use my approximate location" title="Use my approximate location"><svg class="icon"><use href="#gps"/></svg></button>
 <div id="matches" role="listbox" hidden></div></div>
-<div class="actions"><button id="feeds" class="outline"><svg class="icon"><use href="#database"/></svg>Data sources</button><button class="primary" id="export"><svg class="icon"><use href="#save"/></svg>Export</button></div>
+<div class="actions"><button id="cite" class="outline" aria-haspopup="dialog" title="Cite the study or this page"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button><button class="primary" id="export" title="Comprehensive exports" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Exports</button></div>
 </div></header>
 <main class="wrap">
 <div id="status" class="status" hidden role="status"></div>
@@ -33,12 +34,12 @@
 <p id="lead">Opening the adult congenital heart care atlas…</p>
 </div>
 <div class="helpnav">
-<button id="guide" class="outline"><svg class="icon"><use href="#compass"/></svg>Guided examples</button>
-<button id="methods" class="plain method"><svg class="icon"><use href="#info"/></svg>How it works</button>
+<button id="guide" class="outline" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#compass"/></svg>How Tos</button>
+
 </div>
 </div>
 <section class="basis" aria-label="Choose the data source">
-<div class="seg" role="group" aria-label="Data source"><button id="useParcels" aria-pressed="true">Residential parcels</button><button id="useHousing" aria-pressed="false">Census housing units</button></div>
+<div class="seg" role="group" aria-label="Data source"><button id="useHousing" aria-pressed="true">Census housing units</button><button id="useParcels" aria-pressed="false">Residential parcels</button></div>
 <p id="basisHelp"></p>
 <div id="gapOption" hidden><label class="toggle" for="gaps"><input id="gaps" type="checkbox" checked>Estimate ZIP gaps</label><button class="ask" data-help="grid" aria-label="How ZIP estimates work" aria-haspopup="dialog">i</button></div>
 </section>
@@ -75,7 +76,7 @@
 </main>
 <div id="tip" role="tooltip" hidden></div>
 <div id="explain" role="tooltip" hidden></div>
-<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialogHead"><h2 id="dialogTitle" tabindex="-1"></h2><button id="close" class="plain" aria-label="Close"><svg class="icon"><use href="#cross"/></svg></button></div><nav id="dialogNav" aria-label="Study guide" hidden><button data-section="journey">Guide</button><button data-section="sources">Sources</button><button data-section="methods">Methods</button><button data-section="examples">Examples</button><button data-section="files">Export</button></nav><div id="dialogContent"></div></dialog>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialogHead"><h2 id="dialogTitle" tabindex="-1"></h2><button id="close" class="plain" aria-label="Close"><svg class="icon"><use href="#cross"/></svg></button></div><nav id="dialogNav" aria-label="Study resources" hidden><button data-section="examples">Guide</button><button data-section="methods">Methodology</button><button data-section="files">Exports</button><button data-section="cite">Cite</button></nav><div id="dialogContent"></div></dialog>
 <dialog id="tour" aria-labelledby="stepTitle" aria-describedby="stepBody">
 <div id="halo" aria-hidden="true"></div>
 <section id="coach">

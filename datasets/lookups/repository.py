@@ -7,7 +7,7 @@ from services.validation.files import check, digest
 
 ROOT = Path(__file__).resolve().parents[2]
 SHAPES = ROOT/'datasets/zip/boundaries/2025'
-SITE = ('index.html','app.js','style.css','guide.js','guide.css','journey.js','journey.css')
+SITE = ('index.html','app.js','style.css','guide.js','guide.css','journey.js','journey.css','reader.css','references.js','resources.js')
 BASES = {'parcels':'','housing':'housing/','grid':'estimates/'}
 # path relative to the site's data directory -> owning dataset and directory
 OWNERS = {

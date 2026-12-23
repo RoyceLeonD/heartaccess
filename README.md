@@ -4,16 +4,16 @@
 
 How much longer would the drive to adult congenital heart care be if the destination had to be individually accredited? HeartAccess compares the fastest modeled drive to any eligible site in the Adult Congenital Heart Association directory with the fastest drive to an accredited location.
 
-**December 23, 2026** · [Release manifest](releases/2026.12.23/manifest.json) · [Methods and limitations](METHODOLOGY.md) · [Citation](CITATION.cff)
+[Open HeartAccess](https://heartaccess.org/) · **December 23, 2026** · [Release manifest](releases/2026.12.23/manifest.json) · [Methods and limitations](METHODOLOGY.md) · [Citation](CITATION.cff)
 
-Across 64,373,071 residential parcel records, 63,118,498 had both routes. The median additional drive was **13.68 minutes** among those pairs. Coverage varies by county. This independent study describes modeled geographic access. It cannot establish how many patients need care or whether a clinic can see them.
+The default Census housing layer represents 140,498,736 housing units. Both drives were available for 127,823,395 of them, with a median additional drive of **12.63 minutes**. The separate residential parcel layer has 63,118,498 pairs among 64,373,071 covered records and a median additional drive of 13.68 minutes. Coverage varies by county. This independent study describes geographic access. It cannot establish how many patients need care or whether a clinic can see them.
 
 ## Explore a result
 
-1. Search for **22003** and choose Annandale, Virginia. Select **Extra time** or its information button to see how the 16,530 paired drives yield a median difference of 17.63 minutes.
-2. Open **Trace the data** or **How it works**. Follow the selected area from starting points through both drives to coverage and the map. **Data sources** shows the local publisher and selection rule. Switch to methods or export without losing your place.
-3. Try **77833** in Brenham, Texas. With **Estimate ZIP gaps** enabled, dots mark the grid estimate. Switch to Census housing units to see the same area weighted by homes. **Guided examples** walks through the comparison.
-4. Use **Export** for the selected summary, the filtered table or a full data feed. A blank measure indicates an unavailable estimate. Read ZIP and county codes as text.
+1. Open [Annandale, Virginia 22003](https://heartaccess.org/?basis=housing&metric=extra#VA/22003). Choose **Trace the data** to see how 19,769 paired housing units yield a median difference of 17.85 minutes. The separate [parcel result](https://heartaccess.org/?basis=parcels&metric=extra#VA/22003) uses 16,530 paired drives and reports 17.63 minutes.
+2. Open **How Tos**. The **Guide** walks through both drives, Census weighting and a ZIP area with a gap in parcel coverage. The [Methodology](https://heartaccess.org/methodology) explains collection, checks, road assignment, travel time and statistics. Use **Sources for this view** to inspect local evidence.
+3. Choose **Cite** for the study citation or the exact view. Copy the reference or link, or download BibTeX or RIS. Page links record the geography, layer, destination, measure and gap setting. They omit search terms and precise coordinates.
+4. Open **Exports** for the selected area, filtered rows, regional feeds or the [public data ZIP](https://heartaccess.org/HeartAccess-data.zip). Use the included guide and checksums. A blank measurement indicates an unavailable estimate. Read ZIP and county codes as text.
 
 ## Query the tables
 

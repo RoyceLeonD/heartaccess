@@ -1,0 +1,33 @@
+HeartAccess  /  Public tables  /  @@version@@
+
+DSouza, Royce. (2026). HeartAccess: U.S. driving access to adult congenital heart care
+(Version @@version@@) [Data set and interactive atlas]. https://heartaccess.org/
+
+Start with housing/states.csv to compare the 50 states and Washington, D.C.
+Choose one layer at a time. Housing counts include vacant units. Each block drive
+is repeated according to its housing count. The top-level national, state, county
+and ZIP tables instead count qualifying residential parcel records. If included,
+estimates/zip_areas.csv reports equally weighted grid cells only for state and
+ZIP combinations with no qualifying parcel records.
+
+Keep ZCTAs (five characters), FIPS codes and other identifiers as text. Use
+state and zcta together. Files with no assigned ZCTA can contain a blank code.
+A blank measure means unavailable. A numeric zero can be a valid drive or difference.
+
+clinic_routes covers any eligible site. accredited_routes counts paired drives.
+clinic_only means only the first drive was available. no_position, no_road_300m
+and no_path distinguish failures. Time is in minutes, distance in miles, shares
+in percent. For each destination, medians, p90 and over-hour shares use successful
+drives. median_extra_minutes summarizes the differences calculated for each pair.
+delta_30_pct is the share of pairs with at least 30 minutes of extra travel.
+The top destination IDs join to clinic_id in clinics.csv. Use analysis_eligible
+to distinguish the excluded listing. The CSV audit includes every listing.
+
+Space-separated source_ids join to sources.csv, selection.csv, validation.csv and
+credits.csv. The candidate catalog includes sources outside the analysis. Review
+the publisher credits and licenses before reuse. The map-manifest.json file
+indexes online feeds. release.json pins the source inputs. SHA256SUMS covers the
+contents of this download except the checksum file itself.
+
+Read the methodology at https://heartaccess.org/methodology
+Study repository at https://github.com/RoyceLeonD/heartaccess

@@ -1,0 +1,102 @@
+/* Shared guide, citation and export controls */
+#dialogNav{grid-template-columns:.85fr 1.55fr 1fr .7fr}
+#dialog[data-panel="methods"]{width:min(94vw,790px)}
+#dialogContent .guideTitle,#dialogContent .refBlock h3,#dialogContent .downloadBox h3{margin:0 0 6px}
+#dialogContent a.example{font-weight:normal;text-decoration:none}
+.referenceLinks,.refButtons,.articleIntro,.downloadBox,.paperBar,.paperBar nav,.exportState{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.referenceLinks{margin:19px 0 0;padding:13px 0 0;border-top:1px solid var(--border);font-size:.88rem}
+.referenceLinks a,.referenceLinks button,.articleIntro a,.methodReader a,.paperBar a{color:var(--teal);text-underline-offset:3px}
+.referenceLinks :is(a,button){padding:5px 0;text-align:left;font-weight:580}
+.refBlock{padding:17px 0;border-bottom:1px solid var(--border)}
+#dialogContent .refText{line-height:1.65;overflow-wrap:anywhere;user-select:all}
+#dialogContent .subContext,.articleIntro{margin:0;color:#486372;font-size:.91rem}
+.refButtons{gap:8px}
+.strongButton,#dialogContent .refButtons button{display:inline-flex;align-items:center;justify-content:center;font-weight:620;line-height:1.3;font-size:.88rem;min-height:39px;padding:8px 13px;border-radius:8px;border:1px solid #b0ceca;text-decoration:none}
+a.strongButton,#dialogContent .refButtons .strongButton{background:var(--teal);color:white;border-color:var(--teal)}
+.strongButton:hover,#dialogContent .refButtons .strongButton:hover{background:#005752}
+#dialogContent .refButtons button:not(.strongButton):hover{background:#edf7f6}
+#dialogContent [role=status]:not(:empty){font-size:.9rem;color:var(--teal);margin-top:9px}
+#dialogContent textarea{display:block;width:100%;font:inherit;margin-top:5px}
+.downloadBox{border-radius:11px;padding:16px 18px;background:#eaf6f4;margin:0 0 18px}
+.downloadBox>div{flex:1 1 255px}
+#dialogContent .downloadBox p,#dialogContent .fileHint{font-size:.86rem;line-height:1.55;color:#456270;margin:0}
+#dialogContent .fileHint{margin:10px 0}
+#dialogContent .fileBlock .linkrow:last-of-type{border-bottom:none}
+.exportState{margin-bottom:4px;gap:6px 15px;font-size:.9rem}
+.exportState select{max-width:100%;background-color:white}
+.articleIntro{justify-content:space-between;margin:0 0 15px;font-weight:590}
+
+/* Print and in-map reading share the same article. */
+.methodsPage{background:#fff;color:#223f50}
+.paper,.paperBar{max-width:1110px;padding-inline:clamp(18px,5vw,52px);margin-inline:auto}
+.paperBar{justify-content:space-between;padding-block:15px}
+.paperBar .brand{color:var(--dark);text-decoration:none}
+.paperBar nav{font-weight:600;font-size:.93rem}
+.paperBar nav a{text-decoration:none}
+.paperBar nav a:hover{text-decoration:underline}
+.paperTitle{padding:clamp(30px,5vw,68px) 0 30px;border-bottom:1px solid var(--border);margin-bottom:32px}
+.paperTag,.chapters strong{color:#006c65;text-transform:uppercase;letter-spacing:1.4px;font-size:.77rem;font-weight:700}
+.paperTitle h1{font-size:clamp(2rem,4vw,3.1rem);margin:12px 0}
+.paperTitle p{margin:0;max-width:67ch;font-size:clamp(1.04rem,2vw,1.2rem);color:var(--muted);line-height:1.6}
+.methodReader{overflow-wrap:anywhere;line-height:1.67}
+.methodReader .chapters{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;background:#f0f6f6;border-radius:11px;padding:16px 20px;margin:0 0 24px}
+.chapters strong{grid-column:1/-1;margin-bottom:7px}
+.chapters a{border-top:1px solid #dce9e7;display:block;padding:8px 0;font-size:.92rem;font-weight:570;text-decoration:none;line-height:1.45}
+.chapters a:hover{text-decoration:underline}
+.chaptersBody{min-width:0}
+.chaptersBody section{padding:27px 0;border-top:1px solid var(--border);scroll-margin-top:28px}
+.chaptersBody section:first-child{border-top:0;padding-top:0}
+.chaptersBody h2{scroll-margin-top:86px;font-size:clamp(1.38rem,2vw,1.65rem);line-height:1.25;margin:0 0 15px;letter-spacing:-.4px}
+.chaptersBody h3{margin:24px 0 10px;font-size:1.1rem;line-height:1.3}
+.chaptersBody p{margin:0 0 15px}
+.chaptersBody section p:last-child,#dialogContent .methodReader section p:last-child{margin-bottom:0}
+.chaptersBody :is(ol,ul){margin:12px 0 16px;padding-left:21px}
+.chaptersBody li{padding:3px 0 5px}
+.chaptersBody li::marker{color:var(--teal);font-weight:bold}
+.methodStats{display:grid;grid-template-columns:1.4fr .9fr 1fr;gap:12px;background:#eef6f5;border-radius:12px;margin:18px 0;padding:15px 20px}
+.methodStats div{font-size:.86rem;color:#496272}
+.methodStats b{display:block;color:#005851;font-size:clamp(1.2rem,2.5vw,1.68rem);letter-spacing:-.65px;line-height:1.35}
+.worked{background:#f0f7f6;border-left:4px solid #319488;padding:16px 20px;border-radius:0 9px 9px 0;margin:17px 0}
+.worked>b{display:block;color:#065950;margin-bottom:5px}
+.formula,.roadExample strong{font-variant-numeric:tabular-nums;color:#005c56;font-weight:630}
+.chaptersBody .roadExample{padding:0}
+.roadExample li{display:grid;grid-template-columns:1fr 1.25fr auto;align-items:baseline;gap:10px;padding:7px 0;border-bottom:1px solid #ccdedc;font-size:.92rem}
+.roadExample li b{font-weight:590}
+.methodReader .speeds{width:100%;min-width:0;white-space:normal;margin:19px 0;font-size:.93rem;font-variant-numeric:tabular-nums}
+.speeds caption{text-align:left;font-weight:660;margin-bottom:8px}
+.speeds :is(th,td){padding:7px 12px}
+.speeds thead th{background:#eaf3f2;color:#16504d}
+.speeds tbody th{background:transparent;font-weight:510;color:var(--dark)}
+#dialogContent .methodReader{font-size:.93rem}
+#dialogContent .methodReader h2{font-size:1.35rem}
+@media(min-width:870px){
+ .paper .methodReader{display:grid;grid-template-columns:236px minmax(0,1fr);gap:clamp(30px,5vw,72px);align-items:start}
+ .paper .chapters{grid-template-columns:1fr;position:sticky;top:22px;max-height:calc(100vh - 44px);overflow:auto}
+}
+@media(max-width:585px){
+ .methodStats{grid-template-columns:1fr 1fr;padding:14px}
+ .methodStats div:first-child{grid-column:1/-1}
+ .paperBar nav{gap:13px;font-size:.85rem}
+ .paperBar .strongButton,#dialogContent .refButtons button{padding:7px 9px;font-size:.81rem}
+ .methodReader .chapters{gap:0 10px;padding:12px}
+ .chapters a{font-size:.84rem}
+ .roadExample li{grid-template-columns:1fr auto;gap:0 5px}
+ .roadExample li span{grid-area:2/1;line-height:1.3;font-size:.84rem}
+ .worked,.downloadBox{padding:13px}
+ .speeds :is(th,td){padding:7px 6px}
+ .refButtons{display:grid;grid-template-columns:1fr 1fr}
+ #dialogContent .methodReader h2{font-size:1.17rem}
+ #dialog .dialogHead h2{font-size:1.16rem}
+}
+@media(max-width:410px){
+ .methodReader .chapters{grid-template-columns:1fr}
+ .paperBar nav{flex-grow:1;justify-content:space-between}
+}
+@media print{
+ .methodsPage header,.methodsPage footer,.paper .chapters{display:none}
+ .paper,.paper .methodReader{display:block;margin:0;padding:0;max-width:none}
+ .paperTitle{padding-top:0;margin-bottom:16px}
+ .worked,.speeds,.methodStats{break-inside:avoid}
+ .chaptersBody h2,.chaptersBody h3{break-after:avoid}
+ .methodsPage{font-size:10.5pt}
+}

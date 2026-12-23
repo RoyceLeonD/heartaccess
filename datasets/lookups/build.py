@@ -8,6 +8,7 @@ from pathlib import Path
 
 from datasets.access.service import check_row, convert, reconcile
 from datasets.clinics.service import eligible
+from datasets.lookups.publication import ARCHIVE, publish
 from datasets.lookups.repository import ROOT, SHAPES, SITE, BASES, files, inventory, table, write_csv, zip_files
 from datasets.parcels.service import register
 from datasets.zip.service import build as map_files
@@ -88,9 +89,10 @@ def assemble(version, root):
             ordered.extend(rows)
         write_csv(data/'zip_areas.csv',ordered)
         print(basis, len(records), 'state/ZIP rows')
+    publish(root, meta, version)
     outputs = [p for p in root.rglob('*') if p.is_file()]
     check(all(p.stat().st_size < 25*1024*1024 for p in outputs),'Oversized web file')
-    check(all(p.suffix in ('.json','.csv','.bin','.txt','.js','.css','.html') for p in outputs),'Unexpected output')
+    check(all(p == root/ARCHIVE or p.suffix in ('.json','.csv','.bin','.txt','.js','.css','.html') for p in outputs),'Unexpected output')
     print('Verified',version,meta['version'],len(outputs),'static files')
 
 

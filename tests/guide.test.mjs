@@ -1,3 +1,4 @@
+import {citations, mapLink} from '../site/references.js'
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {journeyFrame, gridCautions} from '../site/journey.js'
@@ -81,3 +82,37 @@ test('source URLs respect the selected geography, layer and snapshot',async()=>{
   }
 })
 
+
+const context={
+  st:'VA',z:'22003',label:'22003 · Annandale, VA',basis:'housing',gaps:false,
+  meta:{snapshot:'2026-12-23',version:'fixture'},metric:'extra',active:'clinic',row,
+  measure:{key:'median_extra_minutes',unit:' min',caption:'Median additional time'}
+}
+test('study and page citations preserve the paired result and only public controls',()=>{
+  const {study,page}=citations({...context,streetRecord:'private',pin:[31.57,77.9]},'2026-12-24')
+  assert.equal(study.url,'https://heartaccess.org/')
+  assert.doesNotMatch(study.plain,/22003/)
+  assert.match(study.plain,/Version 2026\.12\.23/)
+  assert.equal(page.url,'https://heartaccess.org/?basis=housing&destination=clinic&metric=extra#VA/22003')
+  for(const s of [page.plain,page.bib,page.ris]){
+    assert.ok(s.includes(page.url))
+    assert.match(s,/10 of 12 housing units with both drives/)
+    assert.match(s,/15\.35 min/)
+    assert.doesNotMatch(s,/private|31\.57/)
+  }
+  assert.match(page.plain,/Accessed 2026-12-24/)
+  assert.match(page.ris,/Y2  - 2026\/12\/24/)
+  assert.equal(mapLink({...context,basis:'parcel',z:''}),'https://heartaccess.org/?basis=parcels&destination=clinic&metric=extra&gaps=off#VA')
+})
+test('citations distinguish missing route shares, empty areas, zero and grid reliability',()=>{
+  const missing=citations({...context,metric:'missing',measure:{key:'clinic_missing_pct',caption:'Missing routes',unit:'%'}})
+  assert.match(missing.page.plain,/8\.33%\. 1 of 12 housing units without a route/)
+  const empty=citations({...context,row:undefined})
+  assert.match(empty.page.plain,/unavailable\. No qualifying housing units/)
+  assert.doesNotMatch(empty.page.plain,/0 min|undefined|NaN/)
+  const grid=citations({...context,basis:'grid',gaps:true,row:{sample_cells:12,accredited_routes:3,median_extra_minutes:0}})
+  assert.match(grid.page.plain,/0 min\. 3 of 12 sampled cells with both drives/)
+  assert.match(grid.page.plain,/Fewer than five paired routes\. Paired coverage below 50%/)
+  assert.match(grid.page.url,/basis=parcels/)
+  assert.doesNotMatch(grid.page.url,/gaps=off/)
+})

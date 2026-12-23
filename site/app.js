@@ -1,7 +1,9 @@
 import {mountJourney,gridCautions} from './journey.js'
 import {addHelp,help,setupTours,showTrace} from './guide.js'
+import {showCitations,copyText,saveText} from './references.js'
+import {openMethods,showExports} from './resources.js'
 const options=new URLSearchParams(location.search)
-const housing=options.get('basis')==='housing'
+const housing=(options.get('basis')??(options.get('example')==='estimate'?'parcels':'housing'))!=='parcels'
 const unit=housing?'housing units':'parcels'
 const endpoint=housing?'./data/housing/':'./data/'
 function selectBasis(toHousing){
@@ -173,7 +175,7 @@ function profile(){
  const canEstimate=!housing&&gridRows[Z]?.sample_cells
  content('basisHelp',housing?'No housing units were assigned to this ZIP area in the 2020 Census.':canEstimate?'No parcel data. <button class="jump" id="switchGap">Show ZIP estimate</button>':'No qualifying parcels in this area. <button class="jump" id="switchGap">Check Census housing units</button>')
  if(!housing)$('switchGap').onclick=()=>canEstimate?toggleGaps(true):selectBasis(true)
- content('details','<div class="eyebrow">Coverage</div><h2>Data unavailable</h2><div class="emptydetail"><p>No qualifying records in this layer. No drive time was calculated.</p></div><button class="outline" data-st="'+ST+'">View state</button>');return}
+ content('details','<div class="detailHead"><div class="eyebrow">Coverage</div><button class="trace" data-trace>Trace the data</button></div><h2>Data unavailable</h2><div class="emptydetail"><p>No qualifying records in this layer. No drive time was calculated.</p></div><button class="outline" data-st="'+ST+'">View state</button>');return}
  let html='<div class="detailHead"><div class="eyebrow'+(grid?' badge':'')+'">'+(grid?'ZIP estimate':(Z?'ZIP area':sub?'State':'National')+' summary')+'</div><button class="trace" data-trace>Trace the data</button></div>'
  if(grid)html+='<div class="sampleNote"><strong>'+fmt(rec)+' sampled cells</strong> from '+fmt(a.source_blocks)+' residential block points. '+(gridCautions(a).join(' ')||'Every sampled cell has the same weight.')+'</div>'
  html+='<h2>Median drive '+help('median')+'</h2><p>'+fmt(paired)+' of '+fmt(rec)+' '+units(a)+' with both routes · '+fmt(paired*100/rec)+'%</p>'
@@ -337,11 +339,17 @@ async function locate(lat,lon){
  }catch{message('Unable to load local boundaries. Choose your state in the map or table.')}
 }
 let examples, currentStep=0
+function viewContext(){
+ const row=current()
+ return {st:ST,z:Z,basis:isGrid(row)?'grid':housing?'housing':'parcel',gaps:showGaps,
+  metric:$('metric').value,active,meta,label:areaLabel(),row,measure:measure()}
+}
 const sections = {
- journey:()=>explain(currentStep), sources:feeds, methods, examples:()=>examples(), files:exportOptions
+ journey:()=>explain(currentStep), sources:feeds, methods:()=>openMethods(openDialog,meta), cite:()=>showCitations(viewContext(),openDialog), examples:()=>examples(), files:exportOptions
 }
 function openDialog(title,html,section=''){
  const dialog=$('dialog')
+ dialog.dataset.panel=section
  $('dialogTitle').textContent=title
  $('dialogNav').hidden=!section
  for(const btn of $('dialogNav').children){
@@ -358,7 +366,7 @@ const areaLabel=()=>$('title').textContent
 function explain(step=0,topic){
  currentStep=step
  openDialog(topic?.title||'How this result works',
-  (topic?'<p class="topic">'+clean(topic.text)+'</p>':'')+'<div id="journey"></div>','journey')
+  (topic?'<p class="topic">'+clean(topic.text)+'</p>':'')+'<div id="journey"></div><div class="referenceLinks"><button class="jump" data-section="sources">Sources for this view</button><button class="jump" data-section="methods">Full methodology</button></div>','journey')
  const a=current()
  mountJourney($('journey'),{
   row:a,basis:isGrid(a)?'grid':housing?'housing':'parcel',
@@ -384,48 +392,13 @@ function coveragePanel(){
  '<p>Compare states using Census housing units when parcel coverage varies.</p>'+
  '<h3>Explore the gaps</h3>'+row('All counties and their status',anchor('./data/county_coverage.csv','CSV',true))+row('Coverage changes by state',anchor('./data/changes.csv','CSV',true))+row('Summary by state',anchor('./data/coverage.json','JSON')),'sources')
 }
-function methods(){
- const item=(heading,text,open=false)=>`<details class="method-item"${open?' open':''}><summary>${heading}</summary>${text}</details>`
- openDialog('Methods',
-  `<p>HeartAccess compares modeled driving access to adult congenital heart care. It cannot tell you which clinic to choose, whether appointments are available or how long an actual trip will take.</p>`+
-  item('What does the map show?',`<p>Choose a state, then a ZIP area. Darker colors indicate higher values for the selected measure. Gray means no qualifying records. Hatching means the model has no route for this measure.${meta.estimates?' Dots identify a separate ZIP estimate.':''}</p><p>ZIP areas follow the Census Bureau’s 2020 ZIP Code Tabulation Areas. They approximate postal ZIPs and may cross states. We show each state’s portion separately. ${anchor('https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html','Census ZIP definitions')}</p>`,true)+
-  item('Where does each drive start?',`<p><b>Residential parcels.</b> We check identifiers, remove duplicate records and apply local rules for residential use. Some boundary-only sources require a mapped residential building inside a parcel. Each qualifying record counts once. The study uses ${fmt(meta.sources)} parcel sources with varying dates and coverage.</p><p><b>Census housing.</b> A 2020 block’s internal point represents every housing unit in that block, including vacant units. Some homes can be far from this point. ${anchor('https://www2.census.gov/geo/tiger/TIGER2025/TABBLOCK20/','Census block data')}</p><p>Read each layer separately. Combining their counts would double-count places.</p>`)+
-  (meta.estimates?item('How are ZIP gaps estimated?',`<p>Only state and ZIP combinations with zero qualifying parcels are eligible. We place 2020 Census blocks with housing into a 1 km² equal-area grid. For each occupied cell we choose the block point nearest its center, breaking ties by block ID, before checking routes. Each cell counts once.</p><p>Turn off <b>Estimate ZIP gaps</b> to see parcels alone. Grid estimates stay out of parcel totals and never replace missing parcel routes. Check both the number of successful pairs and the share of sampled cells with both routes. ${anchor('./data/estimates/method.json','Calculation and counts')}</p>`):'')+
-  item('How are destinations and roads chosen?',`<p>The saved Adult Congenital Heart Association directory has ${fmt(meta.sites)} eligible locations, including ${fmt(meta.accredited)} individually accredited sites. An affiliated location does not automatically share accreditation.</p><p>Each starting point needs an eligible road within 300 meters. Each clinic needs one within 500 meters. We search for the fastest connected route to each group across U.S. state lines. Mileage follows that route. The model accounts for road class, speed and direction. It excludes traffic, turn restrictions, parking, ferries and foreign roads.</p>`)+
-  item('What goes into a median or percentage?',`<p>Drive-time and distance medians include only successful routes for the selected destination. The over-an-hour share uses that same group. Missing-route percentages include all starting points in the denominator. Both-route coverage includes every eligible record or unit in that layer.</p><p>Subtract each any-site drive from the corresponding accredited drive, then take the median of those differences. We calculate larger regions from their underlying observations. Adding ZIP medians would distort the answer.</p><p><button class="jump" data-comparison>See the paired calculation for this area</button></p>`)+
-  item('How does location search work?',`<p>ZIP, city and coordinate searches run in this tab. An address ending in a ZIP uses that area. If you explicitly select the Census address search, the address goes to the U.S. Census Bureau. A matched ZIP provides an area summary only.</p>`)+
-  '<p class="traceFoot"><button class="jump" data-section="sources">Inspect sources for '+clean(areaLabel())+'</button></p>','methods')
-}
 function row(title,right){return '<div class="linkrow"><span>'+title+'</span>'+right+'</div>'}
 function exportOptions(){
- const sub=ST!=='US',choice=current(),basis=housing?'Census housing units':'Residential parcels'
- const grids=tbl.filter(isGrid).length
- const feed=(name,key,base=endpoint)=>row(name,anchor(base+key+'.csv','CSV',true)+anchor(base+key+'.json','JSON')+'<button data-copy="'+base+key+'.json">Copy URL</button>')
- const st=sub?ST:'VA',gridState=sub?ST:'TX'
- openDialog('Export data',
-  `<p><strong>${clean(areaLabel())}</strong> · ${isGrid(choice)?'ZIP estimate':basis} · ${clean(meta.snapshot)}</p>`+
-  (choice?row('Selected area','<button data-file="one">CSV</button><button data-file="json">JSON</button>'):'<p>No summary is available for this area in the current layer.</p>')+
-  (tbl.length>grids?row('Filtered '+(housing?'housing':'parcel')+' table · '+fmt(tbl.length-grids)+' rows','<button data-file="table">CSV</button>'):'')+
-  (grids?row('Filtered ZIP estimates · '+fmt(grids)+' rows','<button data-file="grid">CSV</button>'):'')+
-  '<p class="traceFoot">Table exports include all pages in the current sort order. Import ZIP codes as text to keep leading zeros. Blank measurements are unavailable.</p>'+
-  '<h3>Data feeds</h3><p>These URLs follow the snapshot served by this site and its access permissions.</p>'+
-  feed(basis+' · United States','national')+feed('State summaries','states')+feed(clean(states[st].state_name)+' ZIP areas'+(sub?'':' · example'),'zip/'+st)+
-  row('All ZIP areas',anchor(endpoint+'zip_areas.csv','CSV',true))+
-  (meta.estimates?'<h3>ZIP estimates</h3><p>Grid results count sampled cells. Keep these files separate from parcel and Census summaries.</p>'+
-   row('All parcel gaps',anchor('./data/estimates/zip_areas.csv','CSV',true)+anchor('./data/estimates/method.json','Method'))+
-   row(clean(states[gridState].state_name)+' estimates',anchor('./data/estimates/zip/'+gridState+'.json','JSON')+'<button data-copy="./data/estimates/zip/'+gridState+'.json">Copy URL</button>'):'')+
-  '<details class="method-item"><summary>Other layers, sources and checks</summary>'+
-  feed(housing?'Parcels by state':'Housing units by state','states',housing?'./data/':'./data/housing/')+feed('ACHA locations','clinics','./data/')+
-  row('County coverage',anchor('./data/county_coverage.csv','CSV',true)+anchor('./data/coverage.json','JSON'))+
-  row('County parcel summaries',anchor('./data/counties.csv','CSV',true))+row('Census sources by state',anchor('./data/housing/sources.csv','CSV',true))+
-  row('Parcel source register',anchor('./data/sources.csv','CSV',true))+row('Credits and license terms',anchor('./data/credits.csv','CSV',true))+
-  row('Candidate parcel catalog',anchor('./data/openaddresses_parcel_catalog.csv','CSV',true))+row('Parcel checks',anchor('./data/validation.csv','CSV',true))+
-  '<p>Publisher terms vary. The catalog includes candidate sources outside the study.</p></details>'+
-  row('Snapshot and file index',anchor('./data/manifest.json','JSON')+'<button data-copy="./data/manifest.json">Copy URL</button>')+
-  '<p id="copied" role="status"></p>','files')
+ showExports(viewContext(),openDialog,{anchor,clean,fmt,states,tbl,isGrid,row})
 }
-
 function download(mode){
+ const json=mode==='json'||mode.endsWith('-json')
+ mode=mode.replace(/-json$/,'')
  let records=mode==='table'?tbl.filter(r=>!isGrid(r)):mode==='grid'?tbl.filter(isGrid):[current()]
  if(!records.length||!records[0])return
  records=records.map(r=>({
@@ -434,10 +407,9 @@ function download(mode){
   ...(isGrid(r)?{few_paired_routes:r.accredited_routes>0&&r.accredited_routes<5,low_paired_coverage:r.accredited_routes>0&&r.accredited_routes<r.sample_cells/2}: {})
  }))
  let cols=[...new Set(records.flatMap(Object.keys))],quote=x=>'"'+String(x??'').replaceAll('"','""')+'"',line=r=>r.map(quote).join(',')
- let json=mode==='json',text=json?JSON.stringify(records,null,2):'\ufeff'+[line(cols),...records.map(r=>line(cols.map(k=>r[k])))].join('\r\n')
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:json?'application/json':'text/csv'}))
- a.download='HeartAccess-'+(isGrid(records[0])?'ZIP-estimates-':housing?'Housing-':'Parcels-')+ST+(['grid','table'].includes(mode)?'-comparison':Z?'-'+Z:'-summary')+(json?'.json':'.csv')
- a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ const text=json?JSON.stringify(records,null,2):'\ufeff'+[line(cols),...records.map(r=>line(cols.map(k=>r[k])))].join('\r\n')
+ const name='HeartAccess-'+(isGrid(records[0])?'ZIP-estimates-':housing?'Housing-':'Parcels-')+ST+(['grid','table'].includes(mode)?'-comparison':Z?'-'+Z:'-summary')+(json?'.json':'.csv')
+ saveText(name,text,json?'application/json':'text/csv')
 }
 function hover(e){
  const k=e.target.dataset.id,id=e.target.dataset.cl,t=$('tip')
@@ -494,15 +466,10 @@ function init(){
  if(housing)document.querySelector('.fine').textContent='Each 2020 Census housing unit has equal weight. Drives start at a representative point in its Census block. Individual homes may be closer or farther away. ZIP areas approximate postal ZIP codes. Vacant units are included.'
  $('release').textContent=new Date(meta.snapshot+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',year:'numeric',month:'long',day:'numeric'})
  $('home').onclick=()=>navigate()
- $('methods').onclick=()=>explain();$('feeds').onclick=feeds;$('export').onclick=exportOptions
+ $('cite').onclick=sections.cite;$('export').onclick=exportOptions
  $('close').onclick=()=>$('dialog').close()
  $('dialog').onclick=async e=>{
-   if(e.target.dataset.copy){
-    let link=new URL(e.target.dataset.copy,document.baseURI).href
-    const status=$('copied')
-    try{await navigator.clipboard.writeText(link);status.textContent='URL copied.'}catch{status.textContent=link}
-    if(status.isConnected)status.scrollIntoView({block:'nearest'})
-   }
+   if(e.target.dataset.copy)await copyText(e.target,new URL(e.target.dataset.copy,document.baseURI).href)
    if(e.target.dataset.file)download(e.target.dataset.file)
    if(e.target===$('dialog')){
     const b=$('dialog').getBoundingClientRect()
@@ -563,14 +530,22 @@ function init(){
  }
  function route(){const [s,z]=location.hash.slice(1).split('/');return navigate(states[s]?s:'US',/^\d{5}$/.test(z)?z:'',false)}
  window.onpopstate=()=>{showGaps=!!meta.estimates&&!housing&&new URLSearchParams(location.search).get('gaps')!=='off';$('gaps').checked=showGaps;route()}
- route().then(()=>window.dispatchEvent(new Event('atlas-ready')))
+ route().then(()=>{
+  const panel=options.get('panel')
+  if(Object.hasOwn(sections,panel)){
+   const url=new URL(location.href)
+   url.searchParams.delete('panel');history.replaceState({},'',url)
+   sections[panel]()
+  }
+  window.dispatchEvent(new Event('atlas-ready'))
+ })
  setInterval(async()=>{if(document.hidden)return;try{let n=await get('./data/manifest.json');if(n.version!==meta.version)message('A newer data release is available. Reload to use it.')}catch{}},300000)
 }
 async function boot(){
  $('loading').hidden=false
  const [m,u,r,geo,l,cl,bs,cov]=await Promise.all([get('./data/manifest.json'),get(endpoint+'national.json'),get(endpoint+'states.json'),bin('us'),get('./shapes/labels.json'),get('./data/clinics.json'),bin('states'),get('./data/coverage.json').catch(()=>({}))])
  meta=m;countyStats=cov;us=u[0];states=Object.fromEntries(r.map(i=>[i.state,i]));polys=geo;labels=l;clinics=Object.fromEntries(cl.map(c=>[c.clinic_id,c]));borders=bs
- $('revision').textContent=meta.sources+' parcel sources'
+ $('revision').textContent=housing?(meta.housing?fmt(meta.housing.blocks)+' Census blocks':'2020 Census housing'):fmt(meta.sources)+' parcel sources'
  placesReady=bin('places').then(a=>{
   places=a;gaz={}
   for(let t of a){gaz[asID(t[1],t[0])]=t;t.push(strip(t[2]+' '+t[1]),strip(t[3]+' '+t[1]))}
