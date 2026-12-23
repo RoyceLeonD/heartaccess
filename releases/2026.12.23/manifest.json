@@ -1,0 +1,429 @@
+{
+  "version": "2026.12.23",
+  "lookup_id": "4ec576e7a1568e79",
+  "method": "acha-drive-v1",
+  "snapshot": "2026-12-23",
+  "directory_snapshot": "2026-12-19",
+  "road_extracts": [
+    "2026-12-18",
+    "2026-12-19"
+  ],
+  "geography": "2020 ZCTA / TIGER 2025",
+  "publication": "aggregate-only",
+  "parcel_shards": [],
+  "has_grid": true,
+  "counts": {
+    "parcels": 64373071,
+    "parcel_sources": 530,
+    "housing_units": 140498736,
+    "grid_cells": 714778
+  },
+  "units": {
+    "time": "minutes",
+    "distance": "miles",
+    "rates": "percent"
+  },
+  "keys": [
+    "state",
+    "zcta",
+    "cohort"
+  ],
+  "inputs": {
+    "datasets/access/grid/2026.12.23/method.json": {
+      "bytes": 4605,
+      "sha256": "333fd2fe0869eef63dc507459c076160c722828107cb9b29feca1d26bc3db6f5"
+    },
+    "datasets/access/grid/2026.12.23/zip/east-north-central.csv": {
+      "bytes": 169042,
+      "sha256": "e9895e331533979f32fe67c6f5b0bd1d5d181f307af29d0359e9a322999ad884"
+    },
+    "datasets/access/grid/2026.12.23/zip/east-south-central.csv": {
+      "bytes": 230698,
+      "sha256": "c00c6562ddb8b8bb3c4b7a17c43a5c744180421f55f25c9f24fc699658b80545"
+    },
+    "datasets/access/grid/2026.12.23/zip/middle-atlantic.csv": {
+      "bytes": 249043,
+      "sha256": "531c44d8946f675d770f6929ecf2f33019306febb3c4e8d021e0934987f1b22c"
+    },
+    "datasets/access/grid/2026.12.23/zip/mountain.csv": {
+      "bytes": 134793,
+      "sha256": "59bf2be95c77e99d1c175035015331771a6ec6b7d6ea7a194ac51eb4cc387420"
+    },
+    "datasets/access/grid/2026.12.23/zip/new-england.csv": {
+      "bytes": 32895,
+      "sha256": "81b13e0e06e905cdc3bf526893525403f8d69a20484c052f8f5f0b0d132a3cf0"
+    },
+    "datasets/access/grid/2026.12.23/zip/pacific.csv": {
+      "bytes": 114743,
+      "sha256": "f8a05099e33924335893176b7845e2070e2a8b7ababd2df04015cc5d2f8e6ab2"
+    },
+    "datasets/access/grid/2026.12.23/zip/south-atlantic.csv": {
+      "bytes": 237936,
+      "sha256": "0606ebb5c045162f6ed80ab3a24dc929b5dd2acc0f6486bad73c5c5cb042ac92"
+    },
+    "datasets/access/grid/2026.12.23/zip/west-north-central.csv": {
+      "bytes": 343313,
+      "sha256": "5fafa4f05a9895ad003f924559dc00709ba7fd3a73f1f4ee0caa8b09b4bfdea8"
+    },
+    "datasets/access/grid/2026.12.23/zip/west-south-central.csv": {
+      "bytes": 358838,
+      "sha256": "29b1be6bb715426207b99729bb48af08ebafd12d852dcf22503f579eb8b43b02"
+    },
+    "datasets/access/housing/2026.12.23/national.csv": {
+      "bytes": 1073,
+      "sha256": "62a02f8e3a4f1824d045b451285b39b99eaf6c61966ff1019ea99382bdcc8acd"
+    },
+    "datasets/access/housing/2026.12.23/states.csv": {
+      "bytes": 14410,
+      "sha256": "fceb7ba1c2bdbdb5a6d65e1671d0b02b8f1c54a93a531935d1db2a1776852b54"
+    },
+    "datasets/access/housing/2026.12.23/zip/east-north-central.csv": {
+      "bytes": 1040880,
+      "sha256": "669ed911677e1e9f0d1a5a4c11fde682b586694a2e609f2b89c93c176ba86ba1"
+    },
+    "datasets/access/housing/2026.12.23/zip/east-south-central.csv": {
+      "bytes": 513523,
+      "sha256": "670765ccf0ad18adcc019ddff5f49e34c1ef4033579d8b71e8315939ecf6baa2"
+    },
+    "datasets/access/housing/2026.12.23/zip/middle-atlantic.csv": {
+      "bytes": 860527,
+      "sha256": "b4e7e0bece71727866bd9e31d8db15c27d276e4b7303cfe84427dc24af7061cf"
+    },
+    "datasets/access/housing/2026.12.23/zip/mountain.csv": {
+      "bytes": 543157,
+      "sha256": "91527f8ad2fa8c1b4b3c815db9c8b6caa45fee9e6bbc8676c9aa1b0a0033caee"
+    },
+    "datasets/access/housing/2026.12.23/zip/new-england.csv": {
+      "bytes": 377522,
+      "sha256": "32d9af0dd4ea7d5b78523f915e27833e5d80826d5e86e0d9b2ca5bdf09fa193b"
+    },
+    "datasets/access/housing/2026.12.23/zip/pacific.csv": {
+      "bytes": 609877,
+      "sha256": "e27cfc81ae2ae14a680747c3e31c345da6d9a2a61f93cddb3341af98eda8aa87"
+    },
+    "datasets/access/housing/2026.12.23/zip/south-atlantic.csv": {
+      "bytes": 1085675,
+      "sha256": "0ae2fbc1d53c5bb9f926abb3ecba311edc0358f031a5945864e8c4c935213a88"
+    },
+    "datasets/access/housing/2026.12.23/zip/west-north-central.csv": {
+      "bytes": 1016382,
+      "sha256": "e73eb2484cc33570251eed76a6e1acfffb357c7098da17bbd0cc9b48ff2314c3"
+    },
+    "datasets/access/housing/2026.12.23/zip/west-south-central.csv": {
+      "bytes": 771149,
+      "sha256": "9bf739108c24059a2e21cdea0b7ab5aa311a78f9486de7bb0196f41028b0383d"
+    },
+    "datasets/access/parcels/2026.12.23/counties.csv": {
+      "bytes": 485824,
+      "sha256": "4a32c4d071840c9473cd156ec691888d41becc0c28f820067c825eaed5d4032e"
+    },
+    "datasets/access/parcels/2026.12.23/national.csv": {
+      "bytes": 1017,
+      "sha256": "7a24d19fc7662cda3b2ce62b5d64dd2892e556a12ed2d0e7ead734ba2997d072"
+    },
+    "datasets/access/parcels/2026.12.23/states.csv": {
+      "bytes": 15189,
+      "sha256": "87cdcc8c5c819797a245547fdfbab0a7ba819ef7141a0b898ea153384a282885"
+    },
+    "datasets/access/parcels/2026.12.23/zip/east-north-central.csv": {
+      "bytes": 769512,
+      "sha256": "e9cb959272fb2d88658f740e7e9abf1229cef0c7674b3f625728c4afe0e4a648"
+    },
+    "datasets/access/parcels/2026.12.23/zip/east-south-central.csv": {
+      "bytes": 181439,
+      "sha256": "1535e99c186012c2f59398b034b752b749479fbd3c9e8b780628c576a4d32286"
+    },
+    "datasets/access/parcels/2026.12.23/zip/middle-atlantic.csv": {
+      "bytes": 494682,
+      "sha256": "bf1c2a54a4fea799c4f654a9c3ec1290dbded010d2af887f98e86aae9b3fa24f"
+    },
+    "datasets/access/parcels/2026.12.23/zip/mountain.csv": {
+      "bytes": 336374,
+      "sha256": "8f78cf35e2ac47de321a0b7258cf5804ab13067ff06b94d2067b6e1fd224cb57"
+    },
+    "datasets/access/parcels/2026.12.23/zip/new-england.csv": {
+      "bytes": 313824,
+      "sha256": "cf5bf2bad76b61d691f0cc9e6a5b3df46130f506d09ac4ecf6bc65c1e67dabdd"
+    },
+    "datasets/access/parcels/2026.12.23/zip/pacific.csv": {
+      "bytes": 429741,
+      "sha256": "24159f71b9d5a8548e760cb9e883e170995c7e0687ac9d691e531ac6b9cfb16e"
+    },
+    "datasets/access/parcels/2026.12.23/zip/south-atlantic.csv": {
+      "bytes": 719660,
+      "sha256": "507a6d4d3b6eb88f2cc4c4ab263319ff877d339ee896cf689c106fb62e459c28"
+    },
+    "datasets/access/parcels/2026.12.23/zip/west-north-central.csv": {
+      "bytes": 519829,
+      "sha256": "1f2d29997a5961e75b25515a768c25f14e416ab942181d330d1fb340f90a4c7c"
+    },
+    "datasets/access/parcels/2026.12.23/zip/west-south-central.csv": {
+      "bytes": 260836,
+      "sha256": "b23a5f8b6fac03caf90f4c629038f5d059516842749530e2128d89f9affed83f"
+    },
+    "datasets/clinics/sources/2026.12.23/clinics.csv": {
+      "bytes": 190570,
+      "sha256": "a67bf1bd2f43645d77bf0c68e1b54e6fbb928b956aa4254f708618fd8c9d6acb"
+    },
+    "datasets/housing/sources/2026.12.23/sources.csv": {
+      "bytes": 9368,
+      "sha256": "ce900e6762f9f7bd664bba7fbcfe045615b7d5749039ea9ac4163a3a5c1fa8c0"
+    },
+    "datasets/lookups/snapshots/2026.12.23/manifest.json": {
+      "bytes": 5073,
+      "sha256": "814ad3d170b5d6e24055c3b1a8f70e84b945182c4de1c5b156f8324e834eeed7"
+    },
+    "datasets/parcels/coverage/2026.12.23/changes.csv": {
+      "bytes": 11523,
+      "sha256": "d8fdf984b99578e251067c097683de7494490ddd3e28c8fd6709f7154303321a"
+    },
+    "datasets/parcels/coverage/2026.12.23/county_coverage.csv": {
+      "bytes": 169030,
+      "sha256": "f942ca63291d550a0987c331634ececa306220fcfd697f972ad7737f424e5b79"
+    },
+    "datasets/parcels/coverage/2026.12.23/coverage.json": {
+      "bytes": 6341,
+      "sha256": "53cd2256a8bfb7bfe3331640d1fb51d569b3fcd12226f2d279d9a83a99370c23"
+    },
+    "datasets/parcels/sources/2026.12.23/Basesheet-LICENSE.txt": {
+      "bytes": 1071,
+      "sha256": "221fcde8494e386d215df8050b84950c61b54aeb30d3b248ee64491b45d9520f"
+    },
+    "datasets/parcels/sources/2026.12.23/OpenAddresses-LICENSE.txt": {
+      "bytes": 419,
+      "sha256": "9e90a0117df55c4dd3f1bace28c79a25da71832035f3d7304548d573cc627a22"
+    },
+    "datasets/parcels/sources/2026.12.23/credits.csv": {
+      "bytes": 238801,
+      "sha256": "cd73016d19b34e0294dd05b653db9886bf1fd7123c42c4ba48ffdbd46e50109f"
+    },
+    "datasets/parcels/sources/2026.12.23/openaddresses_parcel_catalog.csv": {
+      "bytes": 421580,
+      "sha256": "fca3bf58a2082b20eafff24de3a0a9d6a21ace9e62e076576faa562508ce05ba"
+    },
+    "datasets/parcels/sources/2026.12.23/selection.csv": {
+      "bytes": 93808,
+      "sha256": "da0352f0fceb2dd7a0bae4397ecd806ec03c554830e075e8e84ce0173dce3aa3"
+    },
+    "datasets/parcels/sources/2026.12.23/sources.csv": {
+      "bytes": 282542,
+      "sha256": "a368bc0a3edb91df162d66068addcebcb6c72146d9fe5529509261c21bbc889e"
+    },
+    "datasets/parcels/sources/2026.12.23/validation.csv": {
+      "bytes": 80168,
+      "sha256": "0aa40b3cd4f8ade49c9e5b7f2dcc23ac22bc9c6545759440a827968cfbdd8ccf"
+    },
+    "datasets/roads/sources/2026.12.23/road_extracts.csv": {
+      "bytes": 6850,
+      "sha256": "968cc41bcf3882186b1288f677ebeaacb98ea2ebea45b70fe84d5b1e72ae9714"
+    },
+    "datasets/zip/boundaries/2025/AK.tsv": {
+      "bytes": 463307,
+      "sha256": "570ed1af647a64ec841d04f16f68345dd3857c63740a3373352ed3cc30e1fcc8"
+    },
+    "datasets/zip/boundaries/2025/AL.tsv": {
+      "bytes": 573417,
+      "sha256": "dcc83617aff6e4d853dc5e2b3fe506daec96c0d98ea9c89825c5ad8aaf0879df"
+    },
+    "datasets/zip/boundaries/2025/AR.tsv": {
+      "bytes": 615351,
+      "sha256": "49bc5c3ac4112028c94ec079e438f57cd3a6aff45a76c7e22102ec49e21a46e5"
+    },
+    "datasets/zip/boundaries/2025/AZ.tsv": {
+      "bytes": 323826,
+      "sha256": "566b387ea04e947540b323fd001c3fe5a5a39fb57ed29c90f553392daeb2dea9"
+    },
+    "datasets/zip/boundaries/2025/CA.tsv": {
+      "bytes": 880119,
+      "sha256": "3365c78729ddb96e1a904a33ad27abf3da8c3004edd917e380bd9cb8480b61a5"
+    },
+    "datasets/zip/boundaries/2025/CO.tsv": {
+      "bytes": 500581,
+      "sha256": "232ac6b1ad7ce3adc9b9734b527fbefe9fc4c54534e1eb866dc67bdcdce840df"
+    },
+    "datasets/zip/boundaries/2025/CT.tsv": {
+      "bytes": 189216,
+      "sha256": "7cafbd73d728b2cb31b7f8c5fe37afc0f3180f90f61befc6001be6e53a3e0d95"
+    },
+    "datasets/zip/boundaries/2025/DC.tsv": {
+      "bytes": 20421,
+      "sha256": "e2e51b6cbd8b6919846ece8e98336ec7e353e386ae01c94050aba6a2b639ae01"
+    },
+    "datasets/zip/boundaries/2025/DE.tsv": {
+      "bytes": 79410,
+      "sha256": "816b901d171c3209ec7e2f0f6bd0ffe312798ddc28ef133e51990b7627edcfe9"
+    },
+    "datasets/zip/boundaries/2025/FL.tsv": {
+      "bytes": 378600,
+      "sha256": "1a77de77f0bf6bd79eb27227339dfbbdcf6bc8687dafc3cf11ceef835863787d"
+    },
+    "datasets/zip/boundaries/2025/GA.tsv": {
+      "bytes": 630987,
+      "sha256": "4f99bd7ba09fe5f3ea7bd11988edaf2a8407fe5343d4401faec991ce7b86167c"
+    },
+    "datasets/zip/boundaries/2025/HI.tsv": {
+      "bytes": 64897,
+      "sha256": "45ee5c703560a175fe610f532985d16912c4d1afa4bd3408cc115324c7b53c6d"
+    },
+    "datasets/zip/boundaries/2025/IA.tsv": {
+      "bytes": 621732,
+      "sha256": "39218a1ab1418c006893149d715f6a20957f71bb32e1af10e9bbf1f966667369"
+    },
+    "datasets/zip/boundaries/2025/ID.tsv": {
+      "bytes": 283964,
+      "sha256": "f6c9a1c1a1e256cd92194b55964fb4b162e339579a834ef15ad8222c332cfd7f"
+    },
+    "datasets/zip/boundaries/2025/IL.tsv": {
+      "bytes": 643011,
+      "sha256": "a99989e6dc6f4f69c315d0a26feda06950fc1900ff5909f3db6e2b4115af95c6"
+    },
+    "datasets/zip/boundaries/2025/IN.tsv": {
+      "bytes": 503906,
+      "sha256": "267c486d51bbc396c1ae65df2de451a137c533d5c36357ff8f6b79d96a2a2559"
+    },
+    "datasets/zip/boundaries/2025/KS.tsv": {
+      "bytes": 437184,
+      "sha256": "20eadf1c5ae52746e0d8c446b15fa4f1cbf72b60922862a61b4fb1a28a8a8d2c"
+    },
+    "datasets/zip/boundaries/2025/KY.tsv": {
+      "bytes": 754681,
+      "sha256": "49365051632fbdb95d958aebb7a0f5d691558b560a0d4d5d7bbb1a50f71d5fdf"
+    },
+    "datasets/zip/boundaries/2025/LA.tsv": {
+      "bytes": 446589,
+      "sha256": "68e56420d0a2b29103db967ceca57bb00f44763e77fce6399262aa2213b0990f"
+    },
+    "datasets/zip/boundaries/2025/MA.tsv": {
+      "bytes": 263229,
+      "sha256": "79e8d6d09e0ca19aa7dd6927215ba4a13df81cb9756c0e17927db767060e863d"
+    },
+    "datasets/zip/boundaries/2025/MD.tsv": {
+      "bytes": 442442,
+      "sha256": "2e50d7c79b6b18affcbc71a89615ed5a2382918b762b9e425cf694aaf9a42ff7"
+    },
+    "datasets/zip/boundaries/2025/ME.tsv": {
+      "bytes": 178754,
+      "sha256": "22ca50c5d4b8e4c43956605affe1ddcde5f257df60935be92d3a50842be00169"
+    },
+    "datasets/zip/boundaries/2025/MI.tsv": {
+      "bytes": 504386,
+      "sha256": "0349f84616ba31daa4a9d5859ea7301dc3d80c4b6be990bf77630bc5b95eb9d6"
+    },
+    "datasets/zip/boundaries/2025/MN.tsv": {
+      "bytes": 537146,
+      "sha256": "0319adf93d07dc7f30468bd744fcd3f4ca8c47d8ff448bee96d83ff980d2451d"
+    },
+    "datasets/zip/boundaries/2025/MO.tsv": {
+      "bytes": 758920,
+      "sha256": "e390e0ccc9ccc3cfc37fb3813d1cc014109996a0cc0d57aeaf04e07e2e58ba64"
+    },
+    "datasets/zip/boundaries/2025/MS.tsv": {
+      "bytes": 409287,
+      "sha256": "6a20524338240e3d9eeb81d9423829404f2bd8469693d9eab4016996bc7ef519"
+    },
+    "datasets/zip/boundaries/2025/MT.tsv": {
+      "bytes": 493229,
+      "sha256": "bfd59480a21bbaffd5876a545f18839c6063052197984b97b8821b8a4be4ef2a"
+    },
+    "datasets/zip/boundaries/2025/NC.tsv": {
+      "bytes": 727230,
+      "sha256": "6cff31d5cc34ce76f26e813fdf700480e1fd0283652cd8a5a14c6f639b07f896"
+    },
+    "datasets/zip/boundaries/2025/ND.tsv": {
+      "bytes": 329914,
+      "sha256": "7fbd6bc72079f4e5b78141936a3ba4f29e4df0455260aff77c4b5404919f521d"
+    },
+    "datasets/zip/boundaries/2025/NE.tsv": {
+      "bytes": 360294,
+      "sha256": "169c2e0d02c4c069547a8c941e26280f220b5e6d23f0c538f3a7665dfc9d56e4"
+    },
+    "datasets/zip/boundaries/2025/NH.tsv": {
+      "bytes": 113532,
+      "sha256": "1d49e4a830205bfb84ca8d3cc57e1a2c477a1b31c5111aa8165ee1f13f8ac5f4"
+    },
+    "datasets/zip/boundaries/2025/NJ.tsv": {
+      "bytes": 296943,
+      "sha256": "815bc95a13c5f7719b0e55d5e6e3750a0752712e9f0baba3b19f7b2d33b8b7bf"
+    },
+    "datasets/zip/boundaries/2025/NM.tsv": {
+      "bytes": 338429,
+      "sha256": "2ce1d7239990c57a2cddf62644c918219333b25bec1cc533760563a7c69821b8"
+    },
+    "datasets/zip/boundaries/2025/NV.tsv": {
+      "bytes": 127914,
+      "sha256": "9e7dd730acbb2e2bc0f8bbc36c97bdfa39f2d37e9792578533cb7c0dc77aef4a"
+    },
+    "datasets/zip/boundaries/2025/NY.tsv": {
+      "bytes": 877291,
+      "sha256": "62e755d02b4f175c99672cbbb3fde2c238bd410705d33297d7107a82f86dfd74"
+    },
+    "datasets/zip/boundaries/2025/OH.tsv": {
+      "bytes": 795378,
+      "sha256": "c7ed32a3cd5583824d04507afaba20408ca8cd08252caaecf0c3ec3e7c7bf0b7"
+    },
+    "datasets/zip/boundaries/2025/OK.tsv": {
+      "bytes": 496853,
+      "sha256": "42684c55074d8188e55299dcde7f21b25b3c5654c40eeab8192599ad8bc1ecb0"
+    },
+    "datasets/zip/boundaries/2025/OR.tsv": {
+      "bytes": 564012,
+      "sha256": "a18d7cc1ccdb5b8a3c00de62b94ab2161ab37a7ffbd782fb175540d09a5a2343"
+    },
+    "datasets/zip/boundaries/2025/PA.tsv": {
+      "bytes": 1343417,
+      "sha256": "8f1e48410d685b77588b9250b6fad85e2f237e3d2f1d90cd83fd8ae143337729"
+    },
+    "datasets/zip/boundaries/2025/RI.tsv": {
+      "bytes": 60614,
+      "sha256": "ea18beaf0e4182e7948d84552c8ce793ea0340c82991b70a79b83c1b0c0814c8"
+    },
+    "datasets/zip/boundaries/2025/SC.tsv": {
+      "bytes": 491484,
+      "sha256": "64bfeee06401301f9f77a22e17cd51f9d0eaee318b7ca16c680b62183cfe3613"
+    },
+    "datasets/zip/boundaries/2025/SD.tsv": {
+      "bytes": 338313,
+      "sha256": "eaa667ac628be9767d3f38b93e54f108404cc3402d62dbda08eaae378a79a703"
+    },
+    "datasets/zip/boundaries/2025/TN.tsv": {
+      "bytes": 633620,
+      "sha256": "d98a1de6ffbb1db8fab1cafe8c1bdae8c3ffc5a4776b6ff3f4451c1be9544274"
+    },
+    "datasets/zip/boundaries/2025/TX.tsv": {
+      "bytes": 1259829,
+      "sha256": "7d5490a4ab1e748cf4b93d41d3f7eab32ce5bfb2f939f9f9442d9d1b9e091594"
+    },
+    "datasets/zip/boundaries/2025/UT.tsv": {
+      "bytes": 272327,
+      "sha256": "6f4fe49f1bfdfda9b7cd40efd0bce6513f4bbe33dd5dbb9054891c7fec780c4e"
+    },
+    "datasets/zip/boundaries/2025/VA.tsv": {
+      "bytes": 745432,
+      "sha256": "81dfcf58aba52dc5f31053194c6b12512655a087d5b67e48c47938c094e9f2c3"
+    },
+    "datasets/zip/boundaries/2025/VT.tsv": {
+      "bytes": 188029,
+      "sha256": "414ae751644bbbcfe0909bc9c822a82d1cca45981bdfa2bf43114b2aeabc4019"
+    },
+    "datasets/zip/boundaries/2025/WA.tsv": {
+      "bytes": 552460,
+      "sha256": "7641ad9fc40ae0eb1d03c4f5e1553d558bd7030552ac0d4532cc9b51c5fba389"
+    },
+    "datasets/zip/boundaries/2025/WI.tsv": {
+      "bytes": 590095,
+      "sha256": "58686a2d264ec87f763427581128fca1a5d807691368b46fbd82eb78167482db"
+    },
+    "datasets/zip/boundaries/2025/WV.tsv": {
+      "bytes": 601307,
+      "sha256": "d94018b1acbdec8db6972bab59c663928431f836350b60882fe1b1e0b084b7aa"
+    },
+    "datasets/zip/boundaries/2025/WY.tsv": {
+      "bytes": 347319,
+      "sha256": "410565e16afe5b988bd36981007a53771805f1028edb3776aeaa554cbaedecfa"
+    },
+    "datasets/zip/boundaries/2025/states.json": {
+      "bytes": 727948,
+      "sha256": "6ab9ba8859b1c1033da6d2175ec608805ea5106750ba4a28a652d981290d5541"
+    }
+  }
+}

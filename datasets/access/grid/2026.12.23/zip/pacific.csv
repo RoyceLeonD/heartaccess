@@ -1,0 +1,848 @@
+cohort,state,state_name,zcta,place,parcel_records,source_blocks,sample_cells,clinic_routes,clinic_missing_pct,median_clinic_minutes,median_clinic_miles,clinic_pct_over_60,top_clinic_id,top_clinic_cells,accredited_routes,accredited_missing_pct,median_accredited_minutes,median_accredited_miles,accredited_pct_over_60,top_accredited_id,top_accredited_cells,paired_pct,median_extra_minutes,delta_30_pct,clinic_only,no_road_300m,no_path,estimate_status,few_paired_routes,low_paired_coverage
+zip_grid_1km,AK,Alaska,99505,Jber,0,34,8,7,12.5,15.27,10.14,0.0,7802,7,0,100.0,,,,,0,0.0,,,7,1,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99506,Jber,0,42,13,12,7.69,11.57,6.92,0.0,7802,12,0,100.0,,,,,0,0.0,,,12,1,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99513,Anchorage,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,AK,Alaska,99519,Anchorage,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99530,Anchorage,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,AK,Alaska,99546,Adak,0,13,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99547,Atka,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99548,Chignik Lake,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99549,Port Heiden,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99550,Port Lions,0,15,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99551,Akiachak,0,7,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99552,Akiak,0,7,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99553,Akutan,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99554,Alakanuk,0,8,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99555,Aleknagik,0,14,14,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,12,2,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99557,Aniak,0,44,33,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,33,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99558,Anvik,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99559,Bethel,0,91,41,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,21,20,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99561,Chefornak,0,5,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99563,Chevak,0,9,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99564,Chignik,0,8,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99565,Chignik Lagoon,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99566,Chitina,0,33,30,4,86.67,355.93,307.15,100.0,7802,4,0,100.0,,,,,0,0.0,,,4,26,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99569,Clarks Point,0,10,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99571,Cold Bay,0,12,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99573,Copper Center,0,55,50,18,64.0,203.57,204.35,100.0,7802,18,0,100.0,,,,,0,0.0,,,18,32,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99574,Cordova,0,51,32,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,20,12,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99575,Crooked Creek,0,7,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99576,Dillingham,0,54,34,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,22,12,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99578,Eek,0,8,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99579,Egegik,0,10,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99580,Ekwok,0,4,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99581,Emmonak,0,12,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99583,False Pass,0,4,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99585,Marshall,0,6,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99586,Gakona,0,60,58,9,84.48,232.6,230.3,100.0,7802,9,0,100.0,,,,,0,0.0,,,9,49,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99589,Goodnews Bay,0,4,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99590,Grayling,0,5,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99591,Saint George Island,0,8,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99602,Holy Cross,0,9,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99604,Hooper Bay,0,5,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99606,Iliamna,0,19,14,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,14,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99607,Kalskag,0,8,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99608,Karluk,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99609,Kasigluk,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99610,Kasilof,0,39,31,22,29.03,172.21,162.04,100.0,7802,22,0,100.0,,,,,0,0.0,,,22,9,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99612,King Cove,0,6,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99613,King Salmon,0,31,26,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,17,9,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99614,Kipnuk,0,11,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99615,Kodiak,0,157,55,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,25,30,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99620,Kotlik,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99621,Kwethluk,0,17,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99622,Kwigillingok,0,9,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99624,Larsen Bay,0,6,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99625,Levelock,0,8,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99626,Lower Kalskag,0,11,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99627,Mc Grath,0,26,15,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,15,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99628,Manokotak,0,9,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99630,Mekoryuk,0,4,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99632,Mountain Village,0,6,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,2,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99633,Naknek,0,12,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,9,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99634,Napakiak,0,7,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99635,Nikiski,0,8,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99636,New Stuyahok,0,11,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99637,Toksook Bay,0,11,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99638,Nikolski,0,4,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99640,Nondalton,0,10,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99641,Nunapitchuk,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99643,Old Harbor,0,8,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99644,Ouzinkie,0,10,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99647,Pedro Bay,0,10,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99648,Perryville,0,7,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99649,Pilot Point,0,5,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99650,Pilot Station,0,9,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99651,Platinum,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99653,Port Alsworth,0,6,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99655,Quinhagak,0,11,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99656,Red Devil,0,5,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99657,Russian Mission,0,10,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99658,Saint Marys,0,17,9,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99659,Saint Michael,0,9,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99660,Saint Paul Island,0,21,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99661,Sand Point,0,6,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99662,Scammon Bay,0,10,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99665,Shageluk,0,4,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99666,Nunam Iqua,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99668,Sleetmute,0,4,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99670,South Naknek,0,7,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99671,Stebbins,0,11,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99675,Takotna,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99677,Tatitlek,0,5,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99678,Togiak,0,11,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99679,Tuluksak,0,11,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99680,Tuntutuliak,0,6,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99681,Tununak,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99682,Tyonek,0,9,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99684,Unalakleet,0,40,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,11,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99685,Unalaska,0,23,9,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,6,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99686,Valdez,0,69,33,23,30.3,292.3,297.53,100.0,7802,23,0,100.0,,,,,0,0.0,,,23,10,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99690,Nightmute,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99691,Nikolai,0,4,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99692,Dutch Harbor,0,5,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99693,Whittier,0,9,5,2,60.0,66.03,58.5,100.0,7802,2,0,100.0,,,,,0,0.0,,,2,3,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99695,Anchorage,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99702,Eielson Afb,0,21,7,6,14.29,389.7,382.55,100.0,7802,6,0,100.0,,,,,0,0.0,,,6,1,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99704,Clear,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99706,Fairbanks,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99707,Fairbanks,0,3,3,2,33.33,421.12,414.56,100.0,7802,2,0,100.0,,,,,0,0.0,,,2,1,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99720,Allakaket,0,12,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99722,Arctic Village,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99724,Beaver,0,7,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99725,Ester,0,4,3,3,0.0,348.55,349.76,100.0,7802,3,0,100.0,,,,,0,0.0,,,3,0,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99726,Bettles Field,0,10,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99727,Buckland,0,10,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99730,Central,0,29,28,9,67.86,509.03,478.53,100.0,7802,9,0,100.0,,,,,0,0.0,,,9,19,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99732,Chicken,0,11,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,11,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99733,Circle,0,7,5,1,80.0,559.83,512.73,100.0,7802,1,0,100.0,,,,,0,0.0,,,1,4,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99734,Prudhoe Bay,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99736,Deering,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99737,Delta Junction,0,188,137,68,50.36,335.74,339.5,100.0,7802,68,0,100.0,,,,,0,0.0,,,68,69,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99738,Eagle,0,46,29,11,62.07,575.62,488.45,100.0,7802,11,0,100.0,,,,,0,0.0,,,11,18,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99739,Elim,0,17,9,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,9,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99740,Fort Yukon,0,45,14,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,14,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99741,Galena,0,18,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99742,Gambell,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99743,Healy,0,50,41,11,73.17,255.88,250.32,100.0,7802,11,0,100.0,,,,,0,0.0,,,11,30,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99744,Anderson,0,13,7,7,0.0,297.5,290.19,100.0,7802,7,0,100.0,,,,,0,0.0,,,7,0,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99745,Hughes,0,5,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99746,Huslia,0,17,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99748,Kaltag,0,13,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99749,Kiana,0,17,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99750,Kivalina,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99751,Kobuk,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99752,Kotzebue,0,68,20,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,13,7,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99753,Koyuk,0,16,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99754,Koyukuk,0,6,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99755,Denali National Park,0,18,17,7,58.82,243.08,239.57,100.0,7802,7,0,100.0,,,,,0,0.0,,,7,10,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99756,Manley Hot Springs,0,15,15,3,80.0,540.18,513.47,100.0,7802,3,0,100.0,,,,,0,0.0,,,3,12,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99757,Lake Minchumina,0,6,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99758,Minto,0,9,5,5,0.0,521.02,482.8,100.0,7802,5,0,100.0,,,,,0,0.0,,,5,0,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99759,Point Lay,0,6,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99760,Nenana,0,99,60,14,76.67,306.52,305.24,100.0,7802,14,0,100.0,,,,,0,0.0,,,14,46,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99761,Noatak,0,5,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99762,Nome,0,159,56,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,31,25,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99763,Noorvik,0,15,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99764,Northway,0,20,20,7,65.0,387.55,373.1,100.0,7802,7,0,100.0,,,,,0,0.0,,,7,13,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99765,Nulato,0,15,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99767,Rampart,0,6,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99768,Ruby,0,30,12,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,12,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99769,Savoonga,0,7,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99770,Selawik,0,14,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99771,Shaktoolik,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99772,Shishmaref,0,13,13,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,13,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99773,Shungnak,0,4,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99774,Stevens Village,0,4,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99776,Tanacross,0,8,5,1,80.0,343.43,331.59,100.0,7802,1,0,100.0,,,,,0,0.0,,,1,4,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99777,Tanana,0,18,8,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99778,Teller,0,9,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,2,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99780,Tok,0,112,65,26,60.0,330.91,319.75,100.0,7802,26,0,100.0,,,,,0,0.0,,,26,39,0,clinic_only,0,0
+zip_grid_1km,AK,Alaska,99781,Venetie,0,4,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99783,Wales,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99784,White Mountain,0,15,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99785,Brevig Mission,0,5,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99786,Ambler,0,8,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99788,Chalkyitsik,0,8,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99790,Fairbanks,0,10,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99791,Atqasuk,0,9,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99801,Juneau,0,345,103,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,37,66,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99820,Angoon,0,8,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99824,Douglas,0,26,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99825,Elfin Cove,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99826,Gustavus,0,19,16,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,11,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99829,Hoonah,0,22,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99830,Kake,0,15,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,11,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99832,Pelican,0,8,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99833,Petersburg,0,96,35,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,18,17,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99835,Sitka,0,137,48,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,22,26,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99836,Port Alexander,0,3,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99840,Skagway,0,75,13,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,8,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99841,Tenakee Springs,0,7,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99850,Juneau,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99903,Meyers Chuck,0,6,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99918,Coffman Cove,0,8,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99919,Thorne Bay,0,21,15,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,8,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99921,Craig,0,77,48,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,30,18,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99922,Hydaburg,0,13,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,4,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99923,Hyder,0,8,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,3,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99925,Klawock,0,28,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,8,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99926,Metlakatla,0,56,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,AK,Alaska,99927,Point Baker,0,4,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,1,no_path_or_road,0,0
+zip_grid_1km,CA,California,89010,Dyer,0,5,5,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,89060,Pahrump,0,4,3,2,33.33,174.15,189.48,100.0,7844,2,2,33.33,219.04,215.22,100.0,7146,2,66.67,44.89,100.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,89061,Pahrump,0,11,5,5,0.0,160.93,177.21,100.0,7844,5,5,0.0,209.87,213.83,100.0,7146,5,100.0,47.9,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,89439,Verdi,0,11,6,3,50.0,116.08,121.71,100.0,7168,3,3,50.0,116.08,121.71,100.0,7168,3,50.0,0.0,0.0,0,3,0,both,1,0
+zip_grid_1km,CA,California,90052,Los Angeles,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,90071,Los Angeles,0,9,2,2,0.0,6.5,4.02,0.0,7307,2,2,0.0,13.31,8.86,0.0,7015,2,100.0,6.81,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,90073,Los Angeles,0,4,3,3,0.0,3.65,1.52,0.0,7274,3,3,0.0,3.65,1.52,0.0,7274,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,90079,Los Angeles,0,1,1,1,0.0,6.67,4.04,0.0,7307,1,1,0.0,12.8,9.6,0.0,7015,1,100.0,6.13,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,90095,Los Angeles,0,3,2,2,0.0,3.01,1.16,0.0,7274,2,2,0.0,3.01,1.16,0.0,7274,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,90506,Torrance,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,90747,Carson,0,2,1,1,0.0,8.32,4.72,0.0,6991,1,1,0.0,24.35,21.85,0.0,7274,1,100.0,16.03,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,90822,Long Beach,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,90831,Long Beach,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,90840,Long Beach,0,1,1,1,0.0,14.67,12.03,0.0,6991,1,1,0.0,31.8,31.54,0.0,7274,1,100.0,17.13,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,91330,Northridge,0,3,2,2,0.0,17.13,15.32,0.0,7786,2,2,0.0,21.47,17.59,0.0,7274,2,100.0,4.33,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,91371,Woodland Hills,0,1,1,1,0.0,20.82,16.38,0.0,7274,1,1,0.0,20.82,16.38,0.0,7274,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,91752,Mira Loma,0,276,37,37,0.0,12.25,9.38,0.0,7627,37,37,0.0,23.08,19.6,0.0,7146,37,100.0,10.15,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,91905,Boulevard,0,91,65,32,50.77,63.8,65.38,84.38,7659,32,32,50.77,67.58,68.14,100.0,7190,32,49.23,3.78,0.0,0,33,0,both,0,1
+zip_grid_1km,CA,California,91948,Mount Laguna,0,10,8,2,75.0,58.38,55.09,0.0,7659,2,2,75.0,62.17,57.85,100.0,7190,2,25.0,3.78,0.0,0,6,0,both,1,1
+zip_grid_1km,CA,California,91962,Pine Valley,0,46,25,15,40.0,50.97,51.65,0.0,7659,15,15,40.0,54.75,54.42,20.0,7190,15,60.0,3.78,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,92055,Camp Pendleton,0,7,7,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,92092,La Jolla,0,1,1,1,0.0,3.35,1.24,0.0,7190,1,1,0.0,3.35,1.24,0.0,7190,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92096,San Marcos,0,1,1,1,0.0,32.67,26.32,0.0,7190,1,1,0.0,32.67,26.32,0.0,7190,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92132,San Diego,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92134,San Diego,0,3,1,1,0.0,2.8,1.84,0.0,7659,1,1,0.0,16.12,14.92,0.0,7190,1,100.0,13.32,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92145,San Diego,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,1,no_path_or_road,0,0
+zip_grid_1km,CA,California,92147,San Diego,0,1,1,1,0.0,6.95,4.12,0.0,7659,1,1,0.0,17.1,13.16,0.0,7190,1,100.0,10.15,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92161,San Diego,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92179,San Diego,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92182,San Diego,0,1,1,1,0.0,11.98,8.88,0.0,7659,1,1,0.0,17.87,14.86,0.0,7190,1,100.0,5.88,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92201,Indio,0,525,51,48,5.88,65.59,71.2,100.0,7146,48,48,5.88,65.59,71.2,100.0,7146,48,94.12,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92203,Indio,0,350,49,34,30.61,63.83,68.49,94.12,7146,34,34,30.61,63.83,68.49,94.12,7146,34,69.39,0.0,0.0,0,13,2,both,0,0
+zip_grid_1km,CA,California,92210,Indian Wells,0,136,32,29,9.38,63.6,67.4,100.0,7146,29,29,9.38,63.6,67.4,100.0,7146,29,90.62,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92211,Palm Desert,0,360,51,50,1.96,59.59,65.07,48.0,7146,50,50,1.96,59.59,65.07,48.0,7146,50,98.04,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92220,Banning,0,501,93,68,26.88,30.09,29.13,0.0,7146,68,68,26.88,30.09,29.13,0.0,7146,68,73.12,0.0,0.0,0,24,1,both,0,0
+zip_grid_1km,CA,California,92222,Bard,0,9,8,5,37.5,169.42,178.33,100.0,7659,5,5,37.5,173.2,181.09,100.0,7190,5,62.5,3.78,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92223,Beaumont,0,600,76,63,17.11,23.72,22.12,0.0,7146,63,63,17.11,23.72,22.12,0.0,7146,63,82.89,0.0,0.0,0,13,0,both,0,0
+zip_grid_1km,CA,California,92225,Blythe,0,500,198,89,55.05,121.8,143.53,100.0,7639,89,89,55.05,134.17,156.77,100.0,7019,88,44.95,12.38,0.0,0,109,0,both,0,1
+zip_grid_1km,CA,California,92230,Cabazon,0,64,15,15,0.0,33.38,34.34,0.0,7146,15,15,0.0,33.38,34.34,0.0,7146,15,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92234,Cathedral City,0,502,46,45,2.17,53.62,56.77,2.22,7146,45,45,2.17,53.62,56.77,2.22,7146,45,97.83,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92236,Coachella,0,278,45,35,22.22,70.32,76.38,100.0,7146,35,35,22.22,70.32,76.38,100.0,7146,35,77.78,0.0,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,92239,Desert Center,0,23,21,12,42.86,109.94,121.3,100.0,7146,12,12,42.86,109.94,121.3,100.0,7146,12,57.14,0.0,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,92240,Desert Hot Springs,0,576,60,46,23.33,52.38,52.3,0.0,7146,46,46,23.33,52.38,52.3,0.0,7146,46,76.67,0.0,0.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,92241,Desert Hot Springs,0,339,84,64,23.81,62.3,58.09,59.38,7146,64,64,23.81,62.3,58.09,59.38,7146,64,76.19,0.0,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,92249,Heber,0,72,21,9,57.14,108.35,117.81,100.0,7659,9,9,57.14,112.13,120.57,100.0,7190,9,42.86,3.78,0.0,0,12,0,both,0,1
+zip_grid_1km,CA,California,92253,La Quinta,0,596,76,58,23.68,68.65,72.79,100.0,7146,58,58,23.68,68.65,72.79,100.0,7146,58,76.32,0.0,0.0,0,18,0,both,0,0
+zip_grid_1km,CA,California,92254,Mecca,0,172,56,36,35.71,88.22,90.92,100.0,7146,36,36,35.71,88.22,90.92,100.0,7146,36,64.29,0.0,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,92258,North Palm Springs,0,46,15,12,20.0,46.47,47.92,0.0,7146,12,12,20.0,46.47,47.92,0.0,7146,12,80.0,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92260,Palm Desert,0,447,55,48,12.73,61.38,65.76,75.0,7146,48,48,12.73,61.38,65.76,75.0,7146,48,87.27,0.0,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,92262,Palm Springs,0,558,43,38,11.63,48.38,50.32,0.0,7146,38,38,11.63,48.38,50.32,0.0,7146,38,88.37,0.0,0.0,0,3,2,both,0,0
+zip_grid_1km,CA,California,92264,Palm Springs,0,343,40,34,15.0,53.4,54.03,0.0,7146,34,34,15.0,53.4,54.03,0.0,7146,34,85.0,0.0,0.0,0,5,1,both,0,0
+zip_grid_1km,CA,California,92266,Palo Verde,0,25,16,5,68.75,139.78,160.93,100.0,7639,5,5,68.75,152.17,174.4,100.0,7019,5,31.25,12.38,0.0,0,11,0,both,0,1
+zip_grid_1km,CA,California,92270,Rancho Mirage,0,343,51,39,23.53,57.57,60.88,7.69,7146,39,39,23.53,57.57,60.88,7.69,7146,39,76.47,0.0,0.0,0,11,1,both,0,0
+zip_grid_1km,CA,California,92273,Seeley,0,24,7,5,28.57,97.67,107.04,100.0,7659,5,5,28.57,101.45,109.8,100.0,7190,5,71.43,3.78,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92276,Thousand Palms,0,105,23,17,26.09,56.4,60.56,5.88,7146,17,17,26.09,56.4,60.56,5.88,7146,17,73.91,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,92278,Twentynine Palms,0,3,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,2,no_path_or_road,0,0
+zip_grid_1km,CA,California,92281,Westmorland,0,64,15,5,66.67,123.07,134.85,100.0,7146,5,5,66.67,123.07,134.85,100.0,7146,5,33.33,0.0,0.0,0,10,0,both,0,1
+zip_grid_1km,CA,California,92282,Whitewater,0,89,27,21,22.22,43.12,43.24,0.0,7146,21,21,22.22,43.12,43.24,0.0,7146,21,77.78,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,92310,Fort Irwin,0,52,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,92350,Loma Linda,0,2,2,2,0.0,1.68,0.82,0.0,7146,2,2,0.0,1.68,0.82,0.0,7146,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92369,Patton,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92384,Shoshone,0,7,5,3,40.0,183.15,192.07,100.0,7627,2,3,40.0,186.63,194.16,100.0,7146,3,60.0,2.8,0.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,92389,Tecopa,0,17,11,6,45.45,182.19,188.86,100.0,7627,6,6,45.45,184.98,191.37,100.0,7146,6,54.55,2.8,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,92415,San Bernardino,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92501,Riverside,0,246,23,22,4.35,11.71,8.99,0.0,7146,22,22,4.35,11.71,8.99,0.0,7146,22,95.65,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92503,Riverside,0,590,75,72,4.0,19.64,17.84,0.0,7146,56,72,4.0,20.27,17.96,0.0,7146,72,96.0,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92504,Riverside,0,428,70,68,2.86,17.73,15.05,0.0,7146,63,68,2.86,18.41,15.05,0.0,7146,68,97.14,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92505,Riverside,0,257,31,30,3.23,20.81,17.61,0.0,7146,18,30,3.23,21.61,18.96,0.0,7146,30,96.77,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92506,Riverside,0,479,49,49,0.0,15.53,12.26,0.0,7146,49,49,0.0,15.53,12.26,0.0,7146,49,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92508,Riverside,0,301,37,35,5.41,21.43,16.74,0.0,7146,35,35,5.41,21.43,16.74,0.0,7146,35,94.59,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92518,March Air Reserve Base,0,32,6,6,0.0,21.15,18.85,0.0,7146,6,6,0.0,21.15,18.85,0.0,7146,6,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92521,Riverside,0,1,1,1,0.0,14.95,10.56,0.0,7146,1,1,0.0,14.95,10.56,0.0,7146,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,92530,Lake Elsinore,0,721,88,77,12.5,20.73,15.76,0.0,7666,77,77,12.5,42.23,38.89,2.6,7146,77,87.5,21.58,9.09,0,11,0,both,0,0
+zip_grid_1km,CA,California,92532,Lake Elsinore,0,216,44,43,2.27,18.07,13.89,0.0,7666,43,43,2.27,40.75,36.6,0.0,7146,43,97.73,23.88,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92536,Aguanga,0,131,86,62,27.91,45.91,35.99,11.29,7666,62,62,27.91,79.89,71.25,100.0,7146,62,72.09,33.98,98.39,0,24,0,both,0,0
+zip_grid_1km,CA,California,92539,Anza,0,223,114,59,48.25,60.83,46.19,55.93,7666,59,59,48.25,81.88,74.1,100.0,7146,59,51.75,15.95,3.39,0,55,0,both,0,0
+zip_grid_1km,CA,California,92543,Hemet,0,397,34,33,2.94,23.2,20.04,0.0,7666,33,33,2.94,40.03,37.85,0.0,7146,33,97.06,17.67,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92544,Hemet,0,490,116,93,19.83,31.58,23.55,0.0,7666,93,93,19.83,44.07,41.72,27.96,7146,93,80.17,17.12,11.83,0,23,0,both,0,0
+zip_grid_1km,CA,California,92545,Hemet,0,432,61,49,19.67,20.58,17.71,0.0,7666,49,49,19.67,38.12,36.4,0.0,7146,49,80.33,17.78,0.0,0,12,0,both,0,0
+zip_grid_1km,CA,California,92548,Homeland,0,76,26,19,26.92,18.07,13.28,0.0,7666,19,19,26.92,35.83,32.87,0.0,7146,19,73.08,17.78,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,92549,Idyllwild,0,136,35,22,37.14,51.92,44.16,0.0,7666,15,22,37.14,56.54,52.98,4.55,7146,22,62.86,3.42,0.0,0,13,0,both,0,0
+zip_grid_1km,CA,California,92551,Moreno Valley,0,186,19,19,0.0,23.37,20.34,0.0,7146,12,19,0.0,23.97,20.77,0.0,7146,19,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92553,Moreno Valley,0,415,35,35,0.0,19.13,16.95,0.0,7146,35,35,0.0,19.13,16.95,0.0,7146,35,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92555,Moreno Valley,0,309,63,56,11.11,23.33,19.78,0.0,7146,53,56,11.11,23.33,19.8,0.0,7146,56,88.89,0.0,0.0,0,6,1,both,0,0
+zip_grid_1km,CA,California,92557,Moreno Valley,0,313,43,39,9.3,17.47,12.48,0.0,7146,39,39,9.3,17.47,12.48,0.0,7146,39,90.7,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,92561,Mountain Center,0,90,45,25,44.44,69.6,60.22,72.0,7666,25,25,44.44,77.2,74.39,92.0,7146,25,55.56,8.98,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,92562,Murrieta,0,492,113,93,17.7,14.62,9.11,0.0,7666,93,93,17.7,48.62,45.41,30.11,7146,93,82.3,35.32,100.0,0,19,1,both,0,0
+zip_grid_1km,CA,California,92563,Murrieta,0,481,66,63,4.55,8.28,5.53,0.0,7666,63,63,4.55,43.0,42.49,0.0,7146,63,95.45,35.28,100.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92567,Nuevo,0,162,51,42,17.65,25.22,17.41,0.0,7666,42,42,17.65,34.26,30.26,0.0,7146,42,82.35,10.92,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,92570,Perris,0,749,194,167,13.92,24.22,20.27,0.0,7666,120,167,13.92,31.32,26.94,0.0,7146,167,86.08,3.63,0.0,0,27,0,both,0,0
+zip_grid_1km,CA,California,92571,Perris,0,360,49,46,6.12,20.06,17.25,0.0,7666,43,46,6.12,26.01,23.85,0.0,7146,46,93.88,5.81,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,92582,San Jacinto,0,158,31,24,22.58,25.7,21.46,0.0,7666,24,24,22.58,33.97,33.54,0.0,7146,24,77.42,8.18,0.0,0,6,1,both,0,0
+zip_grid_1km,CA,California,92583,San Jacinto,0,314,42,37,11.9,29.53,24.86,0.0,7666,36,37,11.9,35.23,34.6,0.0,7146,37,88.1,4.63,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,92584,Menifee,0,532,82,75,8.54,8.63,5.97,0.0,7666,75,75,8.54,37.27,35.86,0.0,7146,75,91.46,28.55,41.33,0,7,0,both,0,0
+zip_grid_1km,CA,California,92585,Sun City,0,263,50,48,4.0,13.51,10.42,0.0,7666,48,48,4.0,32.48,30.47,0.0,7146,48,96.0,17.87,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92586,Sun City,0,246,23,23,0.0,11.47,8.78,0.0,7666,23,23,0.0,33.72,31.94,0.0,7146,23,100.0,21.45,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92587,Quail Valley,0,163,25,18,28.0,17.05,11.55,0.0,7666,18,18,28.0,38.55,32.74,0.0,7146,18,72.0,22.77,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,92590,Temecula,0,98,71,64,9.86,21.64,15.84,0.0,7666,64,64,9.86,55.62,52.39,21.88,7146,63,90.14,33.98,100.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,92591,Temecula,0,242,43,40,6.98,14.06,10.82,0.0,7666,40,40,6.98,48.25,47.35,0.0,7146,40,93.02,34.14,100.0,0,2,1,both,0,0
+zip_grid_1km,CA,California,92592,Temecula,0,603,148,135,8.78,19.45,15.61,0.0,7666,135,135,8.78,53.68,51.92,18.52,7146,132,91.22,33.98,95.56,0,13,0,both,0,0
+zip_grid_1km,CA,California,92595,Wildomar,0,304,60,54,10.0,12.28,8.15,0.0,7666,54,54,10.0,44.69,41.3,0.0,7146,54,90.0,32.2,90.74,0,6,0,both,0,0
+zip_grid_1km,CA,California,92596,Winchester,0,312,78,64,17.95,11.08,7.66,0.0,7666,64,64,17.95,41.67,40.23,0.0,7146,64,82.05,32.43,56.25,0,14,0,both,0,0
+zip_grid_1km,CA,California,92602,Irvine,0,188,20,13,35.0,34.92,34.89,0.0,6991,13,13,35.0,43.17,43.27,0.0,7146,13,65.0,7.7,0.0,0,6,1,both,0,0
+zip_grid_1km,CA,California,92617,Irvine,0,52,8,8,0.0,33.57,32.45,0.0,6991,8,8,0.0,50.48,51.6,0.0,7274,7,100.0,17.13,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92697,Irvine,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,92860,Norco,0,177,42,40,4.76,17.87,15.3,0.0,7627,40,40,4.76,27.81,24.49,0.0,7146,40,95.24,10.16,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92879,Corona,0,333,33,32,3.03,20.42,18.9,0.0,7627,29,32,3.03,23.89,21.99,0.0,7146,32,96.97,4.31,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,92881,Corona,0,283,34,32,5.88,22.82,21.48,0.0,7627,32,32,5.88,28.07,25.56,0.0,7146,32,94.12,5.07,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,92882,Corona,0,464,39,39,0.0,22.92,20.81,0.0,7627,39,39,0.0,27.58,25.74,0.0,7146,39,100.0,4.68,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,92883,Corona,0,275,63,44,30.16,26.25,24.11,0.0,7627,28,44,30.16,32.42,30.97,0.0,7146,44,69.84,5.33,0.0,0,19,0,both,0,0
+zip_grid_1km,CA,California,93064,Brandeis,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,93202,Armona,0,46,7,6,14.29,51.02,50.78,0.0,7896,6,6,14.29,176.84,194.35,100.0,7274,6,85.71,125.97,100.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,93205,Bodfish,0,42,14,10,28.57,127.2,123.3,100.0,7720,10,10,28.57,152.75,149.8,100.0,7274,10,71.43,25.55,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,93207,California Hot Springs,0,26,14,8,42.86,139.6,122.27,100.0,7896,8,8,42.86,187.25,170.9,100.0,7274,8,57.14,47.65,100.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,93224,Fellows,0,32,16,9,43.75,97.42,98.28,100.0,7720,9,9,43.75,122.98,124.78,100.0,7274,9,56.25,25.55,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,93226,Glennville,0,26,25,13,48.0,136.12,125.99,100.0,7896,13,13,48.0,163.92,145.74,100.0,7274,13,52.0,28.37,15.38,0,12,0,both,0,0
+zip_grid_1km,CA,California,93227,Goshen,0,5,1,1,0.0,45.7,47.88,0.0,7896,1,1,0.0,163.27,180.19,100.0,7274,1,100.0,117.57,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93234,Huron,0,67,27,11,59.26,71.82,66.28,100.0,7896,11,11,59.26,166.22,173.97,100.0,7228,9,40.74,97.48,100.0,0,16,0,both,0,1
+zip_grid_1km,CA,California,93244,Lemon Cove,0,17,10,8,20.0,70.17,72.85,100.0,7896,8,8,20.0,179.15,181.75,100.0,7274,8,80.0,108.98,100.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,93246,Lemoore,0,4,3,2,33.33,51.58,50.96,0.0,7896,2,2,33.33,172.96,180.95,100.0,7228,2,66.67,121.38,100.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,93258,Porterville,0,15,3,2,33.33,76.17,79.11,100.0,7896,2,2,33.33,155.41,166.34,100.0,7274,2,66.67,79.23,100.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,93260,Posey,0,35,22,14,36.36,148.69,123.92,100.0,7896,14,14,36.36,183.38,154.26,100.0,7274,14,63.64,34.68,100.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,93276,Tupman,0,5,3,3,0.0,80.15,85.6,100.0,7720,3,3,0.0,105.7,112.1,100.0,7274,3,100.0,25.55,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93285,Wofford Heights,0,87,32,22,31.25,137.2,130.32,100.0,7720,22,22,31.25,162.75,156.81,100.0,7274,22,68.75,25.55,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,93287,Woody,0,13,12,1,91.67,121.8,116.59,100.0,7896,1,1,91.67,151.83,139.91,100.0,7274,1,8.33,30.03,100.0,0,11,0,both,1,1
+zip_grid_1km,CA,California,93401,San Luis Obispo,0,489,75,61,18.67,124.9,130.48,100.0,7872,61,61,18.67,177.17,177.56,100.0,7274,61,81.33,52.07,100.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,93402,Los Osos,0,266,27,19,29.63,134.38,137.81,100.0,7872,19,19,29.63,188.18,188.5,100.0,7274,19,70.37,53.45,100.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,93405,San Luis Obispo,0,330,69,39,43.48,124.52,130.61,100.0,7872,39,39,43.48,178.37,180.38,100.0,7274,39,56.52,54.73,100.0,0,30,0,both,0,0
+zip_grid_1km,CA,California,93407,San Luis Obispo,0,1,1,1,0.0,120.22,126.75,100.0,7872,1,1,0.0,179.32,182.01,100.0,7274,1,100.0,59.1,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93408,San Luis Obispo,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,93409,San Luis Obispo,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,93410,San Luis Obispo,0,6,3,2,33.33,121.53,127.33,100.0,7872,2,2,33.33,180.53,182.28,100.0,7274,2,66.67,59.0,100.0,0,0,1,both,1,0
+zip_grid_1km,CA,California,93420,Arroyo Grande,0,509,149,107,28.19,133.4,133.63,100.0,7798,74,107,28.19,165.9,166.25,100.0,7274,107,71.81,31.88,100.0,0,42,0,both,0,0
+zip_grid_1km,CA,California,93422,Atascadero,0,446,114,94,17.54,108.16,112.33,100.0,7872,94,94,17.54,181.57,190.71,100.0,7228,94,82.46,73.42,100.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,93424,Avila Beach,0,40,10,5,50.0,127.95,135.71,100.0,7872,5,5,50.0,172.85,174.77,100.0,7274,5,50.0,44.9,100.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,93428,Cambria,0,309,39,22,43.59,126.37,128.23,100.0,7872,22,22,43.59,199.78,206.6,100.0,7228,22,56.41,73.42,100.0,0,17,0,both,0,0
+zip_grid_1km,CA,California,93430,Cayucos,0,111,31,17,45.16,127.08,121.51,100.0,7872,17,17,45.16,195.83,199.02,100.0,7274,9,54.84,72.33,100.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,93432,Creston,0,67,54,25,53.7,124.65,127.05,100.0,7872,25,25,53.7,195.37,199.04,100.0,7274,24,46.3,69.75,100.0,0,29,0,both,0,1
+zip_grid_1km,CA,California,93433,Grover Beach,0,245,13,13,0.0,133.45,140.73,100.0,7872,8,13,0.0,166.43,166.96,100.0,7274,13,100.0,32.13,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,93437,Lompoc,0,36,10,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,10,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,93442,Morro Bay,0,324,45,30,33.33,129.58,127.59,100.0,7872,30,30,33.33,192.09,194.17,100.0,7274,30,66.67,62.09,100.0,0,15,0,both,0,0
+zip_grid_1km,CA,California,93444,Nipomo,0,322,80,57,28.75,126.85,126.06,100.0,7798,57,57,28.75,158.73,158.68,100.0,7274,57,71.25,31.87,100.0,0,23,0,both,0,0
+zip_grid_1km,CA,California,93445,Oceano,0,153,12,12,0.0,135.51,137.9,100.0,7798,6,12,0.0,168.45,167.66,100.0,7274,12,100.0,32.64,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,93446,Paso Robles,0,1022,278,161,42.09,99.57,102.46,100.0,7872,161,161,42.09,172.98,180.83,100.0,7228,146,57.91,73.42,100.0,0,117,0,both,0,0
+zip_grid_1km,CA,California,93449,Pismo Beach,0,229,22,20,9.09,130.49,138.69,100.0,7872,20,20,9.09,167.68,168.88,100.0,7274,20,90.91,37.07,100.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,93452,San Simeon,0,22,13,6,53.85,130.65,132.37,100.0,7872,6,6,53.85,201.81,179.9,100.0,7228,6,46.15,71.4,100.0,0,7,0,both,0,1
+zip_grid_1km,CA,California,93453,Santa Margarita,0,214,147,49,66.67,136.07,131.43,100.0,7720,32,49,66.67,166.85,163.67,100.0,7274,35,33.33,25.55,34.69,0,98,0,both,0,1
+zip_grid_1km,CA,California,93465,Templeton,0,233,83,53,36.14,102.43,106.34,100.0,7872,53,53,36.14,175.85,184.71,100.0,7228,53,63.86,73.42,100.0,0,30,0,both,0,0
+zip_grid_1km,CA,California,93513,Big Pine,0,68,26,15,42.31,216.67,226.97,100.0,7720,15,15,42.31,228.95,238.81,100.0,7146,15,57.69,12.28,0.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,93519,Cantil,0,16,10,2,80.0,92.34,90.17,100.0,7720,2,2,80.0,109.42,110.14,100.0,7274,2,20.0,17.07,0.0,0,8,0,both,1,1
+zip_grid_1km,CA,California,93522,Darwin,0,18,6,3,50.0,199.37,194.47,100.0,7720,3,3,50.0,211.65,206.32,100.0,7146,3,50.0,12.28,0.0,0,3,0,both,1,0
+zip_grid_1km,CA,California,93524,Edwards,0,3,3,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,93526,Independence,0,93,19,13,31.58,194.65,203.16,100.0,7720,13,13,31.58,206.93,215.01,100.0,7146,13,68.42,12.28,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,93530,Keeler,0,15,4,3,25.0,176.4,180.69,100.0,7720,3,3,25.0,188.7,192.53,100.0,7146,3,75.0,12.3,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,93531,Keene,0,24,18,10,44.44,95.67,95.94,100.0,7720,10,10,44.44,120.16,123.05,100.0,7274,10,55.56,25.55,0.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,93545,Lone Pine,0,89,34,20,41.18,178.06,184.6,100.0,7720,20,20,41.18,190.34,196.45,100.0,7146,20,58.82,12.28,0.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,93549,Olancha,0,41,31,16,48.39,152.87,160.18,100.0,7720,16,16,48.39,165.15,172.02,100.0,7146,16,51.61,12.28,0.0,0,15,0,both,0,0
+zip_grid_1km,CA,California,93581,Tehachapi,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,93604,Bass Lake,0,47,17,11,35.29,56.55,44.96,0.0,7896,11,11,35.29,199.97,184.1,100.0,7168,11,64.71,143.42,100.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,93605,Big Creek,0,11,6,5,16.67,74.1,59.73,100.0,7896,5,5,16.67,222.48,218.68,100.0,7168,5,83.33,148.4,100.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,93606,Biola,0,21,4,2,50.0,31.48,22.99,0.0,7896,2,2,50.0,156.2,158.51,100.0,7168,2,50.0,124.72,100.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,93608,Cantua Creek,0,40,35,25,28.57,76.78,56.86,100.0,7896,25,25,28.57,149.98,151.43,100.0,7228,25,71.43,74.4,100.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,93621,Dunlap,0,15,14,6,57.14,57.74,49.17,50.0,7896,6,6,57.14,200.67,205.81,100.0,7168,6,42.86,142.93,100.0,0,8,0,both,0,1
+zip_grid_1km,CA,California,93624,Five Points,0,32,31,11,64.52,71.8,56.72,100.0,7896,11,11,64.52,168.12,168.66,100.0,7228,11,35.48,96.32,100.0,0,20,0,both,0,1
+zip_grid_1km,CA,California,93625,Fowler,0,183,57,35,38.6,26.63,24.31,0.0,7896,35,35,38.6,166.23,178.24,100.0,7168,35,61.4,139.47,100.0,0,22,0,both,0,0
+zip_grid_1km,CA,California,93633,Kings Canyon National Pk,0,24,5,4,20.0,82.72,66.24,100.0,7896,4,4,20.0,225.64,222.87,100.0,7168,4,80.0,142.92,100.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,93640,Mendota,0,146,43,24,44.19,67.38,49.81,70.83,7896,24,24,44.19,143.32,138.41,100.0,7228,24,55.81,80.3,100.0,0,19,0,both,0,0
+zip_grid_1km,CA,California,93646,Orange Cove,0,169,48,22,54.17,55.47,46.11,9.09,7896,22,22,54.17,195.26,199.3,100.0,7274,17,45.83,139.32,100.0,0,26,0,both,0,1
+zip_grid_1km,CA,California,93650,Fresno,0,51,5,5,0.0,9.03,6.47,0.0,7896,5,5,0.0,155.97,164.22,100.0,7168,5,100.0,146.93,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,93660,San Joaquin,0,79,37,22,40.54,56.3,43.84,9.09,7896,22,22,40.54,168.84,155.19,100.0,7228,19,59.46,111.16,100.0,0,15,0,both,0,0
+zip_grid_1km,CA,California,93665,South Dos Palos,0,19,3,3,0.0,61.52,60.31,66.67,7896,3,3,0.0,121.45,118.18,100.0,7228,3,100.0,59.93,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93666,Sultana,0,10,1,1,0.0,45.77,44.52,0.0,7896,1,1,0.0,182.72,192.56,100.0,7274,1,100.0,136.95,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93668,Tranquillity,0,58,29,7,75.86,56.2,43.84,28.57,7896,7,7,75.86,160.85,151.07,100.0,7228,7,24.14,105.3,100.0,0,22,0,both,0,1
+zip_grid_1km,CA,California,93669,Wishon,0,12,9,6,33.33,53.43,36.13,0.0,7896,6,6,33.33,199.71,189.37,100.0,7168,6,66.67,146.27,100.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,93670,Yettem,0,1,1,1,0.0,56.87,53.12,0.0,7896,1,1,0.0,181.73,190.93,100.0,7274,1,100.0,124.87,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,93721,Fresno,0,75,10,10,0.0,15.36,13.66,0.0,7896,10,10,0.0,156.33,168.14,100.0,7168,10,100.0,140.76,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,93737,Fresno,0,88,27,22,18.52,22.84,19.36,0.0,7896,22,22,18.52,166.07,176.92,100.0,7168,22,81.48,142.93,100.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,93943,Monterey,0,3,2,2,0.0,24.98,20.63,0.0,7872,2,2,0.0,86.61,82.61,100.0,7228,2,100.0,61.62,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94021,Loma Mar,0,11,8,4,50.0,41.08,22.68,0.0,7228,4,4,50.0,41.08,22.68,0.0,7228,4,50.0,0.0,0.0,0,4,0,both,1,0
+zip_grid_1km,CA,California,94022,Los Altos,0,235,44,39,11.36,11.3,6.69,0.0,7228,20,39,11.36,11.72,6.76,0.0,7228,39,88.64,0.0,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,94024,Los Altos,0,259,28,28,0.0,10.28,7.8,0.0,7680,27,28,0.0,14.68,10.78,0.0,7228,28,100.0,3.51,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94040,Mountain View,0,216,18,17,5.56,10.45,6.45,0.0,7680,10,17,5.56,13.48,7.44,0.0,7228,17,94.44,2.02,0.0,0,0,1,both,0,0
+zip_grid_1km,CA,California,94041,Mountain View,0,162,9,9,0.0,10.92,7.43,0.0,7680,7,9,0.0,12.72,7.28,0.0,7228,9,100.0,2.17,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94043,Mountain View,0,227,18,18,0.0,10.74,7.89,0.0,7680,13,18,0.0,13.58,7.89,0.0,7228,18,100.0,1.74,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94085,Sunnyvale,0,144,12,12,0.0,7.4,5.35,0.0,7680,12,12,0.0,17.29,12.19,0.0,7228,12,100.0,10.12,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94086,Sunnyvale,0,306,20,20,0.0,6.51,4.25,0.0,7680,20,20,0.0,18.45,11.05,0.0,7228,20,100.0,11.72,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94087,Sunnyvale,0,400,27,27,0.0,6.57,4.26,0.0,7680,27,27,0.0,18.07,14.42,0.0,7228,27,100.0,11.25,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94089,Sunnyvale,0,178,12,12,0.0,8.2,6.02,0.0,7680,12,12,0.0,17.55,12.53,0.0,7228,12,100.0,9.14,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94102,San Francisco,0,128,7,7,0.0,4.02,1.69,0.0,7004,5,7,0.0,4.45,2.06,0.0,7099,7,100.0,0.12,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94103,San Francisco,0,171,11,11,0.0,3.7,1.64,0.0,7099,7,11,0.0,3.7,1.64,0.0,7099,11,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94104,San Francisco,0,10,2,2,0.0,4.76,2.31,0.0,7099,2,2,0.0,4.76,2.31,0.0,7099,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94105,San Francisco,0,38,4,4,0.0,3.74,1.74,0.0,7099,4,4,0.0,3.74,1.74,0.0,7099,4,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94107,San Francisco,0,181,11,11,0.0,2.32,0.98,0.0,7910,7,11,0.0,2.98,1.21,0.0,7099,11,100.0,0.2,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94108,San Francisco,0,60,3,3,0.0,5.1,2.44,0.0,7099,2,3,0.0,5.48,2.51,0.0,7099,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94109,San Francisco,0,215,8,8,0.0,4.53,2.03,0.0,7004,8,8,0.0,6.88,3.11,0.0,7099,8,100.0,2.67,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94110,San Francisco,0,447,11,11,0.0,5.45,2.8,0.0,7910,9,11,0.0,5.67,3.0,0.0,7099,11,100.0,0.2,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94111,San Francisco,0,30,4,4,0.0,5.22,2.55,0.0,7099,4,4,0.0,5.22,2.55,0.0,7099,4,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94112,San Francisco,0,493,14,14,0.0,6.83,5.23,0.0,7910,13,14,0.0,7.58,5.84,0.0,7099,14,100.0,0.65,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94114,San Francisco,0,235,8,8,0.0,3.73,1.77,0.0,7879,7,8,0.0,6.64,3.07,0.0,7099,8,100.0,2.92,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94115,San Francisco,0,197,7,7,0.0,1.87,0.8,0.0,7004,7,7,0.0,7.6,3.51,0.0,7099,7,100.0,5.12,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94116,San Francisco,0,320,14,14,0.0,6.2,2.91,0.0,7879,14,14,0.0,12.47,7.93,0.0,7099,14,100.0,6.42,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94117,San Francisco,0,184,9,9,0.0,1.9,0.9,0.0,7004,5,9,0.0,7.15,3.39,0.0,7099,9,100.0,5.33,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94118,San Francisco,0,215,11,11,0.0,3.73,1.74,0.0,7004,8,11,0.0,10.33,5.05,0.0,7099,11,100.0,6.77,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94121,San Francisco,0,227,10,10,0.0,5.88,2.91,0.0,7879,8,10,0.0,13.51,6.57,0.0,7099,10,100.0,7.63,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94122,San Francisco,0,318,13,13,0.0,3.82,1.81,0.0,7879,13,13,0.0,12.27,5.87,0.0,7099,13,100.0,8.45,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94123,San Francisco,0,170,8,8,0.0,3.75,1.64,0.0,7004,8,8,0.0,9.41,4.52,0.0,7099,8,100.0,5.87,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94124,San Francisco,0,251,15,14,6.67,5.98,2.79,0.0,7910,14,14,6.67,6.57,3.59,0.0,7099,14,93.33,0.84,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,94127,San Francisco,0,237,8,8,0.0,5.2,2.7,0.0,7879,7,8,0.0,9.68,6.69,0.0,7099,8,100.0,3.64,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94128,San Francisco,0,1,1,1,0.0,11.37,10.75,0.0,8070,1,1,0.0,12.22,10.92,0.0,7099,1,100.0,0.85,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94129,San Francisco,0,50,9,8,11.11,5.69,2.55,0.0,7004,7,8,11.11,12.55,6.3,0.0,7099,8,88.89,6.94,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,94130,San Francisco,0,18,5,5,0.0,10.13,6.09,0.0,7099,5,5,0.0,10.13,6.09,0.0,7099,5,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94131,San Francisco,0,211,12,12,0.0,4.64,2.69,0.0,7879,8,12,0.0,7.51,4.94,0.0,7099,12,100.0,2.71,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94132,San Francisco,0,188,13,13,0.0,7.58,3.95,0.0,7879,13,13,0.0,10.82,7.94,0.0,7099,13,100.0,4.68,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94133,San Francisco,0,147,4,4,0.0,6.27,2.92,0.0,7004,2,4,0.0,7.1,3.37,0.0,7099,4,100.0,0.96,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94134,San Francisco,0,253,11,11,0.0,6.13,4.62,0.0,7910,11,11,0.0,6.78,4.93,0.0,7099,11,100.0,0.65,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94158,San Francisco,0,23,3,3,0.0,1.18,0.43,0.0,7099,3,3,0.0,1.18,0.43,0.0,7099,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94188,San Francisco,0,1,1,1,0.0,4.03,2.05,0.0,7910,1,1,0.0,5.18,2.79,0.0,7099,1,100.0,1.15,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94301,Palo Alto,0,287,13,13,0.0,4.72,2.14,0.0,7922,13,13,0.0,5.57,2.54,0.0,7228,13,100.0,0.85,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94304,Palo Alto,0,24,9,8,11.11,2.69,1.15,0.0,7228,6,8,11.11,2.71,1.15,0.0,7228,8,88.89,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,94305,Stanford,0,87,12,11,8.33,4.85,2.04,0.0,7922,8,11,8.33,5.18,2.36,0.0,7228,11,91.67,0.85,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,94306,Palo Alto,0,265,21,21,0.0,7.08,3.55,0.0,7922,19,21,0.0,7.93,3.95,0.0,7228,21,100.0,0.85,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,94575,Moraga,0,2,2,2,0.0,22.57,13.99,0.0,7759,2,2,0.0,32.19,22.84,0.0,7099,2,100.0,9.62,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,94973,Woodacre,0,37,7,5,28.57,37.13,27.26,0.0,7759,5,5,28.57,44.37,28.73,0.0,7099,5,71.43,7.22,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95002,Alviso,0,28,6,5,16.67,11.58,8.9,0.0,7680,5,5,16.67,20.9,15.56,0.0,7228,5,83.33,9.32,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95008,Campbell,0,377,26,26,0.0,5.85,3.39,0.0,7895,23,26,0.0,24.03,21.03,0.0,7228,26,100.0,18.26,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95013,Coyote,0,7,5,5,0.0,15.1,13.41,0.0,7895,5,5,0.0,36.77,33.9,0.0,7228,5,100.0,21.65,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95014,Cupertino,0,438,47,42,10.64,7.21,5.6,0.0,7680,38,42,10.64,18.56,15.29,0.0,7228,42,89.36,10.87,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,95020,Gilroy,0,703,144,100,30.56,31.35,30.08,0.0,7895,64,100,30.56,54.56,52.35,7.0,7228,100,69.44,21.67,0.0,0,44,0,both,0,0
+zip_grid_1km,CA,California,95030,Los Gatos,0,236,28,24,14.29,7.2,3.91,0.0,7895,24,24,14.29,27.52,22.9,0.0,7228,24,85.71,21.9,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,95032,Los Gatos,0,304,42,39,7.14,5.42,2.91,0.0,7895,39,39,7.14,26.98,23.06,0.0,7228,39,92.86,21.87,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95035,Milpitas,0,440,47,40,14.89,15.15,12.56,0.0,7680,21,40,14.89,26.07,19.93,0.0,7228,40,85.11,10.66,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,95037,Morgan Hill,0,527,109,89,18.35,24.13,22.66,0.0,7895,89,89,18.35,45.78,43.15,0.0,7228,89,81.65,21.65,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,95046,San Martin,0,92,37,31,16.22,27.02,26.32,0.0,7895,31,31,16.22,48.68,46.81,0.0,7228,31,83.78,21.67,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95050,Santa Clara,0,384,21,20,4.76,6.53,3.7,0.0,7680,20,20,4.76,22.43,18.58,0.0,7228,20,95.24,16.18,0.0,0,0,1,both,0,0
+zip_grid_1km,CA,California,95051,Santa Clara,0,418,20,20,0.0,3.57,2.1,0.0,7680,20,20,0.0,20.86,17.08,0.0,7228,20,100.0,17.48,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95053,Santa Clara,0,1,1,1,0.0,8.38,4.46,0.0,7680,1,1,0.0,24.28,18.33,0.0,7228,1,100.0,15.9,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95054,Santa Clara,0,128,16,15,6.25,9.63,6.98,0.0,7680,15,15,6.25,21.22,15.8,0.0,7228,15,93.75,11.48,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95070,Saratoga,0,375,60,52,13.33,8.39,5.72,0.0,7895,39,52,13.33,23.93,18.79,0.0,7228,52,86.67,14.85,0.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,95110,San Jose,0,162,18,18,0.0,9.46,7.87,0.0,7680,17,18,0.0,24.26,20.19,0.0,7228,18,100.0,15.62,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95111,San Jose,0,294,23,23,0.0,12.07,9.76,0.0,7895,23,23,0.0,31.22,27.83,0.0,7228,23,100.0,19.43,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95112,San Jose,0,416,29,29,0.0,10.5,8.84,0.0,7680,26,29,0.0,25.05,20.33,0.0,7228,29,100.0,14.17,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95113,San Jose,0,28,4,4,0.0,9.72,8.26,0.0,7680,4,4,0.0,24.94,20.63,0.0,7228,4,100.0,15.51,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95116,San Jose,0,228,16,16,0.0,12.11,10.81,0.0,7680,16,16,0.0,26.31,22.74,0.0,7228,16,100.0,14.78,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95117,San Jose,0,146,13,13,0.0,5.25,3.16,0.0,7680,12,13,0.0,21.33,18.96,0.0,7228,13,100.0,15.8,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95118,San Jose,0,270,17,17,0.0,6.73,4.35,0.0,7895,17,17,0.0,28.42,24.84,0.0,7228,17,100.0,21.65,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95119,San Jose,0,75,9,9,0.0,11.97,10.72,0.0,7895,9,9,0.0,33.62,31.21,0.0,7228,9,100.0,21.65,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95120,San Jose,0,364,51,40,21.57,11.56,8.93,0.0,7895,40,40,21.57,33.22,29.41,0.0,7228,40,78.43,21.65,0.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95121,San Jose,0,183,19,19,0.0,13.75,11.69,0.0,7895,17,19,0.0,29.87,25.97,0.0,7228,19,100.0,16.15,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95122,San Jose,0,235,16,16,0.0,12.89,11.08,0.0,7680,15,16,0.0,28.46,24.46,0.0,7228,16,100.0,15.6,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95123,San Jose,0,411,29,28,3.45,9.92,8.32,0.0,7895,28,28,3.45,31.57,28.81,0.0,7228,28,96.55,21.65,0.0,0,0,1,both,0,0
+zip_grid_1km,CA,California,95124,San Jose,0,501,28,28,0.0,4.6,2.69,0.0,7895,28,28,0.0,26.29,23.15,0.0,7228,28,100.0,21.67,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95125,San Jose,0,518,26,26,0.0,8.92,5.38,0.0,7895,20,26,0.0,26.62,23.66,0.0,7228,26,100.0,17.49,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95126,San Jose,0,253,17,17,0.0,7.93,5.83,0.0,7680,15,17,0.0,23.67,21.38,0.0,7228,17,100.0,15.67,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95127,San Jose,0,431,42,36,14.29,16.2,13.71,0.0,7680,36,36,14.29,31.12,24.67,0.0,7228,36,85.71,14.78,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95128,San Jose,0,326,17,17,0.0,6.77,4.43,0.0,7680,14,17,0.0,22.52,20.32,0.0,7228,17,100.0,15.67,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95129,San Jose,0,295,15,15,0.0,4.55,2.95,0.0,7680,14,15,0.0,19.82,17.27,0.0,7228,15,100.0,15.78,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95130,San Jose,0,117,9,9,0.0,6.13,3.97,0.0,7680,8,9,0.0,22.45,19.21,0.0,7228,9,100.0,16.3,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95131,San Jose,0,209,22,22,0.0,12.76,10.72,0.0,7680,22,22,0.0,25.73,19.96,0.0,7228,22,100.0,12.95,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95132,San Jose,0,267,37,27,27.03,16.68,13.48,0.0,7680,24,27,27.03,28.67,21.95,0.0,7228,27,72.97,12.95,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,95133,San Jose,0,148,15,15,0.0,13.13,10.95,0.0,7680,15,15,0.0,26.3,21.08,0.0,7228,15,100.0,12.95,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95134,San Jose,0,80,11,11,0.0,12.13,8.74,0.0,7680,10,11,0.0,22.58,16.47,0.0,7228,11,100.0,10.52,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95135,San Jose,0,184,27,17,37.04,18.87,14.35,0.0,7895,17,17,37.04,34.98,28.67,0.0,7228,17,62.96,16.15,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,95136,San Jose,0,264,20,20,0.0,9.53,7.75,0.0,7895,20,20,0.0,29.7,27.28,0.0,7228,20,100.0,20.83,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95138,San Jose,0,142,35,24,31.43,14.46,11.98,0.0,7895,24,24,31.43,34.77,30.47,0.0,7228,24,68.57,21.45,0.0,0,10,1,both,0,0
+zip_grid_1km,CA,California,95139,San Jose,0,31,4,4,0.0,13.42,11.92,0.0,7895,4,4,0.0,35.08,32.41,0.0,7228,4,100.0,21.66,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95140,Mount Hamilton,0,24,20,4,80.0,33.53,24.97,0.0,7680,4,4,80.0,48.32,35.79,25.0,7228,4,20.0,14.78,0.0,0,16,0,both,1,1
+zip_grid_1km,CA,California,95148,San Jose,0,297,25,25,0.0,16.57,13.76,0.0,7895,15,25,0.0,32.25,26.83,0.0,7228,25,100.0,15.57,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95211,Stockton,0,3,2,2,0.0,35.65,33.05,0.0,7827,2,2,0.0,45.52,48.16,0.0,7168,2,100.0,9.87,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95224,Avery,0,27,13,10,23.08,92.09,70.37,100.0,7827,10,10,23.08,119.59,111.91,100.0,7168,10,76.92,27.5,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95225,Burson,0,15,11,10,9.09,60.61,49.15,60.0,7732,10,10,9.09,66.21,56.72,100.0,7168,10,90.91,5.6,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95226,Campo Seco,0,3,3,2,33.33,68.47,53.72,100.0,7732,2,2,33.33,74.08,61.29,100.0,7168,2,66.67,5.6,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,95232,Glencoe,0,4,4,2,50.0,84.53,59.38,100.0,7310,2,2,50.0,87.55,62.01,100.0,7168,2,50.0,3.02,0.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,95233,Hathaway Pines,0,7,6,5,16.67,84.85,67.05,100.0,7827,5,5,16.67,112.33,108.6,100.0,7168,5,83.33,27.48,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95251,Vallecito,0,27,13,9,30.77,73.38,57.43,100.0,7827,9,9,30.77,100.87,98.97,100.0,7168,9,69.23,27.48,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,95255,West Point,0,47,36,25,30.56,90.18,65.61,100.0,7310,25,25,30.56,93.2,68.24,100.0,7168,25,69.44,3.02,0.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95257,Wilseyville,0,12,11,6,45.45,94.66,68.06,100.0,7310,6,6,45.45,97.67,70.69,100.0,7168,6,54.55,3.02,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,95306,Catheys Valley,0,23,23,6,73.91,72.88,67.8,100.0,7827,6,6,73.91,135.53,138.31,100.0,7168,6,26.09,62.65,100.0,0,17,0,both,0,1
+zip_grid_1km,CA,California,95309,Chinese Camp,0,2,1,1,0.0,52.32,42.67,0.0,7827,1,1,0.0,101.5,98.53,100.0,7168,1,100.0,49.18,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95312,Cressey,0,10,4,4,0.0,35.7,28.82,0.0,7827,4,4,0.0,98.34,99.33,100.0,7168,4,100.0,62.65,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95318,El Portal,0,20,10,7,30.0,111.38,87.16,100.0,7896,6,7,30.0,181.18,177.09,100.0,7168,7,70.0,69.8,100.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95319,Empire,0,20,4,4,0.0,11.64,6.87,0.0,7827,4,4,0.0,77.85,79.03,100.0,7168,4,100.0,66.2,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95325,Hornitos,0,7,6,4,33.33,76.28,54.22,100.0,7827,4,4,33.33,138.93,124.73,100.0,7168,4,66.67,62.65,100.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,95328,Keyes,0,49,4,4,0.0,15.03,11.23,0.0,7827,4,4,0.0,77.67,81.74,100.0,7168,4,100.0,62.64,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95369,Snelling,0,51,42,13,69.05,52.0,39.87,30.77,7827,13,13,69.05,114.65,110.39,100.0,7168,13,30.95,62.65,100.0,0,29,0,both,0,1
+zip_grid_1km,CA,California,95372,Soulsbyville,0,25,8,8,0.0,68.17,54.85,100.0,7827,8,8,0.0,117.37,110.71,100.0,7168,8,100.0,49.2,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95387,Westley,0,31,22,9,59.09,28.18,20.8,0.0,7827,9,9,59.09,79.0,84.31,100.0,7168,9,40.91,50.9,100.0,0,13,0,both,0,1
+zip_grid_1km,CA,California,95420,Caspar,0,16,6,4,33.33,137.29,119.93,100.0,7804,4,4,33.33,195.65,175.13,100.0,7099,4,66.67,58.37,100.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,95429,Dos Rios,0,12,11,7,36.36,121.17,112.63,100.0,7804,7,7,36.36,179.52,167.83,100.0,7099,7,63.64,58.35,100.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,95431,Eldridge,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,95435,Finley,0,2,1,1,0.0,77.92,67.48,100.0,7804,1,1,0.0,124.35,122.78,100.0,7168,1,100.0,46.43,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95443,Glenhaven,0,5,3,2,33.33,90.77,61.5,100.0,7804,2,2,33.33,106.53,105.25,100.0,7168,2,66.67,15.77,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,95458,Lucerne,0,75,17,16,5.88,92.81,78.84,100.0,7804,16,16,5.88,113.47,111.12,100.0,7168,16,94.12,18.82,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95463,Navarro,0,12,9,8,11.11,108.47,82.5,100.0,7804,8,8,11.11,166.82,137.7,100.0,7099,8,88.89,58.36,100.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95480,Stewarts Point,0,4,2,1,50.0,86.43,64.55,100.0,7804,1,1,50.0,134.03,109.43,100.0,7099,1,50.0,47.6,100.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,95488,Westport,0,27,18,10,44.44,150.35,132.52,100.0,7804,10,10,44.44,208.71,187.72,100.0,7099,10,55.56,58.35,100.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,95501,Eureka,0,818,22,21,4.55,215.17,217.95,100.0,7804,21,21,4.55,273.53,273.15,100.0,7099,21,95.45,58.35,100.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95503,Eureka,0,486,89,75,15.73,216.25,218.13,100.0,7804,75,75,15.73,274.62,273.33,100.0,7099,75,84.27,58.35,100.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,95511,Alderpoint,0,29,22,11,50.0,181.68,168.44,100.0,7804,11,11,50.0,240.05,223.64,100.0,7099,11,50.0,58.37,100.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95514,Blocksburg,0,35,29,12,58.62,205.48,182.0,100.0,7804,12,12,58.62,263.84,237.2,100.0,7099,12,41.38,58.35,100.0,0,17,0,both,0,1
+zip_grid_1km,CA,California,95519,Mckinleyville,0,265,83,63,24.1,231.78,232.66,100.0,7804,63,63,24.1,290.13,287.86,100.0,7099,63,75.9,58.35,100.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,95521,Arcata,0,404,75,61,18.67,227.18,227.72,100.0,7804,61,61,18.67,285.53,282.92,100.0,7099,61,81.33,58.35,100.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,95524,Bayside,0,50,22,20,9.09,225.68,225.25,100.0,7804,20,20,9.09,284.02,280.45,100.0,7099,20,90.91,58.35,100.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95525,Blue Lake,0,88,33,13,60.61,235.38,235.42,100.0,7804,13,13,60.61,288.63,288.64,100.0,7168,10,39.39,55.68,69.23,0,20,0,both,0,1
+zip_grid_1km,CA,California,95526,Bridgeville,0,67,57,35,38.6,248.2,227.33,100.0,7804,35,35,38.6,270.75,235.82,100.0,7168,32,61.4,21.5,37.14,0,22,0,both,0,0
+zip_grid_1km,CA,California,95528,Carlotta,0,52,32,25,21.88,210.02,207.15,100.0,7804,25,25,21.88,268.37,261.68,100.0,7099,23,78.12,58.35,100.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,95536,Ferndale,0,117,60,30,50.0,208.24,207.69,100.0,7804,30,30,50.0,266.59,262.89,100.0,7099,30,50.0,58.35,100.0,0,30,0,both,0,0
+zip_grid_1km,CA,California,95537,Fields Landing,0,13,3,3,0.0,206.48,211.32,100.0,7804,3,3,0.0,264.83,266.52,100.0,7099,3,100.0,58.35,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95540,Fortuna,0,279,52,44,15.38,197.93,200.44,100.0,7804,44,44,15.38,256.29,255.64,100.0,7099,44,84.62,58.35,100.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,95542,Garberville,0,156,120,68,43.33,160.97,153.29,100.0,7804,68,68,43.33,219.32,208.49,100.0,7099,68,56.67,58.35,100.0,0,52,0,both,0,0
+zip_grid_1km,CA,California,95545,Honeydew,0,24,23,7,69.57,212.92,193.36,100.0,7804,7,7,69.57,271.27,248.56,100.0,7099,7,30.43,58.35,100.0,0,16,0,both,0,1
+zip_grid_1km,CA,California,95546,Hoopa,0,107,76,54,28.95,289.36,285.51,100.0,7168,49,54,28.95,289.36,289.66,100.0,7168,54,71.05,0.0,0.0,0,22,0,both,0,0
+zip_grid_1km,CA,California,95547,Hydesville,0,29,14,11,21.43,199.03,200.93,100.0,7804,11,11,21.43,257.4,256.13,100.0,7099,11,78.57,58.35,100.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95549,Kneeland,0,46,43,26,39.53,246.02,234.82,100.0,7804,26,26,39.53,304.38,289.5,100.0,7099,25,60.47,58.35,100.0,0,17,0,both,0,0
+zip_grid_1km,CA,California,95550,Korbel,0,24,23,12,47.83,257.52,241.23,100.0,7804,12,12,47.83,311.98,295.34,100.0,7168,7,52.17,57.38,100.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95551,Loleta,0,83,38,19,50.0,205.05,208.5,100.0,7804,19,19,50.0,263.4,263.7,100.0,7099,19,50.0,58.35,100.0,0,19,0,both,0,0
+zip_grid_1km,CA,California,95553,Miranda,0,58,47,31,34.04,172.15,165.98,100.0,7804,31,31,34.04,230.52,221.18,100.0,7099,31,65.96,58.37,100.0,0,16,0,both,0,0
+zip_grid_1km,CA,California,95554,Myers Flat,0,22,16,10,37.5,183.79,169.95,100.0,7804,10,10,37.5,242.14,225.15,100.0,7099,10,62.5,58.35,100.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95555,Orick,0,33,28,16,42.86,258.26,260.66,100.0,7804,16,16,42.86,316.61,315.86,100.0,7099,15,57.14,58.35,100.0,0,12,0,both,0,0
+zip_grid_1km,CA,California,95556,Orleans,0,53,35,19,45.71,303.87,299.69,100.0,7168,14,19,45.71,306.55,301.19,100.0,7168,19,54.29,0.0,0.0,0,16,0,both,0,0
+zip_grid_1km,CA,California,95558,Petrolia,0,38,36,18,50.0,239.59,196.95,100.0,7804,18,18,50.0,297.95,252.15,100.0,7099,18,50.0,58.35,100.0,0,18,0,both,0,0
+zip_grid_1km,CA,California,95559,Phillipsville,0,10,4,4,0.0,160.47,160.28,100.0,7804,4,4,0.0,218.82,215.48,100.0,7099,4,100.0,58.35,100.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95560,Redway,0,47,25,18,28.0,158.47,155.42,100.0,7804,18,18,28.0,216.82,210.62,100.0,7099,18,72.0,58.35,100.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,95562,Rio Dell,0,64,12,10,16.67,190.28,192.66,100.0,7804,10,10,16.67,248.64,247.86,100.0,7099,10,83.33,58.35,100.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95564,Samoa,0,20,6,6,0.0,226.27,223.53,100.0,7804,6,6,0.0,284.62,278.73,100.0,7099,6,100.0,58.35,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95565,Scotia,0,39,15,12,20.0,188.69,187.72,100.0,7804,12,12,20.0,247.06,242.92,100.0,7099,12,80.0,58.37,100.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95568,Somes Bar,0,29,27,19,29.63,293.7,243.35,100.0,7838,19,19,29.63,324.02,313.78,100.0,7168,19,70.37,37.73,63.16,0,8,0,both,0,0
+zip_grid_1km,CA,California,95569,Redcrest,0,20,16,12,25.0,179.93,179.83,100.0,7804,12,12,25.0,238.28,235.04,100.0,7099,12,75.0,58.35,100.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,95570,Trinidad,0,102,36,30,16.67,239.88,241.48,100.0,7804,30,30,16.67,298.23,296.68,100.0,7099,30,83.33,58.35,100.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95571,Weott,0,9,5,5,0.0,171.85,173.03,100.0,7804,5,5,0.0,230.2,228.23,100.0,7099,5,100.0,58.35,100.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95573,Willow Creek,0,66,43,23,46.51,258.07,263.71,100.0,7168,21,23,46.51,258.43,263.88,100.0,7168,23,53.49,0.0,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,95595,Zenia,0,36,36,9,75.0,197.77,177.16,100.0,7804,9,9,75.0,256.12,232.36,100.0,7099,9,25.0,58.35,100.0,0,27,0,both,0,1
+zip_grid_1km,CA,California,95602,Auburn,0,200,87,82,5.75,40.42,38.49,0.0,7168,82,82,5.75,40.42,38.49,0.0,7168,82,94.25,0.0,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,95603,Auburn,0,449,86,83,3.49,34.65,34.14,0.0,7168,83,83,3.49,34.65,34.14,0.0,7168,83,96.51,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95604,Auburn,0,4,1,1,0.0,110.68,114.51,100.0,7168,1,1,0.0,110.68,114.51,100.0,7168,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95631,Foresthill,0,92,61,37,39.34,58.07,49.77,32.43,7168,37,37,39.34,58.07,49.77,32.43,7168,37,60.66,0.0,0.0,0,24,0,both,0,0
+zip_grid_1km,CA,California,95635,Greenwood,0,24,22,20,9.09,54.13,48.15,15.0,7168,17,20,9.09,54.13,48.15,15.0,7168,20,90.91,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95648,Lincoln,0,716,147,103,29.93,31.35,30.98,0.0,7168,103,103,29.93,31.35,30.98,0.0,7168,103,70.07,0.0,0.0,0,43,1,both,0,0
+zip_grid_1km,CA,California,95650,Loomis,0,156,62,60,3.23,26.28,25.65,0.0,7168,60,60,3.23,26.28,25.65,0.0,7168,60,96.77,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95651,Lotus,0,22,16,13,18.75,47.37,41.34,0.0,7310,13,13,18.75,49.97,44.17,0.0,7168,13,81.25,2.6,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95652,Mcclellan,0,12,4,3,25.0,10.47,9.09,0.0,7168,3,3,25.0,10.47,9.09,0.0,7168,3,75.0,0.0,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,95658,Newcastle,0,133,59,57,3.39,31.78,30.97,0.0,7168,57,57,3.39,31.78,30.97,0.0,7168,57,96.61,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95659,Nicolaus,0,52,42,19,54.76,28.35,26.12,0.0,7168,19,19,54.76,28.35,26.12,0.0,7168,19,45.24,0.0,0.0,0,23,0,both,0,1
+zip_grid_1km,CA,California,95663,Penryn,0,49,22,21,4.55,27.63,27.06,0.0,7168,21,21,4.55,27.63,27.06,0.0,7168,21,95.45,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95671,Represa,0,3,2,1,50.0,22.45,19.75,0.0,7310,1,1,50.0,25.03,22.58,0.0,7168,1,50.0,2.58,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,95674,Rio Oso,0,55,43,28,34.88,35.82,31.12,0.0,7168,28,28,34.88,35.82,31.12,0.0,7168,28,65.12,0.0,0.0,0,15,0,both,0,0
+zip_grid_1km,CA,California,95675,River Pines,0,18,2,2,0.0,63.1,44.34,100.0,7310,2,2,0.0,66.12,46.97,100.0,7168,2,100.0,3.02,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95677,Rocklin,0,270,33,32,3.03,21.96,21.59,0.0,7168,32,32,3.03,21.96,21.59,0.0,7168,32,96.97,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95681,Sheridan,0,26,16,13,18.75,40.93,39.59,0.0,7168,13,13,18.75,40.93,39.59,0.0,7168,13,81.25,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95689,Volcano,0,41,28,19,32.14,81.87,54.02,100.0,7310,19,19,32.14,84.9,56.65,100.0,7168,19,67.86,3.02,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,95699,Drytown,0,9,8,4,50.0,47.92,35.0,0.0,7310,4,4,50.0,50.94,37.63,0.0,7168,4,50.0,3.02,0.0,0,4,0,both,1,0
+zip_grid_1km,CA,California,95701,Alta,0,41,27,15,44.44,60.07,61.39,53.33,7168,15,15,44.44,60.07,61.39,53.33,7168,15,55.56,0.0,0.0,0,12,0,both,0,0
+zip_grid_1km,CA,California,95703,Applegate,0,38,16,14,12.5,40.73,42.04,0.0,7168,14,14,12.5,40.73,42.04,0.0,7168,14,87.5,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95713,Colfax,0,218,78,65,16.67,46.57,48.36,4.62,7168,65,65,16.67,46.57,48.36,4.62,7168,65,83.33,0.0,0.0,0,13,0,both,0,0
+zip_grid_1km,CA,California,95714,Dutch Flat,0,23,9,6,33.33,57.15,59.82,0.0,7168,6,6,33.33,57.15,59.82,0.0,7168,6,66.67,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95715,Emigrant Gap,0,14,13,5,61.54,73.77,75.73,100.0,7168,5,5,61.54,73.77,75.73,100.0,7168,5,38.46,0.0,0.0,0,8,0,both,0,1
+zip_grid_1km,CA,California,95717,Gold Run,0,20,14,7,50.0,56.17,58.12,28.57,7168,7,7,50.0,56.17,58.12,28.57,7168,7,50.0,0.0,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,95722,Meadow Vista,0,54,29,29,0.0,42.73,41.71,0.0,7168,29,29,0.0,42.73,41.71,0.0,7168,29,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95736,Weimar,0,7,2,2,0.0,41.63,43.67,0.0,7168,2,2,0.0,41.63,43.67,0.0,7168,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95746,Granite Bay,0,219,48,46,4.17,24.37,21.9,0.0,7168,41,46,4.17,25.0,22.23,0.0,7168,46,95.83,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,95765,Rocklin,0,287,31,31,0.0,24.82,23.61,0.0,7168,31,31,0.0,24.82,23.61,0.0,7168,31,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95910,Alleghany,0,12,9,5,44.44,114.68,94.2,100.0,7168,5,5,44.44,114.68,94.2,100.0,7168,5,55.56,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,95913,Artois,0,26,15,4,73.33,86.59,94.83,100.0,7168,4,4,73.33,86.59,94.83,100.0,7168,4,26.67,0.0,0.0,0,11,0,both,1,1
+zip_grid_1km,CA,California,95915,Belden,0,10,7,4,42.86,128.92,117.18,100.0,7168,4,4,42.86,128.92,117.18,100.0,7168,4,57.14,0.0,0.0,0,3,0,both,1,0
+zip_grid_1km,CA,California,95916,Berry Creek,0,57,43,32,25.58,106.38,89.85,100.0,7168,32,32,25.58,106.38,89.85,100.0,7168,32,74.42,0.0,0.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95919,Brownsville,0,28,23,14,39.13,85.09,79.15,100.0,7168,14,14,39.13,85.09,79.15,100.0,7168,14,60.87,0.0,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,95920,Butte City,0,28,25,6,76.0,94.02,80.93,100.0,7168,6,6,76.0,94.02,80.93,100.0,7168,6,24.0,0.0,0.0,0,19,0,both,0,1
+zip_grid_1km,CA,California,95923,Canyon Dam,0,14,7,6,14.29,165.88,160.39,100.0,7168,6,6,14.29,165.88,160.39,100.0,7168,6,85.71,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,95929,Chico,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,CA,California,95930,Clipper Mills,0,19,13,10,23.08,100.4,88.97,100.0,7168,10,10,23.08,100.4,88.97,100.0,7168,10,76.92,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,95934,Crescent Mills,0,22,11,6,45.45,165.41,141.79,100.0,7168,6,6,45.45,165.41,141.79,100.0,7168,6,54.55,0.0,0.0,0,5,0,both,0,0
+zip_grid_1km,CA,California,95936,Downieville,0,34,20,14,30.0,110.61,103.05,100.0,7168,14,14,30.0,110.61,103.05,100.0,7168,14,70.0,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95939,Elk Creek,0,46,35,9,74.29,119.33,108.13,100.0,7168,9,9,74.29,119.33,108.13,100.0,7168,9,25.71,0.0,0.0,0,26,0,both,0,1
+zip_grid_1km,CA,California,95941,Forbestown,0,14,13,7,46.15,92.97,84.93,100.0,7168,7,7,46.15,92.97,84.93,100.0,7168,7,53.85,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95943,Glenn,0,83,69,22,68.12,102.34,99.17,100.0,7168,22,22,68.12,102.34,99.17,100.0,7168,22,31.88,0.0,0.0,0,47,0,both,0,1
+zip_grid_1km,CA,California,95944,Goodyears Bar,0,8,6,4,33.33,105.88,98.56,100.0,7168,4,4,33.33,105.88,98.56,100.0,7168,4,66.67,0.0,0.0,0,2,0,both,1,0
+zip_grid_1km,CA,California,95947,Greenville,0,63,30,17,43.33,176.15,148.39,100.0,7168,17,17,43.33,176.15,148.39,100.0,7168,17,56.67,0.0,0.0,0,13,0,both,0,0
+zip_grid_1km,CA,California,95951,Hamilton City,0,79,18,9,50.0,104.62,103.36,100.0,7168,9,9,50.0,104.62,103.36,100.0,7168,9,50.0,0.0,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,95956,Meadow Valley,0,26,20,13,35.0,158.18,119.58,100.0,7168,13,13,35.0,158.18,119.58,100.0,7168,13,65.0,0.0,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,95958,Nelson,0,3,3,1,66.67,80.07,74.82,100.0,7168,1,1,66.67,80.07,74.82,100.0,7168,1,33.33,0.0,0.0,0,2,0,both,1,1
+zip_grid_1km,CA,California,95963,Orland,0,506,230,122,46.96,97.43,105.46,100.0,7168,122,122,46.96,97.43,105.46,100.0,7168,122,53.04,0.0,0.0,0,108,0,both,0,0
+zip_grid_1km,CA,California,95968,Palermo,0,42,6,6,0.0,68.02,66.33,100.0,7168,6,6,0.0,68.02,66.33,100.0,7168,6,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,95970,Princeton,0,47,26,13,50.0,90.22,87.36,100.0,7168,13,13,50.0,90.22,87.36,100.0,7168,13,50.0,0.0,0.0,0,13,0,both,0,0
+zip_grid_1km,CA,California,95971,Quincy,0,163,77,52,32.47,172.47,145.78,100.0,7168,52,52,32.47,172.47,145.78,100.0,7168,52,67.53,0.0,0.0,0,25,0,both,0,0
+zip_grid_1km,CA,California,95972,Rackerby,0,1,1,1,0.0,82.92,74.86,100.0,7168,1,1,0.0,82.92,74.86,100.0,7168,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95974,Richvale,0,7,2,2,0.0,75.78,70.97,100.0,7168,2,2,0.0,75.78,70.97,100.0,7168,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95978,Stirling City,0,6,3,3,0.0,116.67,103.63,100.0,7168,3,3,0.0,116.67,103.63,100.0,7168,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,95981,Strawberry Valley,0,33,24,13,45.83,128.13,105.3,100.0,7168,13,13,45.83,128.13,105.3,100.0,7168,13,54.17,0.0,0.0,0,11,0,both,0,0
+zip_grid_1km,CA,California,95983,Taylorsville,0,32,23,11,52.17,190.92,154.02,100.0,7168,11,11,52.17,190.92,154.02,100.0,7168,11,47.83,0.0,0.0,0,12,0,both,0,1
+zip_grid_1km,CA,California,95984,Twain,0,19,16,10,37.5,147.32,129.01,100.0,7168,10,10,37.5,147.32,129.01,100.0,7168,10,62.5,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,CA,California,95988,Willows,0,362,124,51,58.87,83.75,88.36,100.0,7168,51,51,58.87,83.75,88.36,100.0,7168,51,41.13,0.0,0.0,0,73,0,both,0,1
+zip_grid_1km,CA,California,96006,Adin,0,54,36,13,63.89,247.45,235.87,100.0,7856,13,13,63.89,262.08,266.45,100.0,7168,13,36.11,15.78,0.0,0,23,0,both,0,1
+zip_grid_1km,CA,California,96008,Bella Vista,0,31,28,18,35.71,161.99,179.07,100.0,7168,18,18,35.71,161.99,179.07,100.0,7168,18,64.29,0.0,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,96009,Bieber,0,47,30,5,83.33,241.0,235.4,100.0,7856,5,5,83.33,243.97,252.68,100.0,7168,5,16.67,2.47,0.0,0,25,0,both,0,1
+zip_grid_1km,CA,California,96011,Big Bend,0,19,16,5,68.75,213.52,214.82,100.0,7168,5,5,68.75,213.52,214.82,100.0,7168,5,31.25,0.0,0.0,0,11,0,both,0,1
+zip_grid_1km,CA,California,96015,Canby,0,41,32,10,68.75,227.14,222.31,100.0,7856,10,10,68.75,287.82,285.73,100.0,7168,10,31.25,64.05,100.0,0,22,0,both,0,1
+zip_grid_1km,CA,California,96017,Castella,0,28,18,14,22.22,186.47,207.27,100.0,7168,14,14,22.22,186.47,207.27,100.0,7168,14,77.78,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,96020,Chester,0,94,26,18,30.77,161.6,156.57,100.0,7168,18,18,30.77,161.6,156.57,100.0,7168,18,69.23,0.0,0.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,96021,Corning,0,561,204,135,33.82,107.2,117.62,100.0,7168,135,135,33.82,107.2,117.62,100.0,7168,135,66.18,0.0,0.0,0,69,0,both,0,0
+zip_grid_1km,CA,California,96023,Dorris,0,104,37,14,62.16,165.2,161.37,100.0,7856,14,14,62.16,268.99,284.24,100.0,7168,14,37.84,101.43,100.0,0,23,0,both,0,1
+zip_grid_1km,CA,California,96029,Flournoy,0,7,6,2,66.67,128.78,128.72,100.0,7168,2,2,66.67,128.78,128.72,100.0,7168,2,33.33,0.0,0.0,0,4,0,both,1,1
+zip_grid_1km,CA,California,96033,French Gulch,0,24,21,10,52.38,171.35,183.1,100.0,7168,10,10,52.38,171.35,183.1,100.0,7168,10,47.62,0.0,0.0,0,11,0,both,0,1
+zip_grid_1km,CA,California,96035,Gerber,0,141,55,32,41.82,112.39,123.71,100.0,7168,32,32,41.82,112.39,123.71,100.0,7168,32,58.18,0.0,0.0,0,23,0,both,0,0
+zip_grid_1km,CA,California,96039,Happy Camp,0,91,47,30,36.17,240.38,210.85,100.0,7838,30,30,36.17,335.31,331.56,100.0,7168,20,63.83,95.32,100.0,0,17,0,both,0,0
+zip_grid_1km,CA,California,96040,Hat Creek,0,25,24,9,62.5,211.0,212.66,100.0,7168,9,9,62.5,211.0,212.66,100.0,7168,9,37.5,0.0,0.0,0,15,0,both,0,1
+zip_grid_1km,CA,California,96047,Igo,0,71,58,37,36.21,162.07,171.75,100.0,7168,37,37,36.21,162.07,171.75,100.0,7168,37,63.79,0.0,0.0,0,21,0,both,0,0
+zip_grid_1km,CA,California,96050,Klamath River,0,63,56,32,42.86,239.6,230.43,100.0,7838,32,32,42.86,283.81,298.25,100.0,7168,32,57.14,42.7,100.0,0,24,0,both,0,0
+zip_grid_1km,CA,California,96051,Lakehead,0,112,80,57,28.75,168.5,186.74,100.0,7168,57,57,28.75,168.5,186.74,100.0,7168,57,71.25,0.0,0.0,0,23,0,both,0,0
+zip_grid_1km,CA,California,96052,Lewiston,0,78,42,22,47.62,183.49,195.97,100.0,7168,22,22,47.62,183.49,195.97,100.0,7168,22,52.38,0.0,0.0,0,20,0,both,0,0
+zip_grid_1km,CA,California,96054,Lookout,0,28,23,10,56.52,236.2,229.12,100.0,7856,10,10,56.52,255.34,262.23,100.0,7168,10,43.48,16.53,10.0,0,13,0,both,0,1
+zip_grid_1km,CA,California,96055,Los Molinos,0,115,41,27,34.15,116.8,119.12,100.0,7168,27,27,34.15,116.8,119.12,100.0,7168,27,65.85,0.0,0.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,96059,Manton,0,46,43,20,53.49,153.38,163.43,100.0,7168,20,20,53.49,153.38,163.43,100.0,7168,20,46.51,0.0,0.0,0,23,0,both,0,1
+zip_grid_1km,CA,California,96061,Mill Creek,0,15,14,10,28.57,155.89,152.95,100.0,7168,10,10,28.57,155.89,152.95,100.0,7168,10,71.43,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,96063,Mineral,0,16,11,9,18.18,158.32,172.98,100.0,7168,9,9,18.18,158.32,172.98,100.0,7168,9,81.82,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,96068,Nubieber,0,15,11,2,81.82,238.72,249.19,100.0,7168,2,2,81.82,238.72,249.19,100.0,7168,2,18.18,0.0,0.0,0,9,0,both,1,1
+zip_grid_1km,CA,California,96071,Old Station,0,15,10,7,30.0,195.6,197.69,100.0,7168,7,7,30.0,195.6,197.69,100.0,7168,7,70.0,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,96074,Paskenta,0,14,10,2,80.0,138.02,134.96,100.0,7168,2,2,80.0,138.02,134.96,100.0,7168,2,20.0,0.0,0.0,0,8,0,both,1,1
+zip_grid_1km,CA,California,96078,Proberta,0,5,3,3,0.0,113.7,127.78,100.0,7168,3,3,0.0,113.7,127.78,100.0,7168,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,CA,California,96080,Red Bluff,0,666,245,146,40.41,123.3,135.58,100.0,7168,146,146,40.41,123.3,135.58,100.0,7168,146,59.59,0.0,0.0,0,99,0,both,0,0
+zip_grid_1km,CA,California,96085,Scott Bar,0,13,13,10,23.08,256.98,247.62,100.0,7838,10,10,23.08,291.82,296.48,100.0,7168,10,76.92,36.73,60.0,0,3,0,both,0,0
+zip_grid_1km,CA,California,96086,Seiad Valley,0,34,30,21,30.0,243.83,212.51,100.0,7838,21,21,30.0,313.63,317.3,100.0,7168,20,70.0,69.9,100.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,96090,Tehama,0,26,4,3,25.0,112.0,124.13,100.0,7168,3,3,25.0,112.0,124.13,100.0,7168,3,75.0,0.0,0.0,0,1,0,both,1,0
+zip_grid_1km,CA,California,96091,Trinity Center,0,72,55,31,43.64,232.48,225.14,100.0,7168,31,31,43.64,232.48,225.14,100.0,7168,31,56.36,0.0,0.0,0,24,0,both,0,0
+zip_grid_1km,CA,California,96092,Vina,0,33,21,7,66.67,107.17,109.23,100.0,7168,7,7,66.67,107.17,109.23,100.0,7168,7,33.33,0.0,0.0,0,14,0,both,0,1
+zip_grid_1km,CA,California,96096,Whitmore,0,56,50,21,58.0,183.08,184.27,100.0,7168,21,21,58.0,183.08,184.27,100.0,7168,21,42.0,0.0,0.0,0,29,0,both,0,1
+zip_grid_1km,CA,California,96101,Alturas,0,414,163,88,46.01,253.42,242.3,100.0,7856,88,88,46.01,300.66,305.68,100.0,7168,88,53.99,45.15,96.59,0,75,0,both,0,0
+zip_grid_1km,CA,California,96103,Blairsden Graeagle,0,123,62,43,30.65,154.12,150.62,100.0,7168,43,43,30.65,154.12,150.62,100.0,7168,43,69.35,0.0,0.0,0,19,0,both,0,0
+zip_grid_1km,CA,California,96104,Cedarville,0,47,24,9,62.5,285.17,260.95,100.0,7856,9,9,62.5,326.25,324.24,100.0,7168,9,37.5,45.15,88.89,0,15,0,both,0,1
+zip_grid_1km,CA,California,96105,Chilcoot,0,53,46,19,58.7,149.55,160.64,100.0,7168,19,19,58.7,149.55,160.64,100.0,7168,19,41.3,0.0,0.0,0,27,0,both,0,1
+zip_grid_1km,CA,California,96106,Clio,0,43,25,16,36.0,145.68,141.87,100.0,7168,16,16,36.0,145.68,141.87,100.0,7168,16,64.0,0.0,0.0,0,9,0,both,0,0
+zip_grid_1km,CA,California,96108,Davis Creek,0,23,22,9,59.09,244.22,210.31,100.0,7856,9,9,59.09,319.25,322.58,100.0,7168,9,40.91,74.1,100.0,0,13,0,both,0,1
+zip_grid_1km,CA,California,96109,Doyle,0,79,50,19,62.0,163.6,175.86,100.0,7168,19,19,62.0,163.6,175.86,100.0,7168,19,38.0,0.0,0.0,0,31,0,both,0,1
+zip_grid_1km,CA,California,96110,Eagleville,0,19,16,5,68.75,300.92,304.33,100.0,7168,5,5,68.75,300.92,304.33,100.0,7168,5,31.25,0.0,0.0,0,11,0,both,0,1
+zip_grid_1km,CA,California,96112,Fort Bidwell,0,27,17,6,64.71,260.04,209.71,100.0,7856,6,6,64.71,379.07,350.55,100.0,7168,6,35.29,120.53,100.0,0,11,0,both,0,1
+zip_grid_1km,CA,California,96113,Herlong,0,28,11,10,9.09,175.06,185.38,100.0,7168,10,10,9.09,175.06,185.38,100.0,7168,10,90.91,0.0,0.0,0,1,0,both,0,0
+zip_grid_1km,CA,California,96114,Janesville,0,49,42,28,33.33,192.38,206.11,100.0,7168,28,28,33.33,192.38,206.11,100.0,7168,28,66.67,0.0,0.0,0,14,0,both,0,0
+zip_grid_1km,CA,California,96115,Lake City,0,24,18,6,66.67,289.32,225.86,100.0,7856,6,6,66.67,340.74,331.33,100.0,7168,6,33.33,51.42,100.0,0,12,0,both,0,1
+zip_grid_1km,CA,California,96116,Likely,0,27,25,7,72.0,269.3,257.67,100.0,7856,7,7,72.0,275.17,286.95,100.0,7168,7,28.0,1.53,0.0,0,18,0,both,0,1
+zip_grid_1km,CA,California,96117,Litchfield,0,36,29,10,65.52,207.62,215.94,100.0,7168,10,10,65.52,207.62,215.94,100.0,7168,10,34.48,0.0,0.0,0,19,0,both,0,1
+zip_grid_1km,CA,California,96118,Loyalton,0,82,31,11,64.52,140.08,136.64,100.0,7168,11,11,64.52,140.08,136.64,100.0,7168,11,35.48,0.0,0.0,0,20,0,both,0,1
+zip_grid_1km,CA,California,96119,Madeline,0,22,17,2,88.24,254.61,270.12,100.0,7168,2,2,88.24,254.61,270.12,100.0,7168,2,11.76,0.0,0.0,0,15,0,both,1,1
+zip_grid_1km,CA,California,96121,Milford,0,13,11,4,63.64,181.97,195.75,100.0,7168,4,4,63.64,181.97,195.75,100.0,7168,4,36.36,0.0,0.0,0,7,0,both,1,1
+zip_grid_1km,CA,California,96122,Portola,0,204,53,35,33.96,145.07,148.76,100.0,7168,35,35,33.96,145.07,148.76,100.0,7168,35,66.04,0.0,0.0,0,18,0,both,0,0
+zip_grid_1km,CA,California,96123,Ravendale,0,14,14,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,14,0,no_path_or_road,0,0
+zip_grid_1km,CA,California,96124,Calpine,0,41,24,9,62.5,130.43,131.79,100.0,7168,9,9,62.5,130.43,131.79,100.0,7168,9,37.5,0.0,0.0,0,15,0,both,0,1
+zip_grid_1km,CA,California,96125,Sierra City,0,35,20,12,40.0,124.22,115.23,100.0,7168,12,12,40.0,124.22,115.23,100.0,7168,12,60.0,0.0,0.0,0,8,0,both,0,0
+zip_grid_1km,CA,California,96126,Sierraville,0,24,15,5,66.67,119.47,123.15,100.0,7168,5,5,66.67,119.47,123.15,100.0,7168,5,33.33,0.0,0.0,0,10,0,both,0,1
+zip_grid_1km,CA,California,96128,Standish,0,16,15,8,46.67,199.85,210.82,100.0,7168,8,8,46.67,199.85,210.82,100.0,7168,8,53.33,0.0,0.0,0,7,0,both,0,0
+zip_grid_1km,CA,California,96129,Beckwourth,0,22,17,5,70.59,138.92,143.74,100.0,7168,5,5,70.59,138.92,143.74,100.0,7168,5,29.41,0.0,0.0,0,12,0,both,0,1
+zip_grid_1km,CA,California,96130,Susanville,0,456,134,78,41.79,200.37,211.75,100.0,7168,78,78,41.79,200.37,211.75,100.0,7168,78,58.21,0.0,0.0,0,56,0,both,0,0
+zip_grid_1km,CA,California,96132,Termo,0,18,17,1,94.12,260.08,264.86,100.0,7168,1,1,94.12,260.08,264.86,100.0,7168,1,5.88,0.0,0.0,0,16,0,both,1,1
+zip_grid_1km,CA,California,96135,Vinton,0,10,8,1,87.5,149.52,154.79,100.0,7168,1,1,87.5,149.52,154.79,100.0,7168,1,12.5,0.0,0.0,0,7,0,both,1,1
+zip_grid_1km,CA,California,96136,Wendel,0,12,12,2,83.33,216.26,211.54,100.0,7168,2,2,83.33,216.26,211.54,100.0,7168,2,16.67,0.0,0.0,0,10,0,both,1,1
+zip_grid_1km,CA,California,96137,Westwood,0,166,43,31,27.91,172.05,165.42,100.0,7168,31,31,27.91,172.05,165.42,100.0,7168,31,72.09,0.0,0.0,0,12,0,both,0,0
+zip_grid_1km,CA,California,96140,Carnelian Bay,0,56,10,8,20.0,113.46,116.06,100.0,7168,8,8,20.0,113.46,116.06,100.0,7168,8,80.0,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,96141,Homewood,0,76,15,11,26.67,116.35,117.49,100.0,7168,11,11,26.67,116.35,117.49,100.0,7168,11,73.33,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,96143,Kings Beach,0,84,14,12,14.29,108.37,112.92,100.0,7168,12,12,14.29,108.37,112.92,100.0,7168,12,85.71,0.0,0.0,0,2,0,both,0,0
+zip_grid_1km,CA,California,96145,Tahoe City,0,134,28,24,14.29,112.19,114.33,100.0,7168,24,24,14.29,112.19,114.33,100.0,7168,24,85.71,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,CA,California,96146,Olympic Valley,0,48,27,17,37.04,103.8,108.38,100.0,7168,17,17,37.04,103.8,108.38,100.0,7168,17,62.96,0.0,0.0,0,10,0,both,0,0
+zip_grid_1km,CA,California,96148,Tahoe Vista,0,21,9,9,0.0,107.7,111.82,100.0,7168,9,9,0.0,107.7,111.82,100.0,7168,9,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,CA,California,97635,New Pine Creek,0,36,20,8,60.0,218.3,192.6,100.0,7856,8,8,60.0,346.2,340.55,100.0,7168,8,40.0,128.39,100.0,0,12,0,both,0,1
+zip_grid_1km,HI,Hawaii,96704,Captain Cook,0,74,45,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,19,26,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96710,Hakalau,0,43,26,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,20,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96719,Hawi,0,31,16,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,11,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96720,Hilo,0,472,117,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,20,97,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96725,Holualoa,0,32,23,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,19,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96726,Honaunau,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,1,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96727,Honokaa,0,105,57,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,24,33,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96728,Honomu,0,23,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,10,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96729,Hoolehua,0,39,29,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,20,9,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96737,Ocean View,0,374,80,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,3,77,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96738,Waikoloa,0,47,20,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,8,12,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96740,Kailua Kona,0,279,95,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,23,72,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96742,Kalaupapa,0,24,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96743,Kamuela,0,178,112,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,52,60,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96747,Kaumakani,0,10,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,4,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96749,Keaau,0,184,72,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,65,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96750,Kealakekua,0,22,15,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,5,10,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96755,Kapaau,0,63,41,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,22,19,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96757,Kualapuu,0,18,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,5,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96760,Kurtistown,0,74,45,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,41,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96764,Laupahoehoe,0,14,9,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,8,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96765,Lawai,0,10,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,0,2,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96771,Mountain View,0,131,67,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,19,48,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96772,Naalehu,0,91,41,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,26,15,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96773,Ninole,0,34,23,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,13,10,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96774,Ookala,0,14,9,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,3,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96776,Paauilo,0,58,42,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,21,21,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96777,Pahala,0,40,21,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,12,9,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96778,Pahoa,0,408,98,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,37,61,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96780,Papaaloa,0,15,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,2,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96781,Papaikou,0,56,21,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,7,14,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96783,Pepeekeo,0,53,21,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,4,17,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96785,Volcano,0,107,51,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,25,26,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96820,Honolulu,0,1,1,1,0.0,10.08,6.12,0.0,7006,1,0,100.0,,,,,0,0.0,,,1,0,0,clinic_only,0,0
+zip_grid_1km,HI,Hawaii,96848,Honolulu,0,1,1,1,0.0,5.53,1.68,0.0,7723,1,0,100.0,,,,,0,0.0,,,1,0,0,clinic_only,0,0
+zip_grid_1km,HI,Hawaii,96850,Honolulu,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,HI,Hawaii,96853,Jbphh,0,2,2,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,2,0,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96857,Schofield Barracks,0,7,4,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,3,no_path_or_road,0,0
+zip_grid_1km,HI,Hawaii,96858,Fort Shafter,0,2,2,2,0.0,8.87,5.28,0.0,7006,2,0,100.0,,,,,0,0.0,,,2,0,0,clinic_only,0,0
+zip_grid_1km,HI,Hawaii,96859,Tripler Army Medical Center,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,HI,Hawaii,96863,Mcbh Kaneohe Bay,0,3,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,OR,Oregon,89421,Mc Dermitt,0,13,12,1,91.67,167.65,180.04,100.0,7908,1,1,91.67,316.7,369.48,100.0,7168,1,8.33,149.05,100.0,0,11,0,both,1,1
+zip_grid_1km,OR,Oregon,97029,Grass Valley,0,56,33,5,84.85,122.52,110.11,100.0,7856,5,5,84.85,132.85,132.75,100.0,7225,5,15.15,9.5,0.0,0,28,0,both,0,1
+zip_grid_1km,OR,Oregon,97033,Kent,0,5,4,1,75.0,107.75,96.99,100.0,7856,1,1,75.0,146.98,145.69,100.0,7225,1,25.0,39.23,100.0,0,3,0,both,1,1
+zip_grid_1km,OR,Oregon,97039,Moro,0,52,29,11,62.07,126.1,123.62,100.0,7225,11,11,62.07,126.1,123.62,100.0,7225,11,37.93,0.0,0.0,0,18,0,both,0,1
+zip_grid_1km,OR,Oregon,97050,Rufus,0,14,5,3,40.0,100.03,110.76,100.0,7745,3,3,40.0,107.07,111.41,100.0,7225,3,60.0,7.15,0.0,0,2,0,both,1,0
+zip_grid_1km,OR,Oregon,97057,Shaniko,0,10,2,2,0.0,90.47,81.34,100.0,7856,2,2,0.0,164.3,161.37,100.0,7225,2,100.0,73.83,100.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97065,Wasco,0,75,40,11,72.5,113.25,115.46,100.0,7225,8,11,72.5,113.25,115.46,100.0,7225,11,27.5,0.0,0.0,0,29,0,both,0,1
+zip_grid_1km,OR,Oregon,97107,Bay City,0,73,20,16,20.0,92.33,79.86,100.0,7225,16,16,20.0,92.33,79.86,100.0,7225,16,80.0,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,OR,Oregon,97108,Beaver,0,40,33,18,45.45,104.95,89.3,100.0,7225,18,18,45.45,104.95,89.3,100.0,7225,18,54.55,0.0,0.0,0,15,0,both,0,0
+zip_grid_1km,OR,Oregon,97109,Buxton,0,24,18,10,44.44,40.4,34.33,0.0,7225,10,10,44.44,40.4,34.33,0.0,7225,10,55.56,0.0,0.0,0,8,0,both,0,0
+zip_grid_1km,OR,Oregon,97117,Gales Creek,0,27,19,13,31.58,39.95,33.61,0.0,7225,13,13,31.58,39.95,33.61,0.0,7225,13,68.42,0.0,0.0,0,6,0,both,0,0
+zip_grid_1km,OR,Oregon,97122,Hebo,0,19,17,10,41.18,102.5,80.32,100.0,7225,10,10,41.18,102.5,80.32,100.0,7225,10,58.82,0.0,0.0,0,7,0,both,0,0
+zip_grid_1km,OR,Oregon,97125,Manning,0,6,6,4,33.33,40.83,30.88,0.0,7225,4,4,33.33,40.83,30.88,0.0,7225,4,66.67,0.0,0.0,0,2,0,both,1,0
+zip_grid_1km,OR,Oregon,97127,Lafayette,0,93,5,5,0.0,43.8,32.71,0.0,7225,5,5,0.0,43.8,32.71,0.0,7225,5,100.0,0.0,0.0,0,0,0,both,0,0
+zip_grid_1km,OR,Oregon,97144,Timber,0,12,9,5,44.44,48.95,40.9,0.0,7225,5,5,44.44,48.95,40.9,0.0,7225,5,55.56,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,OR,Oregon,97147,Wheeler,0,26,4,4,0.0,97.63,86.34,100.0,7225,4,4,0.0,97.63,86.34,100.0,7225,4,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97149,Neskowin,0,36,17,13,23.53,108.13,88.51,100.0,7225,13,13,23.53,108.13,88.51,100.0,7225,13,76.47,0.0,0.0,0,4,0,both,0,0
+zip_grid_1km,OR,Oregon,97208,Portland,0,1,1,1,0.0,6.85,3.11,0.0,7225,1,1,0.0,6.85,3.11,0.0,7225,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97258,Portland,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,OR,Oregon,97310,Salem,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,OR,Oregon,97321,Albany,0,566,117,84,28.21,45.12,43.86,0.0,7838,84,84,28.21,74.55,71.11,100.0,7225,84,71.79,28.74,21.43,0,33,0,both,0,0
+zip_grid_1km,OR,Oregon,97322,Albany,0,492,113,76,32.74,42.36,41.42,0.0,7838,76,76,32.74,71.6,69.31,100.0,7225,76,67.26,28.78,23.68,0,37,0,both,0,0
+zip_grid_1km,OR,Oregon,97324,Alsea,0,113,90,51,43.33,70.47,53.21,96.08,7838,51,51,43.33,119.4,109.6,100.0,7225,51,56.67,48.82,100.0,0,39,0,both,0,0
+zip_grid_1km,OR,Oregon,97326,Blodgett,0,64,52,25,51.92,75.28,67.65,100.0,7838,25,25,51.92,113.18,104.3,100.0,7225,25,48.08,38.4,100.0,0,27,0,both,0,1
+zip_grid_1km,OR,Oregon,97327,Brownsville,0,110,48,28,41.67,32.11,28.24,0.0,7838,28,28,41.67,91.44,89.33,100.0,7225,28,58.33,59.33,100.0,0,20,0,both,0,0
+zip_grid_1km,OR,Oregon,97329,Cascadia,0,13,12,7,41.67,76.23,55.15,100.0,7838,7,7,41.67,124.38,111.03,100.0,7225,7,58.33,48.15,100.0,0,5,0,both,0,0
+zip_grid_1km,OR,Oregon,97330,Corvallis,0,631,108,89,17.59,52.93,49.17,8.99,7838,89,89,17.59,84.78,78.41,100.0,7225,89,82.41,30.65,53.93,0,19,0,both,0,0
+zip_grid_1km,OR,Oregon,97331,Corvallis,0,13,4,4,0.0,48.11,45.9,0.0,7838,4,4,0.0,86.51,84.0,100.0,7225,4,100.0,38.4,100.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97333,Corvallis,0,322,93,54,41.94,48.52,44.75,0.0,7838,54,54,41.94,89.03,85.9,100.0,7225,54,58.06,38.42,100.0,0,39,0,both,0,0
+zip_grid_1km,OR,Oregon,97335,Crabtree,0,12,5,4,20.0,51.02,47.75,0.0,7838,4,4,20.0,79.74,75.4,100.0,7225,4,80.0,28.73,0.0,0,1,0,both,1,0
+zip_grid_1km,OR,Oregon,97336,Crawfordsville,0,7,2,2,0.0,39.19,33.56,0.0,7838,2,2,0.0,98.53,94.65,100.0,7225,2,100.0,59.33,100.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97341,Depoe Bay,0,85,16,13,18.75,119.0,105.19,100.0,7838,9,13,18.75,124.38,99.5,100.0,7225,13,81.25,3.55,0.0,0,3,0,both,0,0
+zip_grid_1km,OR,Oregon,97343,Eddyville,0,55,48,26,45.83,89.44,77.48,100.0,7838,26,26,45.83,127.85,115.58,100.0,7225,26,54.17,38.4,100.0,0,22,0,both,0,0
+zip_grid_1km,OR,Oregon,97345,Foster,0,45,34,16,52.94,63.39,45.9,68.75,7838,16,16,52.94,111.53,101.78,100.0,7225,16,47.06,48.13,100.0,0,18,0,both,0,1
+zip_grid_1km,OR,Oregon,97348,Halsey,0,103,52,20,61.54,30.89,25.51,0.0,7838,20,20,61.54,91.18,88.37,100.0,7225,20,38.46,59.7,100.0,0,32,0,both,0,1
+zip_grid_1km,OR,Oregon,97355,Lebanon,0,732,225,134,40.44,52.69,46.89,25.37,7838,134,134,40.44,90.14,82.44,100.0,7225,134,59.56,38.08,91.04,0,91,0,both,0,0
+zip_grid_1km,OR,Oregon,97357,Logsden,0,16,15,8,46.67,105.85,89.81,100.0,7838,8,8,46.67,144.25,127.91,100.0,7225,8,53.33,38.4,100.0,0,7,0,both,0,0
+zip_grid_1km,OR,Oregon,97364,Neotsu,0,16,3,3,0.0,100.18,83.75,100.0,7225,3,3,0.0,100.18,83.75,100.0,7225,3,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97365,Newport,0,278,46,35,23.91,104.32,94.29,100.0,7838,35,35,23.91,139.25,112.03,100.0,7225,35,76.09,36.65,71.43,0,11,0,both,0,0
+zip_grid_1km,OR,Oregon,97366,South Beach,0,64,21,16,23.81,110.09,97.7,100.0,7838,16,16,23.81,147.72,116.74,100.0,7225,16,76.19,37.63,100.0,0,5,0,both,0,0
+zip_grid_1km,OR,Oregon,97367,Lincoln City,0,323,65,51,21.54,111.13,89.35,100.0,7225,51,51,21.54,111.13,89.35,100.0,7225,51,78.46,0.0,0.0,0,14,0,both,0,0
+zip_grid_1km,OR,Oregon,97369,Otter Rock,0,10,5,5,0.0,113.22,101.71,100.0,7838,5,5,0.0,130.33,104.31,100.0,7225,5,100.0,17.63,0.0,0,0,0,both,0,0
+zip_grid_1km,OR,Oregon,97370,Philomath,0,230,113,72,36.28,59.72,52.83,47.22,7838,72,72,36.28,98.41,91.03,100.0,7225,72,63.72,38.4,87.5,0,41,0,both,0,0
+zip_grid_1km,OR,Oregon,97373,Saint Benedict,0,1,1,1,0.0,47.1,37.22,0.0,7225,1,1,0.0,47.1,37.22,0.0,7225,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97374,Scio,0,211,143,74,48.25,65.21,56.5,72.97,7838,72,74,48.25,80.63,71.17,100.0,7225,74,51.75,16.15,0.0,0,69,0,both,0,0
+zip_grid_1km,OR,Oregon,97376,Seal Rock,0,48,33,24,27.27,115.44,99.12,100.0,7838,24,24,27.27,155.06,124.24,100.0,7225,24,72.73,38.12,100.0,0,9,0,both,0,0
+zip_grid_1km,OR,Oregon,97377,Shedd,0,67,54,22,59.26,35.58,30.24,0.0,7838,22,22,59.26,86.99,83.38,100.0,7225,22,40.74,51.08,100.0,0,32,0,both,0,1
+zip_grid_1km,OR,Oregon,97380,Siletz,0,79,30,20,33.33,109.37,94.13,100.0,7838,20,20,33.33,147.78,132.23,100.0,7225,20,66.67,38.4,100.0,0,10,0,both,0,0
+zip_grid_1km,OR,Oregon,97386,Sweet Home,0,268,106,75,29.25,53.38,39.12,2.67,7838,75,75,29.25,103.47,96.47,100.0,7225,75,70.75,48.15,100.0,0,31,0,both,0,0
+zip_grid_1km,OR,Oregon,97388,Gleneden Beach,0,39,9,6,33.33,116.94,93.81,100.0,7225,6,6,33.33,116.94,93.81,100.0,7225,6,66.67,0.0,0.0,0,3,0,both,0,0
+zip_grid_1km,OR,Oregon,97389,Tangent,0,73,41,18,56.1,39.12,38.33,0.0,7838,18,18,56.1,77.39,76.25,100.0,7225,18,43.9,38.4,100.0,0,23,0,both,0,1
+zip_grid_1km,OR,Oregon,97390,Tidewater,0,33,31,17,45.16,96.33,77.88,100.0,7838,17,17,45.16,145.15,135.13,100.0,7225,17,54.84,48.82,100.0,0,14,0,both,0,0
+zip_grid_1km,OR,Oregon,97391,Toledo,0,197,75,51,32.0,97.95,88.51,100.0,7838,51,51,32.0,136.37,126.61,100.0,7225,51,68.0,38.42,100.0,0,24,0,both,0,0
+zip_grid_1km,OR,Oregon,97394,Waldport,0,160,50,37,26.0,110.77,89.91,100.0,7838,37,37,26.0,158.13,141.8,100.0,7225,37,74.0,48.8,100.0,0,13,0,both,0,0
+zip_grid_1km,OR,Oregon,97406,Agness,0,26,20,11,45.0,221.33,185.58,100.0,7838,11,11,45.0,319.9,289.27,100.0,7225,11,55.0,98.55,100.0,0,9,0,both,0,0
+zip_grid_1km,OR,Oregon,97410,Azalea,0,71,59,31,47.46,109.12,112.03,100.0,7838,31,31,47.46,207.67,215.72,100.0,7225,31,52.54,98.55,100.0,0,28,0,both,0,0
+zip_grid_1km,OR,Oregon,97415,Brookings,0,357,114,78,31.58,247.08,237.11,100.0,7838,78,78,31.58,345.63,341.42,100.0,7225,78,68.42,98.55,100.0,0,36,0,both,0,0
+zip_grid_1km,OR,Oregon,97416,Camas Valley,0,56,44,20,54.55,102.28,98.32,100.0,7838,20,20,54.55,200.84,202.0,100.0,7225,20,45.45,98.55,100.0,0,24,0,both,0,1
+zip_grid_1km,OR,Oregon,97429,Days Creek,0,59,47,27,42.55,117.43,111.86,100.0,7838,27,27,42.55,216.0,215.54,100.0,7225,27,57.45,98.55,100.0,0,20,0,both,0,0
+zip_grid_1km,OR,Oregon,97444,Gold Beach,0,207,101,69,31.68,227.37,193.62,100.0,7838,69,69,31.68,326.48,290.48,100.0,7225,69,68.32,99.12,100.0,0,32,0,both,0,0
+zip_grid_1km,OR,Oregon,97447,Idleyld Park,0,61,50,36,28.0,110.25,98.37,100.0,7838,28,36,28.0,210.72,198.66,100.0,7225,36,72.0,98.55,100.0,0,14,0,both,0,0
+zip_grid_1km,OR,Oregon,97465,Port Orford,0,102,33,24,27.27,195.75,166.11,100.0,7838,24,24,27.27,294.87,262.97,100.0,7225,24,72.73,99.12,100.0,0,9,0,both,0,0
+zip_grid_1km,OR,Oregon,97473,Scottsburg,0,20,16,11,31.25,81.08,73.38,100.0,7838,11,11,31.25,179.63,177.06,100.0,7225,11,68.75,98.57,100.0,0,5,0,both,0,0
+zip_grid_1km,OR,Oregon,97476,Sixes,0,24,20,12,40.0,193.6,162.65,100.0,7838,12,12,40.0,292.72,259.51,100.0,7225,12,60.0,99.12,100.0,0,8,0,both,0,0
+zip_grid_1km,OR,Oregon,97481,Tenmile,0,13,12,9,25.0,88.7,88.84,100.0,7838,9,9,25.0,187.27,192.52,100.0,7225,9,75.0,98.55,100.0,0,3,0,both,0,0
+zip_grid_1km,OR,Oregon,97484,Tiller,0,49,44,21,52.27,142.47,125.6,100.0,7838,21,21,52.27,241.03,229.29,100.0,7225,21,47.73,98.55,100.0,0,23,0,both,0,1
+zip_grid_1km,OR,Oregon,97486,Umpqua,0,46,43,27,37.21,84.38,73.18,100.0,7838,27,27,37.21,182.93,176.87,100.0,7225,27,62.79,98.55,100.0,0,16,0,both,0,0
+zip_grid_1km,OR,Oregon,97494,Wilbur,0,1,1,1,0.0,66.52,65.7,100.0,7838,1,1,0.0,165.07,169.38,100.0,7225,1,100.0,98.55,100.0,0,0,0,both,1,0
+zip_grid_1km,OR,Oregon,97497,Wolf Creek,0,82,63,44,30.16,122.17,126.42,100.0,7838,44,44,30.16,220.72,230.1,100.0,7225,44,69.84,98.55,100.0,0,19,0,both,0,0
+zip_grid_1km,OR,Oregon,97498,Yachats,0,107,46,30,34.78,109.51,93.95,100.0,7838,30,30,34.78,169.6,153.07,100.0,7225,30,65.22,59.42,100.0,0,16,0,both,0,0
+zip_grid_1km,OR,Oregon,97523,Cave Junction,0,203,89,52,41.57,177.03,174.63,100.0,7838,52,52,41.57,275.57,278.32,100.0,7225,52,58.43,98.55,100.0,0,37,0,both,0,0
+zip_grid_1km,OR,Oregon,97527,Grants Pass,0,576,187,153,18.18,143.77,146.46,100.0,7838,153,153,18.18,242.32,250.14,100.0,7225,153,81.82,98.55,100.0,0,34,0,both,0,0
+zip_grid_1km,OR,Oregon,97531,Kerby,0,23,6,5,16.67,165.78,167.22,100.0,7838,5,5,16.67,264.35,270.9,100.0,7225,5,83.33,98.55,100.0,0,1,0,both,0,0
+zip_grid_1km,OR,Oregon,97532,Merlin,0,67,42,35,16.67,133.72,136.89,100.0,7838,35,35,16.67,232.27,240.57,100.0,7225,35,83.33,98.55,100.0,0,7,0,both,0,0
+zip_grid_1km,OR,Oregon,97534,O Brien,0,22,19,12,36.84,182.07,178.63,100.0,7838,12,12,36.84,280.62,282.31,100.0,7225,12,63.16,98.55,100.0,0,7,0,both,0,0
+zip_grid_1km,OR,Oregon,97536,Prospect,0,56,36,24,33.33,145.56,134.59,100.0,7856,24,24,33.33,285.9,272.98,100.0,7225,24,66.67,140.35,100.0,0,12,0,both,0,0
+zip_grid_1km,OR,Oregon,97538,Selma,0,78,63,38,39.68,165.52,165.52,100.0,7838,38,38,39.68,264.07,269.2,100.0,7225,38,60.32,98.55,100.0,0,25,0,both,0,0
+zip_grid_1km,OR,Oregon,97541,Trail,0,70,56,27,51.79,166.92,149.41,100.0,7856,23,27,51.79,277.02,284.48,100.0,7225,27,48.21,112.15,100.0,0,29,0,both,0,1
+zip_grid_1km,OR,Oregon,97543,Wilderville,0,23,19,13,31.58,150.15,153.52,100.0,7838,13,13,31.58,248.72,257.2,100.0,7225,13,68.42,98.55,100.0,0,6,0,both,0,0
+zip_grid_1km,OR,Oregon,97544,Williams,0,81,59,34,42.37,168.17,161.68,100.0,7838,34,34,42.37,266.72,265.36,100.0,7225,34,57.63,98.55,100.0,0,25,0,both,0,0
+zip_grid_1km,OR,Oregon,97604,Crater Lake,0,3,3,2,33.33,128.23,110.42,100.0,7856,2,2,33.33,268.58,248.81,100.0,7225,2,66.67,140.35,100.0,0,1,0,both,1,0
+zip_grid_1km,OR,Oregon,97635,New Pine Creek,0,9,5,2,60.0,217.28,192.01,100.0,7856,2,2,60.0,347.0,341.1,100.0,7168,2,40.0,129.72,100.0,0,3,0,both,1,1
+zip_grid_1km,OR,Oregon,97636,Paisley,0,47,25,4,84.0,140.64,132.52,100.0,7856,4,4,84.0,323.45,299.49,100.0,7225,4,16.0,182.82,100.0,0,21,0,both,1,1
+zip_grid_1km,OR,Oregon,97709,Bend,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,OR,Oregon,97711,Ashwood,0,19,19,1,94.74,99.88,74.83,100.0,7856,1,1,94.74,185.45,147.9,100.0,7225,1,5.26,85.57,100.0,0,18,0,both,1,1
+zip_grid_1km,OR,Oregon,97721,Princeton,0,55,55,1,98.18,150.43,153.8,100.0,7856,1,1,98.18,341.5,318.23,100.0,7225,1,1.82,191.07,100.0,0,54,0,both,1,1
+zip_grid_1km,OR,Oregon,97722,Diamond,0,18,18,2,88.89,179.38,175.31,100.0,7856,2,2,88.89,370.45,339.74,100.0,7225,2,11.11,191.07,100.0,0,16,0,both,1,1
+zip_grid_1km,OR,Oregon,97730,Camp Sherman,0,23,15,10,33.33,52.25,37.56,10.0,7856,10,10,33.33,169.28,146.82,100.0,7225,10,66.67,116.72,100.0,0,5,0,both,0,0
+zip_grid_1km,OR,Oregon,97734,Culver,0,181,105,53,49.52,47.53,38.04,30.19,7856,53,53,49.52,159.3,132.72,100.0,7225,53,50.48,110.5,100.0,0,52,0,both,0,0
+zip_grid_1km,OR,Oregon,97735,Fort Rock,0,30,30,2,93.33,100.62,76.93,100.0,7856,2,2,93.33,283.43,243.91,100.0,7225,2,6.67,182.8,100.0,0,28,0,both,1,1
+zip_grid_1km,OR,Oregon,97741,Madras,0,502,208,87,58.17,55.57,45.37,29.89,7856,87,87,58.17,145.8,122.73,100.0,7225,87,41.83,88.1,100.0,0,121,0,both,0,1
+zip_grid_1km,OR,Oregon,97752,Post,0,24,24,9,62.5,97.68,69.34,100.0,7856,9,9,62.5,241.28,181.46,100.0,7225,9,37.5,143.05,100.0,0,15,0,both,0,1
+zip_grid_1km,OR,Oregon,97758,Riley,0,32,32,5,84.38,99.1,102.77,100.0,7856,5,5,84.38,290.17,267.2,100.0,7225,5,15.62,191.07,100.0,0,27,0,both,0,1
+zip_grid_1km,OR,Oregon,97761,Warm Springs,0,87,78,20,74.36,75.03,60.79,100.0,7856,20,20,74.36,128.14,108.36,100.0,7225,20,25.64,53.98,85.0,0,58,0,both,0,1
+zip_grid_1km,OR,Oregon,97813,Athena,0,94,24,8,66.67,80.74,73.25,100.0,7745,8,8,66.67,188.51,197.13,100.0,7064,8,33.33,107.77,100.0,0,16,0,both,0,1
+zip_grid_1km,OR,Oregon,97814,Baker City,0,685,270,95,64.81,123.13,134.18,100.0,7908,95,95,64.81,271.7,297.43,100.0,7064,95,35.19,149.6,100.0,0,175,0,both,0,1
+zip_grid_1km,OR,Oregon,97819,Bridgeport,0,13,13,4,69.23,130.97,118.9,100.0,7908,4,4,69.23,318.43,325.97,100.0,7064,4,30.77,186.45,100.0,0,9,0,both,1,1
+zip_grid_1km,OR,Oregon,97824,Cove,0,116,62,26,58.06,135.3,131.82,100.0,7745,26,26,58.06,252.02,265.35,100.0,7064,26,41.94,116.83,100.0,0,36,0,both,0,1
+zip_grid_1km,OR,Oregon,97825,Dayville,0,25,18,6,66.67,148.74,122.19,100.0,7856,6,6,66.67,291.79,235.74,100.0,7225,6,33.33,143.05,100.0,0,12,0,both,0,1
+zip_grid_1km,OR,Oregon,97827,Elgin,0,187,80,28,65.0,125.67,112.74,100.0,7745,28,28,65.0,233.44,236.62,100.0,7064,28,35.0,107.77,100.0,0,52,0,both,0,1
+zip_grid_1km,OR,Oregon,97828,Enterprise,0,256,131,46,64.89,118.39,87.73,100.0,7770,46,46,64.89,230.62,193.42,100.0,7064,46,35.11,112.22,100.0,0,85,0,both,0,1
+zip_grid_1km,OR,Oregon,97833,Haines,0,117,75,25,66.67,135.72,141.46,100.0,7908,25,25,66.67,261.22,282.84,100.0,7064,25,33.33,124.8,100.0,0,50,0,both,0,1
+zip_grid_1km,OR,Oregon,97834,Halfway,0,104,68,32,52.94,181.53,137.53,100.0,7908,32,32,52.94,344.18,342.97,100.0,7064,32,47.06,162.2,100.0,0,36,0,both,0,1
+zip_grid_1km,OR,Oregon,97835,Helix,0,42,27,6,77.78,68.74,53.09,83.33,7745,6,6,77.78,176.51,176.97,100.0,7064,6,22.22,107.77,100.0,0,21,0,both,0,1
+zip_grid_1km,OR,Oregon,97836,Heppner,0,147,108,27,75.0,105.53,86.41,100.0,7745,27,27,75.0,209.62,187.39,100.0,7225,25,25.0,101.73,100.0,0,81,0,both,0,1
+zip_grid_1km,OR,Oregon,97837,Hereford,0,16,15,5,66.67,149.1,147.82,100.0,7908,5,5,66.67,321.22,329.15,100.0,7064,5,33.33,174.6,100.0,0,10,0,both,0,1
+zip_grid_1km,OR,Oregon,97839,Lexington,0,50,32,5,84.38,91.07,76.85,100.0,7745,5,5,84.38,192.8,174.56,100.0,7225,5,15.62,101.73,100.0,0,27,0,both,0,1
+zip_grid_1km,OR,Oregon,97840,Oxbow,0,14,12,7,41.67,162.82,140.75,100.0,7908,7,7,41.67,357.35,271.35,100.0,7064,7,58.33,191.03,100.0,0,5,0,both,0,0
+zip_grid_1km,OR,Oregon,97841,Imbler,0,42,19,7,63.16,124.52,128.84,100.0,7745,7,7,63.16,238.97,242.46,100.0,7064,7,36.84,113.85,100.0,0,12,0,both,0,1
+zip_grid_1km,OR,Oregon,97842,Imnaha,0,40,39,15,61.54,189.15,128.9,100.0,7770,15,15,61.54,301.38,234.59,100.0,7064,15,38.46,112.22,100.0,0,24,0,both,0,1
+zip_grid_1km,OR,Oregon,97843,Ione,0,86,61,17,72.13,97.25,83.93,100.0,7745,17,17,72.13,178.68,165.31,100.0,7225,17,27.87,69.53,100.0,0,44,0,both,0,1
+zip_grid_1km,OR,Oregon,97844,Irrigon,0,108,27,19,29.63,42.22,40.52,0.0,7745,19,19,29.63,159.05,174.08,100.0,7064,18,70.37,116.83,100.0,0,8,0,both,0,0
+zip_grid_1km,OR,Oregon,97846,Joseph,0,192,93,50,46.24,130.22,95.0,100.0,7770,50,50,46.24,242.46,200.68,100.0,7064,50,53.76,112.22,100.0,0,43,0,both,0,0
+zip_grid_1km,OR,Oregon,97848,Kimberly,0,29,27,10,62.96,171.99,133.78,100.0,7856,10,10,62.96,295.17,229.57,100.0,7225,10,37.04,116.05,100.0,0,17,0,both,0,1
+zip_grid_1km,OR,Oregon,97850,La Grande,0,620,165,69,58.18,113.15,119.4,100.0,7745,69,69,58.18,229.98,252.73,100.0,7064,69,41.82,116.83,100.0,0,96,0,both,0,1
+zip_grid_1km,OR,Oregon,97857,Lostine,0,49,29,18,37.93,128.38,97.1,100.0,7770,18,18,37.93,240.61,202.79,100.0,7064,18,62.07,112.23,100.0,0,11,0,both,0,0
+zip_grid_1km,OR,Oregon,97859,Meacham,0,32,27,11,59.26,90.75,93.92,100.0,7745,11,11,59.26,207.58,227.49,100.0,7064,11,40.74,116.83,100.0,0,16,0,both,0,1
+zip_grid_1km,OR,Oregon,97864,Monument,0,37,28,5,82.14,192.78,146.96,100.0,7856,4,5,82.14,302.58,232.63,100.0,7225,5,17.86,109.8,100.0,0,23,0,both,0,1
+zip_grid_1km,OR,Oregon,97867,North Powder,0,78,42,14,66.67,132.03,144.83,100.0,7908,8,14,66.67,249.55,274.9,100.0,7064,14,33.33,117.92,100.0,0,28,0,both,0,1
+zip_grid_1km,OR,Oregon,97869,Prairie City,0,88,39,20,48.72,162.62,173.11,100.0,7908,20,20,48.72,348.02,361.19,100.0,7064,19,51.28,185.4,100.0,0,19,0,both,0,0
+zip_grid_1km,OR,Oregon,97870,Richland,0,66,43,20,53.49,162.53,124.47,100.0,7908,20,20,53.49,320.33,329.89,100.0,7064,20,46.51,159.78,100.0,0,23,0,both,0,1
+zip_grid_1km,OR,Oregon,97875,Stanfield,0,115,43,30,30.23,47.25,43.75,0.0,7745,30,30,30.23,163.95,177.1,100.0,7064,30,69.77,116.83,100.0,0,13,0,both,0,0
+zip_grid_1km,OR,Oregon,97876,Summerville,0,59,46,22,52.17,128.91,115.19,100.0,7745,22,22,52.17,238.53,238.87,100.0,7064,22,47.83,107.77,100.0,0,24,0,both,0,1
+zip_grid_1km,OR,Oregon,97877,Sumpter,0,89,44,22,50.0,165.04,162.35,100.0,7908,21,22,50.0,306.48,312.71,100.0,7064,22,50.0,152.27,100.0,0,22,0,both,0,0
+zip_grid_1km,OR,Oregon,97882,Umatilla,0,135,26,23,11.54,33.5,32.95,0.0,7745,23,23,11.54,150.33,166.52,100.0,7064,23,88.46,116.83,100.0,0,3,0,both,0,0
+zip_grid_1km,OR,Oregon,97883,Union,0,184,47,23,51.06,130.12,132.17,100.0,7745,19,23,51.06,246.95,265.74,100.0,7064,23,48.94,116.83,100.0,0,24,0,both,0,1
+zip_grid_1km,OR,Oregon,97884,Unity,0,32,30,8,73.33,130.12,137.87,100.0,7908,8,8,73.33,340.64,341.82,100.0,7064,8,26.67,212.22,100.0,0,22,0,both,0,1
+zip_grid_1km,OR,Oregon,97885,Wallowa,0,142,75,30,60.0,137.68,104.08,100.0,7770,29,30,60.0,249.9,209.76,100.0,7064,30,40.0,112.22,100.0,0,45,0,both,0,1
+zip_grid_1km,OR,Oregon,97902,Arock,0,6,6,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,6,0,no_path_or_road,0,0
+zip_grid_1km,OR,Oregon,97903,Brogan,0,22,13,4,69.23,88.42,94.52,100.0,7908,4,4,69.23,355.46,435.49,100.0,7142,4,30.77,267.03,100.0,0,9,0,both,1,1
+zip_grid_1km,OR,Oregon,97905,Durkee,0,26,24,7,70.83,91.98,102.67,100.0,7908,7,7,70.83,288.02,317.69,100.0,7064,7,29.17,192.75,100.0,0,17,0,both,0,1
+zip_grid_1km,OR,Oregon,97906,Harper,0,43,34,10,70.59,87.55,93.12,100.0,7908,10,10,70.59,354.58,434.1,100.0,7142,10,29.41,267.03,100.0,0,24,0,both,0,1
+zip_grid_1km,OR,Oregon,97907,Huntington,0,69,40,22,45.0,87.12,89.83,100.0,7908,22,22,45.0,309.28,337.93,100.0,7064,22,55.0,229.55,100.0,0,18,0,both,0,0
+zip_grid_1km,OR,Oregon,97908,Ironside,0,26,26,3,88.46,111.67,118.64,100.0,7908,3,3,88.46,356.08,344.99,100.0,7064,3,11.54,244.42,100.0,0,23,0,both,1,1
+zip_grid_1km,OR,Oregon,97909,Jamieson,0,6,6,2,66.67,84.07,90.18,100.0,7908,2,2,66.67,351.1,431.16,100.0,7142,2,33.33,267.03,100.0,0,4,0,both,1,1
+zip_grid_1km,OR,Oregon,97911,Juntura,0,25,20,7,65.0,117.08,125.88,100.0,7908,7,7,65.0,370.88,351.51,100.0,7225,7,35.0,253.08,100.0,0,13,0,both,0,1
+zip_grid_1km,OR,Oregon,97917,Riverside,0,4,4,2,50.0,164.61,149.68,100.0,7908,2,2,50.0,401.02,354.06,100.0,7225,2,50.0,236.41,100.0,0,2,0,both,1,0
+zip_grid_1km,OR,Oregon,97920,Westfall,0,12,11,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,11,0,no_path_or_road,0,0
+zip_grid_1km,OR,Oregon,99362,Walla Walla,0,8,6,4,33.33,81.59,71.48,100.0,7745,4,4,33.33,181.26,160.76,100.0,7064,4,66.67,99.67,100.0,0,2,0,both,1,0
+zip_grid_1km,WA,Washington,98154,Seattle,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,WA,Washington,98158,Seattle,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,WA,Washington,98174,Seattle,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,WA,Washington,98195,Seattle,0,2,2,2,0.0,2.76,0.95,0.0,7120,2,2,0.0,2.76,0.95,0.0,7120,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98207,Everett,0,3,1,1,0.0,21.68,18.24,0.0,7845,1,1,0.0,32.32,27.5,0.0,7120,1,100.0,10.63,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98314,Bremerton,0,5,2,2,0.0,73.16,68.37,100.0,7120,2,2,0.0,73.16,68.37,100.0,7120,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98350,La Push,0,11,4,4,0.0,235.88,209.13,100.0,7120,4,4,0.0,235.88,209.13,100.0,7120,4,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98353,Manchester,0,1,1,0,100.0,,,,,0,0,100.0,,,,,0,0.0,,,0,1,0,no_path_or_road,0,0
+zip_grid_1km,WA,Washington,98364,Port Gamble,0,5,2,2,0.0,95.59,90.59,100.0,7120,2,2,0.0,95.59,90.59,100.0,7120,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98416,Tacoma,0,2,2,2,0.0,43.77,40.22,0.0,7120,2,2,0.0,43.77,40.22,0.0,7120,2,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98433,Tacoma,0,196,35,5,85.71,53.05,48.63,0.0,7120,5,5,85.71,53.05,48.63,0.0,7120,5,14.29,0.0,0.0,0,30,0,both,0,1
+zip_grid_1km,WA,Washington,98438,Mcchord Afb,0,4,2,1,50.0,46.43,44.26,0.0,7120,1,1,50.0,46.43,44.26,0.0,7120,1,50.0,0.0,0.0,0,1,0,both,1,0
+zip_grid_1km,WA,Washington,98447,Tacoma,0,1,1,1,0.0,49.37,44.76,0.0,7120,1,1,0.0,49.37,44.76,0.0,7120,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98505,Olympia,0,1,1,1,0.0,74.25,71.03,100.0,7120,1,1,0.0,74.25,71.03,100.0,7120,1,100.0,0.0,0.0,0,0,0,both,1,0
+zip_grid_1km,WA,Washington,98556,Littlerock,0,0,0,0,,,,,,0,0,,,,,,0,,,,0,0,0,no_sample,0,0
+zip_grid_1km,WA,Washington,99011,Fairchild Air Force Base,0,30,10,1,90.0,19.75,16.09,0.0,7064,1,1,90.0,19.75,16.09,0.0,7064,1,10.0,0.0,0.0,0,9,0,both,1,1
+zip_grid_1km,WA,Washington,99251,Spokane,0,1,1,1,0.0,15.47,8.19,0.0,7064,1,1,0.0,15.47,8.19,0.0,7064,1,100.0,0.0,0.0,0,0,0,both,1,0

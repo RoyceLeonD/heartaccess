@@ -1,18 +1,24 @@
 """Produce a reproducible, checksummed static release from the verified web build only."""
 import hashlib
-import sys
+import json
 import zipfile
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-version = (root/'releases/active').read_text().strip()
 site = root/'build/site'
 dest = root/'build/release'
 dest.mkdir(parents=True,exist_ok=True)
-path = dest/f'HeartAccess-{version}.zip'
 paths=sorted(f for f in site.rglob('*') if f.is_file())
 if site/'index.html' not in paths or site/'data/manifest.json' not in paths:
     raise SystemExit('Missing static build')
+meta=json.loads((site/'data/manifest.json').read_text())
+version=meta['snapshot'].replace('-', '.')
+if version != (root/'releases/active').read_text().strip():
+    raise SystemExit('Build the active release before packaging')
+manifest=json.loads((root/'releases'/version/'manifest.json').read_text())
+if meta['version'] != manifest['lookup_id']:
+    raise SystemExit('Build and release lookup IDs differ')
+path = dest/f'HeartAccess-{version}.zip'
 with zipfile.ZipFile(path,'w') as out:
     for f in paths:
         if f.is_symlink() or f.suffix not in {'.js','.html','.css','.csv','.json','.bin','.txt'}:

@@ -1,0 +1,10 @@
+This collection of geographic data sources is in the public domain.
+No copyright restriction apply to this collection of geographic data
+sources. In case of doubt the stipulations in cc0 1.0 Universal apply.
+
+http://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The copyright or related rights of particular datasets referenced here
+ is not governed by this license.
+
+Collection originally compiled by Ian Dees.
