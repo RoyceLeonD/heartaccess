@@ -5,7 +5,7 @@ import hashlib
 import re
 import zipfile
 
-from datasets.lookups.repository import ROOT, table
+from datasets.lookups.repository import ROOT, SITE, table
 from services.validation.files import check
 
 ARCHIVE = 'HeartAccess-data.zip'
@@ -62,8 +62,30 @@ def methods(root, meta, version):
     (root/'methodology.html').write_text(body)
 
 
+def version_interface(root):
+    """Keep each page's CSS and complete ES module graph on one build."""
+    resources = {name:(root/name).read_bytes() for name in SITE if name.endswith(('.js','.css'))}
+    identity = hashlib.sha256()
+    for name,content in sorted(resources.items()):
+        identity.update(name.encode() + b'\0' + hashlib.sha256(content).digest())
+    prefix = 'assets/' + identity.hexdigest()[:16]
+    (root/prefix).mkdir(parents=True)
+    # Relative ES imports resolve inside this directory. Preserve the original
+    # paths too, so a previously cached document can still request its assets.
+    for name,content in resources.items():
+        (root/prefix/name).write_bytes(content)
+    for page in (root/'index.html',root/'methodology.html'):
+        markup = page.read_text()
+        for name in resources:
+            markup = markup.replace(f'"./{name}"', f'"./{prefix}/{name}"')
+        check(f'./{prefix}/' in markup, f'Unversioned interface in {page.name}')
+        page.write_text(markup)
+    print('Web assets',prefix)
+
+
 def publish(root, meta, version):
     methods(root, meta, version)
+    version_interface(root)
     names = list(PUBLIC_TABLES)
     if meta.get('estimates'):
         names.extend(['estimates/zip_areas.csv','estimates/method.json'])

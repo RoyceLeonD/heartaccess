@@ -7,7 +7,10 @@ assert.equal(base.hostname, '127.0.0.1')
 const browser=await chromium.launch()
 try {
   const page=await browser.newPage({reducedMotion:'reduce'})
-  const errors=[]
+  const errors=[],assets=new Set()
+  page.on('request',r=>{
+    if(['script','stylesheet'].includes(r.resourceType()))assets.add(new URL(r.url()).pathname)
+  })
   page.on('pageerror',e=>errors.push(e.message))
   page.on('response',r=>{if(r.status()>=400&&!r.url().endsWith('/favicon.ico'))errors.push(r.url())})
   await page.goto(new URL('#VA/22003',base).href)
@@ -85,6 +88,10 @@ try {
   assert.doesNotMatch(await page.locator('article').innerText(),/@@/)
   await page.locator('header a[href="./?panel=cite"]').click()
   await page.locator('[data-cite-kind=study]').waitFor()
+  // Loading the map and its article must never mix cached modules across builds.
+  assert.ok(assets.size>=9)
+  for(const path of assets)assert.match(path,/^\/assets\/[a-f0-9]{16}\/[^/]+\.(css|js)$/)
+  assert.equal(new Set([...assets].map(path=>path.split('/')[2])).size,1)
   assert.deepEqual(errors,[])
   console.log('PASS real aggregate lookups and available layers')
 } finally {await browser.close()}
