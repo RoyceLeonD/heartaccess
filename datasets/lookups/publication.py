@@ -67,7 +67,9 @@ def methods(root, meta, version):
 
 def optimize(root, meta):
     """Publish a readable default view and cache only public release files."""
-    (root/'unpack.js').write_bytes((ROOT/'site/unpack.js').read_bytes())
+    extra=('unpack.js','webmcp.js','research.js')
+    for name in extra:
+        (root/name).write_bytes((ROOT/'site'/name).read_bytes())
     national=json.loads((root/'data/housing/national.json').read_text())[0]
     coverage=100*national['covered_areas']/national['area_count']
     release=hashlib.sha256((root/'data/manifest.json').read_bytes()).hexdigest()[:16]
@@ -80,12 +82,14 @@ def optimize(root, meta):
     schema={'@context':'https://schema.org','@type':'Dataset','name':'HeartAccess',
         'url':base,'version':meta['version'],'dateModified':meta['snapshot'],
         'description':'Modeled drive times and distances to adult congenital heart care in the United States by state and ZIP area.',
-        'measurementTechnique':base+'methodology.html',
+        'measurementTechnique':base+'methodology',
         'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':base+'data/'+name}
                         for name in ('housing/national.csv','housing/states.csv','housing/zip_areas.csv','states.csv','zip_areas.csv')]}
     page.write_text(markup.replace('</head>','<script type="application/ld+json">'+json.dumps(schema).replace('<',r'\u003c')+'</script></head>'))
     (root/'_headers').write_text("""/assets/*
   Cache-Control: public, max-age=31536000, immutable
+/regions/*
+  X-Robots-Tag: noindex
 /shapes/*
   Cache-Control: public, max-age=86400
 /data/*
@@ -93,14 +97,14 @@ def optimize(root, meta):
 """)
     # The manifest is fetched with cache:no-cache. Changing it keys all new requests.
     if os.environ.get('HEARTACCESS_ESBUILD'):
-        files=[str(root/name) for name in (*SITE,'unpack.js') if name.endswith(('.js','.css'))]
+        files=[str(root/name) for name in (*SITE,*extra) if name.endswith(('.js','.css'))]
         subprocess.run([os.environ['HEARTACCESS_ESBUILD'],*files,'--minify','--target=es2022',
                         '--allow-overwrite','--outdir='+str(root)],check=True)
 
 
 def version_interface(root):
     """Keep each page's CSS and complete ES module graph on one build."""
-    resources = {name:(root/name).read_bytes() for name in (*SITE,"unpack.js") if name.endswith(('.js','.css'))}
+    resources = {name:(root/name).read_bytes() for name in (*SITE,"unpack.js","webmcp.js","research.js") if name.endswith(('.js','.css'))}
     identity = hashlib.sha256()
     for name,content in sorted(resources.items()):
         identity.update(name.encode() + b'\0' + hashlib.sha256(content).digest())

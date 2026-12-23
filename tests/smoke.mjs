@@ -138,6 +138,7 @@ async function run(browser,grid,width,height) {
         await el('#stepCount').filter({hasText:i+' OF 5'}).waitFor()
       }
       await click('#nextStep')
+      await el('#dialogContent [data-file=json]').first().waitFor()
       assert.match(await text(),/Filtered ZIP estimates/)
       await check()
       await page.keyboard.press('Escape')
@@ -165,6 +166,7 @@ async function run(browser,grid,width,height) {
       await el('#stepCount').filter({hasText:i+' OF 4'}).waitFor()
     }
     await click('#nextStep')
+    await el('#dialogContent [data-file=json]').first().waitFor()
     assert.match(await text(),/Filtered housing table/)
     await check()
     console.log('PASS', grid?'grid':'two layers', width,height)

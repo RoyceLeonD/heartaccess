@@ -4,7 +4,16 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_call:
+    inputs:
+      reuse_verified:
+        type: boolean
+        default: false
+    outputs:
+      artifact_run_id:
+        description: Run containing the verified static archive
+        value: ${{ jobs.verify.outputs.artifact_run_id }}
 permissions:
+  actions: read
   contents: read
 jobs:
   verify:
@@ -18,31 +27,59 @@ jobs:
       (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    outputs:
+      artifact_run_id: ${{ steps.previous.outputs.id || github.run_id }}
     steps:
+      - name: Look for a completed owner push of this exact commit
+        id: previous
+        if: inputs.reuse_verified && github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions"
+          id=$(gh api --method GET "$api/workflows/verify.yml/runs" -f branch=main -f event=push \
+            -f status=success -f head_sha="$GITHUB_SHA" | jq -r --arg sha "$GITHUB_SHA" '
+            [.workflow_runs[] | select(.head_sha == $sha and .head_branch == "main" and
+              .event == "push" and .conclusion == "success" and .head_repository.id == 1508557945 and
+              .actor.id == 24839871 and .triggering_actor.id == 24839871)][0].id // empty')
+          if [[ "$id" =~ ^[0-9]+$ ]] && gh api "$api/runs/$id/artifacts" | jq -e \
+              'any(.artifacts[]; .name=="heartaccess-static" and (.expired | not))' >/dev/null; then
+            echo "Reusing verified archive from run $id at $GITHUB_SHA"
+            echo "id=$id" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        if: '!steps.previous.outputs.id'
         with:
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        if: '!steps.previous.outputs.id'
         with:
           node-version: 24
       - name: Check data, compile the routing model and build the map
+        if: '!steps.previous.outputs.id'
         run: |
           python3 -m compileall -q datasets services scripts
           make verify routing build
           python3 scripts/package.py
       - name: Exercise the guide on desktop and mobile
+        if: '!steps.previous.outputs.id'
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1
-          npx playwright install --with-deps chromium
+          npx playwright install --only-shell chromium
+          node -e "require('playwright').chromium.launch().then(b => b.close())" || npx playwright install-deps chromium
           python3 -m http.server 8000 --bind 127.0.0.1 --directory build/site >build/http.log 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
           curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8000/ -o /dev/null
           node tests/smoke.mjs http://127.0.0.1:8000/
           node tests/atlas.mjs http://127.0.0.1:8000/
+          node tests/research-browser.mjs http://127.0.0.1:8000/
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: '!steps.previous.outputs.id'
         with:
           name: heartaccess-static
           path: build/release/
+          compression-level: 0
           if-no-files-found: error
           retention-days: 14

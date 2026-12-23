@@ -1,7 +1,14 @@
 import {mountJourney,gridCautions} from './journey.js'
 import {addHelp,help,setupTours,showTrace} from './guide.js'
 import {showCitations,copyText,saveText} from './references.js'
-import {openMethods,showExports} from './resources.js'
+// Download the export and methods UI only when a reader opens it.
+function resources(open){
+ openDialog('Loading…','<p role="status">Opening the panel…</p>')
+ const pending=$('dialogContent').firstChild
+ const visible=()=>$('dialog').open&&pending.isConnected
+ return import('./resources.js').then(m=>{if(visible())return open(m)})
+  .catch(()=>{if(visible())openDialog('Panel unavailable','<p>Reload the page to retry.</p>')})
+}
 const options=new URLSearchParams(location.search)
 const housing=(options.get('basis')??(options.get('example')==='estimate'?'parcels':'housing'))!=='parcels'
 const unit=housing?'housing units':'parcels'
@@ -28,7 +35,7 @@ async function get(url,binary=false){
  const path=manifest?url:url+'?v='+encodeURIComponent(document.documentElement.dataset.release||'dev')
  for(let attempt=0;attempt<2;attempt++){
   try{
-   const response=await fetch(path,{cache:manifest?'no-cache':attempt?'reload':'default',signal:AbortSignal.timeout(20000)})
+   const response=await fetch(path,{credentials:'omit',cache:manifest?'no-cache':attempt?'reload':'default',signal:AbortSignal.timeout(20000)})
    if(!response.ok)throw Error(url)
    if(!binary)return await response.json()
    return await unpack(await response.arrayBuffer())
@@ -370,7 +377,7 @@ function viewContext(){
   metric:$('metric').value,active,meta,label:areaLabel(),row,measure:measure()}
 }
 const sections = {
- journey:()=>explain(currentStep), sources:feeds, methods:()=>openMethods(openDialog,meta), cite:()=>showCitations(viewContext(),openDialog), examples:()=>examples(), files:exportOptions
+ journey:()=>explain(currentStep), sources:feeds, methods:()=>resources(m=>m.openMethods(openDialog,meta)), cite:()=>showCitations(viewContext(),openDialog), examples:()=>examples(), files:exportOptions
 }
 function openDialog(title,html,section=''){
  const dialog=$('dialog')
@@ -419,7 +426,7 @@ function coveragePanel(){
 }
 function row(title,right){return '<div class="linkrow"><span>'+title+'</span>'+right+'</div>'}
 function exportOptions(){
- showExports(viewContext(),openDialog,{anchor,clean,fmt,states,tbl,isGrid,row})
+ return resources(m=>m.showExports(viewContext(),openDialog,{anchor,clean,fmt,states,tbl,isGrid,row}))
 }
 function download(mode){
  const json=mode==='json'||mode.endsWith('-json')
@@ -559,7 +566,7 @@ function init(){
  }
  function route(){const [s,z]=location.hash.slice(1).split('/');return navigate(states[s]?s:'US',/^\d{5}$/.test(z)?z:'',false)}
  window.onpopstate=()=>{showGaps=!!meta.estimates&&!housing&&new URLSearchParams(location.search).get('gaps')!=='off';$('gaps').checked=showGaps;route()}
- route().then(()=>{
+ const ready=route().then(()=>{
   const panel=options.get('panel')
   if(Object.hasOwn(sections,panel)){
    const url=new URL(location.href)
@@ -569,6 +576,7 @@ function init(){
   window.dispatchEvent(new Event('atlas-ready'))
  })
  setInterval(async()=>{if(document.hidden)return;try{let n=await get('./data/manifest.json');if(n.version!==meta.version)message('A newer data release is available. Reload to use it.')}catch{}},300000)
+ return ready
 }
 let detailRequest
 function loadDetails(){
@@ -588,7 +596,21 @@ async function boot(){
  const [m,u,r,geo,l,cov]=await Promise.all([get('./data/manifest.json'),get(endpoint+'national.json'),get(endpoint+'states.json'),bin('us'),get('./shapes/labels.json'),housing?{}:get('./data/coverage.json').catch(()=>({}))])
  meta=m;countyStats=cov;us=u[0];states=Object.fromEntries(r.map(i=>[i.state,i]));polys=geo;labels=l
  $('revision').textContent=housing?(meta.housing?fmt(meta.housing.blocks)+' Census blocks':'2020 Census housing'):fmt(meta.sources)+' parcel sources'
- init()
+ return init()
 }
-boot().catch(e=>{message('Data could not load. Reload this page to retry.');$('loading').hidden=true;console.error(e)})
-
+const ready=boot()
+ready.catch(e=>{message('Data could not load. Reload this page to retry.');$('loading').hidden=true;console.error(e)})
+if(location.pathname==='/'&&[window.toolManager,document.modelContext,navigator.modelContext].some(m=>typeof m?.registerTool==='function')){
+  const loaded=ready.then(()=>import('./research.js')).then(({mountResearch})=>mountResearch({
+   meta,states,get,navigate,places:async()=>{await loadPlaces();return places},
+   view:()=>({state:ST,zip:Z,basis:housing?'housing':'parcels',metric:$('metric').value,
+    destination:active,clinics:$('showclinics').checked,gaps:showGaps}),
+   filters:({metric,destination,clinics})=>{
+    if(metric)$('metric').value=metric
+    if(destination)active=destination
+    if(clinics!==undefined){$('showclinics').checked=clinics;pins()}
+    mode()
+   }
+  })).catch(()=>{})
+  window.toolManager?.waitForToolsUntil?.(loaded)
+ }

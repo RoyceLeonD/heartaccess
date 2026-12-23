@@ -1,5 +1,5 @@
-// Only /admin and /admin/* invoke this function. No credentials in static files.
-const headers = { 'cache-control': 'private, no-store', 'x-frame-options': 'DENY',
+// Private review handlers must remain independent from public atlas routes.
+const headers = { 'cache-control': 'private, no-store', 'x-frame-options': 'DENY', 'x-robots-tag':'noindex, nofollow',
   'referrer-policy': 'same-origin', 'x-content-type-options': 'nosniff' }
 const reply = (text, status) => new Response(text, {status, headers})
 const encoder = new TextEncoder()
@@ -55,9 +55,37 @@ async function authenticate(request,env,path) {
   return path==='/admin' && request.method==='GET' ? loginPage() : reply('Sign in required',401)
 }
 
+// Geographic pages are built from the public snapshot. On the edge, read
+// just one ZIP prefix and never forward request headers, cookies or queries.
+async function region(request, assets, url) {
+  if (!['GET','HEAD'].includes(request.method)) return new Response(null,{status:405,headers:{Allow:'GET, HEAD'}})
+  const match=/^\/states\/([A-Z]{2})(?:\/(\d{5}))?$/.exec(url.pathname)
+  const missing=()=>new Response(request.method==='HEAD'?null:'Area not found',{status:404})
+  if(!match)return missing()
+  const [,state,zip]=match
+  if(!zip){
+    const page=await assets.fetch(new Request(new URL(url.pathname,url),{method:request.method}))
+    return page.ok?page:missing()
+  }
+  try{
+    const group=await assets.fetch(new Request(new URL('/regions/'+state+'/'+zip.slice(0,3)+'.json',url)))
+    if(group.status===404||group.headers.get('content-type')?.startsWith('text/html'))return missing()
+    if(!group.ok)throw Error()
+    const html=(await group.json())[zip]
+    if(typeof html!=='string')return missing()
+    return new Response(request.method==='HEAD'?null:html,{headers:{
+      'content-type':'text/html; charset=utf-8',
+      'cache-control':'public, max-age=900, stale-while-revalidate=3600',
+      'x-content-type-options':'nosniff',
+      'content-security-policy':"default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+    }})
+  }catch{return new Response(null,{status:503,headers:{'retry-after':'60'}})}
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
+    if (url.pathname.startsWith("/states/")) return region(request,env.ASSETS,url)
     if (!/^\/admin(?:\/|$)/.test(url.pathname)) return env.ASSETS.fetch(request)
     if (url.origin !== 'https://heartaccess.org') return reply('Unavailable',404)
     if (request.method === 'GET' && url.pathname === '/admin/') return Response.redirect(url.origin+'/admin',302)
