@@ -60,7 +60,9 @@ python3 scripts/package.py
 
 ## Publish from GitHub Actions
 
-Pushes to main and pull requests run **Verify HeartAccess**. A successful run retains the tested atlas ZIP and its checksum in the **heartaccess-static** artifact for 14 days. Publication requires a separate manual run of [Publish HeartAccess](https://github.com/RoyceLeonD/heartaccess/actions/workflows/publish.yml) on main. Select **Run workflow** and choose a destination.
+The repository is public for reading. Only **@RoyceLeonD** can update `main` or run these Actions jobs. Owner pushes to `main` run **Verify HeartAccess** automatically. Pull requests do not start verification. Both workflows check the original actor’s account ID, the user starting a rerun, the repository ID and the branch before jobs can run. The publishing jobs repeat these checks before accessing credentials.
+
+A successful run retains the tested atlas ZIP and its checksum in the **heartaccess-static** artifact for 14 days. Publication requires a separate manual run of [Publish HeartAccess](https://github.com/RoyceLeonD/heartaccess/actions/workflows/publish.yml) on main. Select **Run workflow** and choose a destination.
 
 | Destination | Effect after verification |
 | --- | --- |

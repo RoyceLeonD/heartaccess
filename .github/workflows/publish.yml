@@ -20,10 +20,24 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.repository_id == '1508557945' &&
+      github.repository_owner_id == '24839871' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'workflow_dispatch'
     uses: ./.github/workflows/verify.yml
   pages:
-    if: inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production'
+    # A rerun of a single job can reuse a previously successful verification.
+    if: >-
+      github.repository_id == '1508557945' &&
+      github.repository_owner_id == '24839871' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production')
     needs: verify
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -55,7 +69,14 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site --project-name=heartaccess --branch=${{ inputs.destination == 'production' && 'main' || 'preview' }} --commit-hash=${{ github.sha }}
   release:
-    if: inputs.destination == 'github-release'
+    if: >-
+      github.repository_id == '1508557945' &&
+      github.repository_owner_id == '24839871' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'workflow_dispatch' &&
+      inputs.destination == 'github-release'
     needs: verify
     permissions:
       actions: read

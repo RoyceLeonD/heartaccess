@@ -2,13 +2,20 @@ name: Verify HeartAccess
 on:
   push:
     branches: [main]
-  pull_request:
   workflow_dispatch:
   workflow_call:
 permissions:
   contents: read
 jobs:
   verify:
+    # A called workflow inherits the caller's context. Check the initiator and any rerunner.
+    if: >-
+      github.repository_id == '1508557945' &&
+      github.repository_owner_id == '24839871' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
