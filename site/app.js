@@ -431,7 +431,7 @@ function download(mode){
  records=records.map(r=>({
   ...r,snapshot:meta.snapshot,snapshot_version:meta.version,
   basis:isGrid(r)?'equal_area_grid':housing?'housing_2020':'residential_parcels',
-  ...(isGrid(r)?{few_paired_routes:r.accredited_routes>0&&r.accredited_routes<5,low_paired_coverage:r.accredited_routes<r.sample_cells/2}: {})
+  ...(isGrid(r)?{few_paired_routes:r.accredited_routes>0&&r.accredited_routes<5,low_paired_coverage:r.accredited_routes>0&&r.accredited_routes<r.sample_cells/2}: {})
  }))
  let cols=[...new Set(records.flatMap(Object.keys))],quote=x=>'"'+String(x??'').replaceAll('"','""')+'"',line=r=>r.map(quote).join(',')
  let json=mode==='json',text=json?JSON.stringify(records,null,2):'\ufeff'+[line(cols),...records.map(r=>line(cols.map(k=>r[k])))].join('\r\n')

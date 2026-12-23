@@ -1,5 +1,6 @@
 // Run against a local HTTP server serving site/. All study requests are synthetic.
 import assert from 'node:assert/strict'
+import {readFile} from 'node:fs/promises'
 import {gzipSync} from 'node:zlib'
 import {chromium} from 'playwright'
 
@@ -94,7 +95,12 @@ async function run(browser,grid,width,height) {
     await click('#dialogNav [data-section=files]')
     await check()
     const [download]=await Promise.all([page.waitForEvent('download'),click('[data-file=json]')])
-    assert.match(download.suggestedFilename(),/VA-22003-summary\.json$/)
+    assert.equal(download.suggestedFilename(),'HeartAccess-Parcels-VA-22003.json')
+    const [item] = JSON.parse(await readFile(await download.path(),'utf8'))
+    assert.equal(item.zcta,'22003')
+    assert.equal(item.snapshot_version,'synthetic')
+    assert.equal(item.median_extra_minutes,15.35)
+    assert.equal(item.basis,'residential_parcels')
     await page.keyboard.press('Escape')
     assert.equal(await el('#dialog').isVisible(),false)
     await el('[data-help=extra]').press('Enter')

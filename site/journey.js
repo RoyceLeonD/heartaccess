@@ -8,7 +8,7 @@ export function gridCautions(row) {
   const n = row.accredited_routes
   return [
     n === 0 ? 'No sampled cells have both drives.' : n < 5 ? 'Fewer than five cells have both drives.' : '',
-    n < row.sample_cells / 2 ? 'Paired coverage is below 50%.' : ''
+    n > 0 && n < row.sample_cells / 2 ? 'Paired coverage is below 50%.' : ''
   ].filter(Boolean)
 }
 
@@ -148,7 +148,7 @@ export function mountJourney(element, options={}) {
     })
     const backFocused = document.activeElement===back
     back.hidden = index === 0
-    next.textContent = index < 3 ? 'Next →' : onExplore ? 'Back to map' : 'Start over'
+    next.textContent = index < 3 ? 'Next' : onExplore ? 'Back to map' : 'Start over'
     body.innerHTML = journeyFrame(options,index)
     if (userAction) {
       if (back.hidden && backFocused) steps[index].focus({preventScroll:true})

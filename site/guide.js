@@ -222,7 +222,7 @@ export function setupTours({housing,openDialog,feeds,exportOptions,getState,fmt,
    $('stepTitle').textContent=item.title
    $('stepBody').textContent=item.body(r)
    $('backStep').disabled=!i;$('nextStep').disabled=false
-   $('nextStep').textContent=i===flow.length-1?(item.selector==='#export'?'Open exports':'See sources'):'Next →'
+   $('nextStep').textContent=i===flow.length-1?(item.selector==='#export'?'Open exports':'See sources'):'Next'
    if(!tour.open)tour.showModal()
    $('nextStep').focus({preventScroll:true});$('coach').scrollTop=0;layout()
   }catch{if(epoch!==n)return;await finish(false);message('Unable to load the example. Please try again.')}

@@ -1,4 +1,6 @@
+"""Audit private route records against the rebuilt aggregate projections and grid."""
 import pathlib,csv,json,gzip
+from decimal import Decimal
 import duckdb,pyproj,pyarrow as pa
 from collections import Counter
 P=pathlib.Path
@@ -94,7 +96,11 @@ for s in sorted(index):
   assert index[s][z]==r['estimate_status']
   for k,v in results[z].items():
    assert r[k]==v,(s,z,k,v,r[k])
-   assert (str(v) if v!=None else '')==csvmap[s,z][k],(s,z,k,v,csvmap[s,z][k])
+   raw=csvmap[s,z][k]
+   if isinstance(v,(int,float)):
+    assert Decimal(str(v))==Decimal(raw),(s,z,k,v,raw)
+   else:
+    assert ('' if v is None else v)==raw,(s,z,k,v,raw)
  assert manifest['by_state'][s]=={'missing_parcels':len(expected),'with_drive':sum(r['clinic_routes']>0 for r in delivered),'with_both':sum(r['accredited_routes']>0 for r in delivered)}
  print(s,len(delivered),flush=True)
 for k in ('sample_cells','clinic_routes','accredited_routes'):assert tot[k]==manifest[k]
