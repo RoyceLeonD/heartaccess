@@ -12,6 +12,7 @@ on:
           - preview
           - production
           - github-release
+          - full-release
 permissions:
   actions: read
   contents: read
@@ -37,7 +38,7 @@ jobs:
       github.triggering_actor == github.repository_owner &&
       github.ref == 'refs/heads/main' &&
       github.event_name == 'workflow_dispatch' &&
-      (inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production')
+      (inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release')
     needs: verify
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -62,12 +63,12 @@ jobs:
           test -s site/index.html
           jq -er '.snapshot' site/data/manifest.json
       - name: Publish to Cloudflare Pages
-        if: inputs.destination == 'preview' || inputs.destination == 'production'
+        if: inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release'
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=heartaccess --branch=${{ inputs.destination == 'production' && 'main' || 'preview' }} --commit-hash=${{ github.sha }}
+          command: pages deploy site --project-name=heartaccess --branch=${{ (inputs.destination == 'production' || inputs.destination == 'full-release') && 'main' || 'preview' }} --commit-hash=${{ github.sha }}
   release:
     if: >-
       github.repository_id == '1508557945' &&
@@ -76,7 +77,7 @@ jobs:
       github.triggering_actor == github.repository_owner &&
       github.ref == 'refs/heads/main' &&
       github.event_name == 'workflow_dispatch' &&
-      inputs.destination == 'github-release'
+      (inputs.destination == 'github-release' || inputs.destination == 'full-release')
     needs: verify
     permissions:
       actions: read
