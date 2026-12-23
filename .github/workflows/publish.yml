@@ -1,5 +1,10 @@
 name: Publish HeartAccess
 on:
+  # An explicit owner promotion must pin the previous main SHA, successful
+  # verification run and archive digest. Regular merges never publish.
+  push:
+    branches: [main]
+    paths: [.github/heartaccess-release.json]
   workflow_dispatch:
     inputs:
       destination:
@@ -31,6 +36,42 @@ jobs:
     uses: ./.github/workflows/verify.yml
     with:
       reuse_verified: ${{ inputs.destination == 'full-release' }}
+  pinned:
+    if: >-
+      github.repository_id == '1508557945' &&
+      github.repository_owner_id == '24839871' &&
+      github.actor_id == github.repository_owner_id &&
+      github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' &&
+      github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      id: ${{ steps.pin.outputs.id }}
+      source: ${{ steps.pin.outputs.source }}
+      checksum: ${{ steps.pin.outputs.checksum }}
+    steps:
+      - name: Validate an owner-approved promotion against the previous main commit
+        id: pin
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$repo/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh api "$repo/contents/.github/heartaccess-release.json?ref=$GITHUB_SHA" --jq .content | base64 -d > pin.json
+          jq -e --arg sha "$PREVIOUS" '.commit == $sha and (.sha256 | test("^[a-f0-9]{64}$"))' pin.json
+          id=$(jq -er .run_id pin.json)
+          checksum=$(jq -er .sha256 pin.json)
+          [[ "$id" =~ ^[0-9]+$ && "$checksum" =~ ^[a-f0-9]{64}$ ]]
+          gh api "$repo/actions/runs/$id" | jq -e --arg sha "$PREVIOUS" '
+            .path == ".github/workflows/verify.yml" and .head_sha == $sha and .head_branch == "main" and
+            .event == "push" and .conclusion == "success" and .head_repository.id == 1508557945 and
+            .actor.id == 24839871 and .triggering_actor.id == 24839871'
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          echo "source=$PREVIOUS" >> "$GITHUB_OUTPUT"
+          echo "checksum=$checksum" >> "$GITHUB_OUTPUT"
   pages:
     # A rerun of a single job can reuse a previously successful verification.
     if: >-
@@ -39,9 +80,14 @@ jobs:
       github.actor_id == github.repository_owner_id &&
       github.triggering_actor == github.repository_owner &&
       github.ref == 'refs/heads/main' &&
-      github.event_name == 'workflow_dispatch' &&
-      (inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release')
-    needs: verify
+      !cancelled() &&
+      ((github.event_name == 'push' && needs.pinned.result == 'success') ||
+       (github.event_name == 'workflow_dispatch' && needs.verify.result == 'success' &&
+      (inputs.destination == 'check' || inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release')))
+    needs: [verify, pinned]
+    env:
+      SOURCE_SHA: ${{ needs.pinned.outputs.source || github.sha }}
+      EXPECTED_SHA256: ${{ needs.pinned.outputs.checksum }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -59,18 +105,23 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download "${{ needs.verify.outputs.artifact_run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          gh run download "${{ needs.pinned.outputs.id || needs.verify.outputs.artifact_run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            archives=(HeartAccess-*.zip)
+            test "${#archives[@]}" = 1
+            echo "$EXPECTED_SHA256  ${archives[0]}" | sha256sum --check -
+          fi
           sha256sum --check SHA256SUMS
           unzip -q 'HeartAccess-*.zip' -d site
           test -s site/index.html
           jq -er '.snapshot' site/data/manifest.json
       - name: Publish to Cloudflare Pages
-        if: inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release'
+        if: github.event_name == 'push' || inputs.destination == 'preview' || inputs.destination == 'production' || inputs.destination == 'full-release'
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy site --project-name=heartaccess --branch=${{ (inputs.destination == 'production' || inputs.destination == 'full-release') && 'main' || 'preview' }} --commit-hash=${{ github.sha }}
+          command: pages deploy site --project-name=heartaccess --branch=${{ (github.event_name == 'push' || inputs.destination == 'production' || inputs.destination == 'full-release') && 'main' || 'preview' }} --commit-hash=${{ env.SOURCE_SHA }}
   release:
     if: >-
       github.repository_id == '1508557945' &&
@@ -78,9 +129,14 @@ jobs:
       github.actor_id == github.repository_owner_id &&
       github.triggering_actor == github.repository_owner &&
       github.ref == 'refs/heads/main' &&
-      github.event_name == 'workflow_dispatch' &&
-      (inputs.destination == 'github-release' || inputs.destination == 'full-release')
-    needs: verify
+      !cancelled() &&
+      ((github.event_name == 'push' && needs.pinned.result == 'success') ||
+       (github.event_name == 'workflow_dispatch' && needs.verify.result == 'success' &&
+      (inputs.destination == 'github-release' || inputs.destination == 'full-release')))
+    needs: [verify, pinned]
+    env:
+      SOURCE_SHA: ${{ needs.pinned.outputs.source || github.sha }}
+      EXPECTED_SHA256: ${{ needs.pinned.outputs.checksum }}
     permissions:
       actions: read
       contents: write
@@ -91,10 +147,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download "${{ needs.verify.outputs.artifact_run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          gh run download "${{ needs.pinned.outputs.id || needs.verify.outputs.artifact_run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            archives=(HeartAccess-*.zip)
+            test "${#archives[@]}" = 1
+            echo "$EXPECTED_SHA256  ${archives[0]}" | sha256sum --check -
+          fi
           sha256sum --check SHA256SUMS
           archive=$(find . -maxdepth 1 -name 'HeartAccess-*.zip' -print -quit)
           version=$(unzip -p "$archive" data/manifest.json | jq -er .snapshot)
-          gh release create "atlas-$version-${GITHUB_SHA:0:8}" "$archive" SHA256SUMS \
-            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HeartAccess $version" \
+          gh release create "atlas-$version-${SOURCE_SHA:0:8}" "$archive" SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$SOURCE_SHA" --title "HeartAccess $version" \
             --notes "Static access atlas and aggregate data. Refer to METHODOLOGY.md and data/credits.csv for scope and source terms."
