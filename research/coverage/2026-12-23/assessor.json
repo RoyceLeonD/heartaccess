@@ -1,0 +1,53 @@
+{
+  "snapshot": "2026.12.23",
+  "counts": {
+    "candidate_blocks": 3638,
+    "covered_blocks": 873,
+    "assessor_records": 25724,
+    "assessor_paired": 24398,
+    "checked_blocks": 870,
+    "checked_units": 24031
+  },
+  "states_with_pairs": 17,
+  "accredited_sensitivity": {
+    "counties": 132,
+    "blocks_lower": 565,
+    "blocks_higher": 144,
+    "blocks_tied": 161,
+    "states_lower": 17,
+    "states_higher": 0,
+    "mae_delta_minutes": -0.1864,
+    "bootstrap_county_95_minutes": [
+      -0.2198,
+      -0.1522
+    ],
+    "leave_one_state_out_minutes": [
+      -0.1963,
+      -0.174
+    ]
+  },
+  "central": {
+    "clinic_minutes_mae": 0.6204,
+    "clinic_minutes_p90_block_mae": 1.1762,
+    "accredited_minutes_mae": 0.5984,
+    "accredited_minutes_p90_block_mae": 1.1506,
+    "extra_minutes_mae": 0.1932,
+    "extra_minutes_p90_block_mae": 0.7522,
+    "accredited_miles_mae": 0.3643,
+    "accredited_miles_p90_block_mae": 0.6839,
+    "both_sites_agree_pct": 99.9477,
+    "hour_flip_pct": 0.634
+  },
+  "first_way": {
+    "clinic_minutes_mae": 0.7975,
+    "clinic_minutes_p90_block_mae": 1.5816,
+    "accredited_minutes_mae": 0.7848,
+    "accredited_minutes_p90_block_mae": 1.6001,
+    "extra_minutes_mae": 0.2599,
+    "extra_minutes_p90_block_mae": 0.9709,
+    "accredited_miles_mae": 0.4701,
+    "accredited_miles_p90_block_mae": 0.9769,
+    "both_sites_agree_pct": 99.9477,
+    "hour_flip_pct": 0.9983
+  }
+}

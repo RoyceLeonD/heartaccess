@@ -1,0 +1,97 @@
+# HeartAccess coverage research
+
+**December 23, 2026 · Pass 01 complete · Research only**
+
+The [release](../../releases/2026.12.23/manifest.json) and [methodology](../../METHODOLOGY.md) are the reference for published figures. This branch contains experiments, checks and aggregates. The atlas still uses Census internal points for housing. Keep parcel counts, housing units and grid cells separate.
+
+## Published coverage
+
+| Measure | December 20 | December 23 | Gain |
+| --- | ---: | ---: | ---: |
+| Residential parcel records | 63,748,205 | 64,373,071 | 624,866 |
+| Parcels with both drives | 62,509,388 | 63,118,498 | 609,110 |
+| County equivalents with a parcel | 1,913 | 1,920 | 7 |
+| Distinct ZIP Code Tabulation Areas with a parcel | 20,947 | 21,096 | 149 |
+
+A single record qualifies an area. Of 3,144 counties or equivalents, 1,224 still lack parcels. Among 140,498,736 housing units, 127,823,395 have both modeled drives. Of the remaining units, 11,562,724 have a block point beyond the 300 m road limit, 546,991 lack a path and 565,626 have only an unrestricted drive.
+
+## New Texas evidence
+
+Four previously empty counties produced **129,804 candidate parcels with 129,444 route pairs**. See the [source inventory, service URLs, edit dates, ID checksums and exclusions](2026-12-23/parcels.json). These are partial samples. New sources need individual provenance and reuse review before release.
+
+| Layer | Source features | Retained | Both drives | Evidence |
+| --- | ---: | ---: | ---: | --- |
+| [Bell](https://www.arcgis.com/home/item.html?id=6edf878a32924eb098c8dc1c0f53ce6c) | 169,406 | 5,573 | 5,571 | Residential building |
+| [Caldwell](https://www.arcgis.com/home/item.html?id=71dce23f254f48afaa039a6b296dc5ce) | 27,463 | 63 | 61 | Residential building |
+| [Cameron](https://www.arcgis.com/home/item.html?id=612ad658bd8047fbb4f413eda78da901) | 185,069 | 107,631 | 107,354 | Brownsville 2025 assessor view |
+| [Galveston](https://www.arcgis.com/home/item.html?id=13f8018c633a4e74a4f8d5d74be31288) | 188,679 | 16,537 | 16,458 | Residential building |
+
+1. Match all 570,617 advertised features to unique service IDs across 213 pages. Recheck counts, IDs and layer revision after downloading. Retain only the fields used for research.
+2. In Cameron, require 2025 [residential classes A or B](https://comptroller.texas.gov/taxes/property-tax/docs/96-1728-22-23.pdf), positive living area and improvements, and a construction year from 1800 through 2025. Use the service centroid. For the other three layers, choose the lowest numbered explicitly residential OpenStreetMap building way with a mapped point strictly inside a valid parcel polygon.
+3. Drop missing or repeated parcel IDs, shared selected building IDs, points outside the county, and rounded coordinate collisions within the batch or against published Texas parcels. Assign the lowest intersecting 2020 ZCTA. Residential tags can miss entire neighborhoods and a point inside a polygon does not prove occupancy.
+4. Use the released routing graph, check destinations, speed and endpoint separation, and preserve failures. An additional 257 parcels were beyond the road limit and 103 lacked a path.
+
+**Effect on the grid.** All 50 newly represented parcel ZCTAs already have paired grid estimates. In 13, switching would leave fewer paired observations. Eleven have fewer than 30 paired parcels and five have fewer than five. The grid would disappear under the current rule. Hold these changes pending further sampling. In the 26 areas with at least 30 pairs and 50% paired coverage on each side, the median absolute difference between accredited-drive medians was 2.11 minutes. Two differed by over five minutes. The threshold is an exploratory comparison, and the two samples weight geography differently. [Grid comparison](2026-12-23/grid_audit.json)
+
+## Can another point in a block recover a missing estimate?
+
+In 18 states with archived road labels, replaying 2,956,055 block origins representing 70,048,477 housing units reproduced every status, destination, road gap, second and meter in the baseline. Among 419,829 failed road matches representing 5,361,222 units, 35,010 blocks contained 366,057 distinct residential building locations. Only **3,638 blocks with 82,161 units** passed the full screen. This estimates eligibility for a fallback. Each building can contain zero, one or many households.
+
+- Use verified [Census boundaries](../../datasets/housing/sources/2026.12.23/sources.csv). Require a unique interior match at routing precision. Run both original searches within 300 m.
+- Require at least three locations, numbering between half and all the housing units in the block. Every location must have both drives and agree on both destinations. Limit the range of each drive and the extra time to five minutes, and each mileage range to three miles.
+- Choose one actual pair that minimizes summed absolute deviations from the block medians of unrestricted, accredited and extra seconds. Resolve ties by lowest way ID. The release has no estimate for these blocks, so compare candidate methods on identical samples.
+
+| Check | Sample | Lowest way ID | Nearest coordinate median | Selected route pair |
+| --- | --- | ---: | ---: | ---: |
+| [Withheld building](2026-12-23/holdout.json) | 3,004 paired blocks | 46.4 s | 37.6 s | 35.0 s |
+| [Separate assessor origins](2026-12-23/assessor.json) | 24,398 paired records in 870 blocks | 47.1 s | Pending | 35.9 s |
+
+Entries are mean absolute discrepancies in accredited drive time, weighting blocks equally. The checks share a road model. They cannot establish accuracy against observed trips.
+
+**Withheld building.** In 14,590 blocks with four or more locations, withhold one point by a stable hash of way ID before screening. Of 3,062 eligible training groups, 58 withheld locations lacked a pair. Keep those failures in the availability results. The selected pair had 7.0% less error than choosing the building nearest the coordinate medians. That geographic comparator did better in Kentucky, Missouri and Pennsylvania. Its overall signed bias was also closer to zero. [State counts](2026-12-23/housing.csv) · [Geographic comparison](2026-12-23/geographic.json)
+
+**Assessor check.** Exclude parcels selected by building matches and exact coordinate overlaps. Require a parcel ID, county agreement and a point inside the same block. Of 25,724 separate records in 873 blocks, 1,326 lacked paired routes. The 870 checked blocks represent 24,031 units and only 24% of candidate blocks. Relative to the first building, discrepancy fell in 565 blocks, rose in 144 and tied in 161. The mean fell in all 17 states with comparisons, although two states had only two or three checked blocks. A paired bootstrap with 5,000 draws of 132 whole counties gave a 95% interval of 9.1–13.2 seconds less discrepancy. It cannot correct selection bias. [State comparison](2026-12-23/assessor.csv)
+
+## Next pass
+
+1. Take the highest feasible entry from the [county queue](2026-12-23/next_counties.csv), beginning with San Francisco, Macomb and El Paso. The queue ranks counties with no queued source, no published or staged parcels, available road labels and at least one paired housing unit by 2020 housing count. Record upstream results and unresolved issues. Keep the Lincoln Parish geometry and Lassen identifier holds.
+2. Recheck the 11 sparse Texas areas, especially Caldwell, and the two large grid discrepancies. Seek assessor use codes and independent address or structure evidence. Keep existing grid estimates visible until the replacement question is resolved.
+3. Compare the geographic choice against assessor origins. Study the 144 worse blocks and the three state reversals by road gap, settlement density and within-block spread. Reserve unseen counties before fitting refinements. Track failures, paired miles, extra minutes, one-hour classification changes and destination agreement alongside any gain.
+4. Record the new inputs, checksums, failed experiments and results under a new pass. Keep raw records private. Recheck the branch head before committing research. This branch does not publish or trigger workflows.
+
+## Reproduce the pass
+
+Use the release dependencies, Python 3.12, g++ and zstd. The ten synthetic tests run without private data. Use separate working directories for private files and fresh results.
+
+```sh
+make verify
+python3 -m unittest discover -s research/coverage -p 'test_*.py' -v
+make routing
+```
+
+For a private replay, extract `HeartAccess-Coverage-2026.12.23-pass01.zip` into a fresh private directory. Run `sha256sum -c SHA256SUMS` there. The included `cache` directory is enough for the withheld-building and geographic comparisons. For a full replay restore `ACHA-Analysis.zip`, `ACHA-Census-Housing.zip` and the three numbered ACHA road volumes into the work directory. Overlay the cumulative `ACHA-Expansion.zip` last for the combined road index and building caches. Copy the pass archive's `nat/building/rhode-island.npz` into the work tree. Restore the [ZCTA archive](https://www2.census.gov/geo/tiger/TIGER2025/ZCTA520/tl_2025_us_zcta520.zip) as `nat/raw/tl_2025_us_zcta520.zip`. Verify the six normalized research volumes against the [research catalog](../../releases/2026.12.23/research.json).
+
+```sh
+set -eu
+R=research/coverage
+W=../work
+C=../pass01/cache
+D=build/reproduced-pass01
+states="AK AL AZ CA CO GA IL KY LA MI MN MO OK OR PA RI SC TX"
+python3 -m services.validation.research --extracted build/research/2026.12.23
+# Skip the following two commands to reuse the verified building points.
+python3 "$R/boundaries.py" --cache "$C" $states
+python3 "$R/blocks.py" --work "$W" --cache "$C" $states
+python3 "$R/validate.py" --cache "$C" --dest "$D" $states
+python3 "$R/geography.py" --cache "$C" --dest "$D"
+# The assessor check requires the verified boundary ZIPs.
+python3 "$R/crosscheck.py" --cache "$C" --dest "$D"
+python3 "$R/parcels.py" --work "$W" --cache "$C/parcel" --dest "$D" Bell Caldwell Cameron Galveston
+python3 "$R/grid_audit.py" --cache "$C/parcel" --dest "$D"
+python3 "$R/queue_counties.py" --work "$W" --dest "$D"
+diff -ru "$R/2026-12-23" "$D"
+```
+
+Use `intake.py` with the same work directory, county arguments and a fresh parcel cache for new acquisition. Live layers can change. The archived page identities pin this pass. `checkpoint.py` creates and verifies a separate private archive.
+
+Road and building data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Census geography and housing counts come from the U.S. Census Bureau.

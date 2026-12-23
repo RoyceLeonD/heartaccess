@@ -1,0 +1,18 @@
+{
+  "snapshot": "2026.12.23",
+  "grid_zctas": 50,
+  "paired_before": 50,
+  "first_pairs": 0,
+  "lost_pairs": 0,
+  "parcels_under_5_pairs": 5,
+  "parcels_under_30_pairs": 11,
+  "fewer_pairs_than_grid": 13,
+  "fewer_pairs_and_under_30": 11,
+  "comparable_count": 26,
+  "median_abs_accredited_difference_min": 2.112,
+  "p90_abs_accredited_difference_min": 4.447,
+  "accredited_differences_above_five_min": 2,
+  "median_abs_extra_difference_min": 0.0,
+  "p90_abs_extra_difference_min": 0.757,
+  "differences_above_five_min": 0
+}
