@@ -2,6 +2,7 @@ name: Verify HeartAccess
 on:
   push:
     branches: [main]
+    paths-ignore: [.github/heartaccess-release.json]
   workflow_dispatch:
   workflow_call:
     inputs:
