@@ -1,0 +1,29 @@
+{
+  "snapshot": "2026.12.23",
+  "county": "06075",
+  "planning_rows": 154742,
+  "roll_2025_rows": 211547,
+  "not_single_or_bad_key": 333,
+  "not_positive_dwelling": 15030,
+  "no_roll_key": 573,
+  "weak_roll_evidence": 8569,
+  "invalid_in_screen": 0,
+  "geometry_or_county": 64,
+  "shared_point": 0,
+  "no_zcta": 0,
+  "records": 130173,
+  "status": {
+    "0": 130116,
+    "12": 57
+  },
+  "zctas": 26,
+  "no_positive_housing_block": 6,
+  "different_block_zcta": 0,
+  "gap_p50_p95_m": [
+    25.0,
+    31.0
+  ],
+  "replay_blocks": 377384,
+  "grid_overlap": 25,
+  "fewer_pairs": 1
+}

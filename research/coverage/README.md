@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 23, 2026 · Pass 01 complete · Research only**
+**December 23, 2026 · Pass 02 complete · Research only**
+
+[Pass 02 results and next work](2026-12-23-pass02/README.md) supersede the queue below. San Francisco adds 128,357 experimental route pairs across 25 previously unrepresented parcel ZCTAs. Keep the existing grid visible. Macomb is partially inventoried. El Paso is the next untouched county. No publication changes.
+
+## Pass 01 archive
 
 The [release](../../releases/2026.12.23/manifest.json) and [methodology](../../METHODOLOGY.md) are the reference for published figures. This branch contains experiments, checks and aggregates. The atlas still uses Census internal points for housing. Keep parcel counts, housing units and grid cells separate.
 

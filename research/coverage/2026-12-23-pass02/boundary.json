@@ -1,0 +1,14 @@
+{
+  "county_disagreement": 1,
+  "unique_interior_zcta": 130173,
+  "cross_county": 75,
+  "cross_zcta": 1710,
+  "zero_housing": 5,
+  "strict": 128412,
+  "strict_paired": 128357,
+  "strict_zctas": 25,
+  "net_new_zctas": 25,
+  "strict_fewer": [
+    "94129"
+  ]
+}

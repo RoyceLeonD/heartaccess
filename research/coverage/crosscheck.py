@@ -48,7 +48,7 @@ def independent_origins(state, controls, ids, geom, research):
     valid = pd.concat(found, ignore_index=True).drop_duplicates(["source_id", "feature_id"], keep=False)
     con.register("keep", valid)
     result = con.execute(
-        """SELECT k.block_id,t.clinic_id,t.accredited_id,
+        """SELECT k.block_id,t.road_gap_m,t.clinic_miles,t.clinic_id,t.accredited_id,
         t.clinic_minutes::DOUBLE AS clinic,t.accredited_minutes::DOUBLE AS accredited,
         t.accredited_miles::DOUBLE AS accredited_mi,t.extra_minutes::DOUBLE AS extra,
         t.route_status AS status
@@ -192,3 +192,4 @@ if __name__ == "__main__":
     parser.add_argument("--dest", type=Path, required=True)
     args = parser.parse_args()
     run(args.cache, args.dest)
+
