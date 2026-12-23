@@ -1,0 +1,57 @@
+/* Motion remains local to the active explanation. Reduced motion uses the final state. */
+.hj {color:#143849; font-variant-numeric:tabular-nums; container-type:inline-size}
+.hj-context {font-size:.88rem; font-weight:600; color:#496372; overflow-wrap:anywhere}
+.hj-steps {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; margin:8px 0 17px}
+.hj-steps button {padding:8px 2px; min-height:42px; border-bottom:3px solid #dbe5e9; line-height:1.2}
+#dialogContent .hj-steps button:not([aria-current]) {color:#506875; font-weight:500}
+.hj-steps [aria-current] {border-color:#007568; background:#edf7f4; border-radius:6px 6px 0 0}
+#dialogContent .hj-body h3 {font-size:1.21rem; line-height:1.28; margin:0 0 14px; letter-spacing:-.35px}
+.hj-figure {background:#eff7f6; border-radius:12px; padding:12px 20px; display:flex; gap:18px; align-items:center; justify-content:space-around; margin:0 0 16px; min-height:139px; text-align:left}
+.hj-figure svg {width:46%; max-height:122px; flex:none}
+.hj-figure>div {min-width:0}
+.hj-figure span {display:block; font-size:.86rem; line-height:1.4; color:#3e626a}
+.hj-number {display:block; font-size:clamp(1.5rem,5.7cqi,2.1rem); line-height:1.18; letter-spacing:-.75px; font-weight:630; color:#005e53; overflow-wrap:anywhere; margin:0 0 5px}
+.hj-pair strong {display:block; line-height:1.2; color:#00695e; font-weight:630; font-size:1.1rem}
+.hj-pair strong:last-child {color:#285987}
+.hj-pair span:nth-child(3) {margin-top:7px}
+.hj-road {stroke-width:4; fill:none; stroke-linejoin:round; stroke-linecap:round; stroke-dasharray:1}
+.hj-coverage, .hj-scale {width:43%}
+.hj-coverage span:first-child {font-weight:620; color:#143849}
+.hj-coverage>div, .hj-scale>div {position:relative; height:10px; background:#cfdfdf; border-radius:4px; margin:6px 0}
+.hj-coverage i {display:block; height:100%; background:#007568; border-radius:4px; transform-origin:left center}
+.hj-scale>div {background:linear-gradient(to right,#d0f1dd,#67ccaf,#149b93,#206981,#35295b); margin-top:20px}
+.hj-scale i {position:absolute; width:5px; height:19px; background:#143849; box-shadow:0 0 0 2px white; border-radius:2px; top:-5px; margin-left:-2.5px}
+.hj-scale span {display:inline; font-size:.8rem}
+.hj-scale span:last-child {float:right}
+.hj-body summary {color:var(--teal); cursor:pointer; font-size:.93rem; font-weight:600; padding:5px 0}
+#dialogContent .hj-caution {color:#70480c; border-left:3px solid #c68829; padding:7px 11px; font-size:.87rem; background:#fff7e9}
+.hj-actions {display:flex; align-items:center; gap:4px 16px; margin-top:14px; flex-wrap:wrap}
+.hj-actions button {min-height:42px}
+#dialogContent .hj-actions .hj-next {margin-left:auto; background:#006c65; color:white; border-radius:8px; min-width:88px; padding:9px 14px}
+@container (max-width:415px) {
+  #dialogContent .hj-steps button {font-size:.78rem}
+  .hj-figure {padding:12px; gap:10px; min-height:114px}
+  .hj-figure span {font-size:.78rem}
+  .hj-number {font-size:clamp(1.08rem,5.6cqi,1.45rem)}
+  .hj-figure svg {width:43%}
+  .hj-pair strong {font-size:.97rem}
+  .hj-actions {gap:4px 10px}
+  #dialogContent .hj-body h3 {font-size:1.07rem}
+}
+@media(max-height:550px) {
+  .hj-figure {min-height:85px; padding:7px 12px}
+  .hj-figure svg {max-height:85px}
+  .hj-steps {margin:2px 0 9px}
+  .hj-actions {margin-top:6px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .hj-point {animation:hj-mark 220ms ease-out both; transform-box:fill-box; transform-origin:center}
+  .hj-road {animation:hj-draw 560ms cubic-bezier(.3,.05,.26,1) both}
+  .hj-coverage i {animation:hj-fill 510ms cubic-bezier(.22,.6,.26,1) both}
+  .hj-scale i {animation:hj-seat 320ms cubic-bezier(.28,.66,.3,1) both}
+}
+@keyframes hj-mark {from {transform:scale(.3); opacity:.1}}
+@keyframes hj-fill {from {transform:scaleX(0)}}
+@keyframes hj-draw {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+@keyframes hj-seat {from {transform:translateY(-9px);opacity:.05}}
+

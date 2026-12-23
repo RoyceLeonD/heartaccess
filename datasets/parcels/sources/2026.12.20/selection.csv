@@ -1,0 +1,524 @@
+source_id,state,evidence,fields,query_filter,eligible_sql,display_sql
+263,AK,use,"p0=Parcel_ID, p1=Property_Type, p2=Land_Use, p3=Class",,"p1 in ('RESIDENTIAL','CONDO') OR starts_with(p2,'Residential Multi')",p2
+320,AK,class,"p0=ParcelID, p1=Landuse",,p1='R - Residential',p1
+482,AK,text,"p0=PARCELNO, p1=Prop_Type, p2=PropUse",Retain origins assigned to county FIPS 02130 after geographic validation.,"upper(p2) IN ('RES SFR','RES 2-3','CONDO') OR upper(p1) IN ('SINGFAM','CONDO','DUPLEX','TRIPLEX')",p2
+483,AK,class,"p0=P_ID, p1=LANDUSE",Retain origins assigned to county FIPS 02170 after geographic validation.,"p1 IN ('RES','MLTF')",p1
+541,AK,building,"p0=PAN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 02090 after geographic validation.,p2<>'',p2
+542,AK,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 02100 after geographic validation.,p2<>'',p2
+543,AK,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 02122 after geographic validation.,p2<>'',p2
+544,AK,building,"p0=Parcel_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 02185 after geographic validation.,p2<>'',p2
+545,AK,building,"p0=PARCELNUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 02275 after geographic validation.,p2<>'',p2
+300,AL,homestead,"p0=Parcel_Number, p1=AssmtClass, p2=ExmtCode",,"p2 in ('H1','H2','H3','H4')",'Homestead exemption'
+400,AL,homestead,"p0=PIN, p1=exemption",Retain origins assigned to county FIPS 01003 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+401,AL,homestead,"p0=PARCEL_NO, p1=exemption",Retain origins assigned to county FIPS 01033 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+402,AL,homestead,"p0=PIN, p1=exemption",Retain origins assigned to county FIPS 01055 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+403,AL,homestead,"p0=PARCELID, p1=exemption",Retain origins assigned to county FIPS 01059 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+404,AL,homestead,"p0=PARCELID, p1=exemption",Retain origins assigned to county FIPS 01095 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+405,AL,homestead,"p0=PARCELID, p1=exemption",Retain origins assigned to county FIPS 01121 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+406,AL,homestead,"p0=ParcelNum, p1=HomesteadCode",Retain origins assigned to county FIPS 01077 after geographic validation.,"upper(p1) IN ('H1','H2','H3','H4')",'Homestead exemption'
+407,AL,text,"p0=ParcelNumber, p1=ImprovementDesc",Retain origins assigned to county FIPS 01009 after geographic validation.,"regexp_matches(upper(p1),'(^|,)(RES|MFGHM)(,|$)')",p1
+408,AL,housing,"p0=PARCELID, p1=BldgDesc, p2=LivingArea",Retain origins assigned to county FIPS 01103 after geographic validation.,upper(p1) LIKE 'S FMLY%' AND try_cast(p2 as double)>0,p1
+546,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01001 after geographic validation.,p2<>'',p2
+547,AL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01019 after geographic validation.,p2<>'',p2
+548,AL,building,"p0=PARCEL_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01029 after geographic validation.,p2<>'',p2
+549,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01037 after geographic validation.,p2<>'',p2
+550,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01043 after geographic validation.,p2<>'',p2
+551,AL,building,"p0=PARCELNUMBER, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01049 after geographic validation.,p2<>'',p2
+552,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01065 after geographic validation.,p2<>'',p2
+553,AL,building,"p0=PRODNO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01071 after geographic validation.,p2<>'',p2
+554,AL,building,"p0=PID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01073 after geographic validation.,p2<>'',p2
+555,AL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01079 after geographic validation.,p2<>'',p2
+556,AL,building,"p0=PID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01083 after geographic validation.,p2<>'',p2
+557,AL,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01087 after geographic validation.,p2<>'',p2
+558,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01099 after geographic validation.,p2<>'',p2
+559,AL,building,"p0=PID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01101 after geographic validation.,p2<>'',p2
+560,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01113 after geographic validation.,p2<>'',p2
+561,AL,building,"p0=Assess_Num, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01117 after geographic validation.,p2<>'',p2
+562,AL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01115 after geographic validation.,p2<>'',p2
+563,AL,building,"p0=PARCEL_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01131 after geographic validation.,p2<>'',p2
+706,AL,building,"p0=PARCEL_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 01119 after geographic validation.,p2<>'',p2
+4,AR,use,"p0=parcelid, p1=countyfips, p2=parceltype, p3=impvalue",,p2='RI',p2
+6,AZ,housing,"p0=APN, p1=LC_CUR, p2=PUC, p3=LIVING_SPACE, p4=LONGITUDE, p5=LATITUDE",(LC_CUR LIKE '3%' OR LC_CUR LIKE '4%'),"(p1 LIKE '3%' OR p1 LIKE '4%') AND try_cast(replace(p3,',','') as double)>0",p1
+7,AZ,text,"p0=PARCEL, p1=USE_CODE, p2=IMPVALUE, p3=LONGITUDE, p4=LATITUDE",,"regexp_matches(upper(p1), '-SFR-|-MH |-MFR-|APARTMENT|MULTI.FAMILY|RESIDENTIAL CONDO|SINGLE FAMILY')",p1
+8,AZ,class,"p0=PARCEL, p1=PARCEL_USE",,"substr(p1,1,2) IN ('01','02','03','07','08')",p1
+9,AZ,class,"p0=PARCELID, p1=USEDSCRP, p2=BLDGAREA",,p1='Residential',p1
+564,AZ,building,"p0=apn, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04003 after geographic validation.,p2<>'',p2
+565,AZ,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04005 after geographic validation.,p2<>'',p2
+566,AZ,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04007 after geographic validation.,p2<>'',p2
+567,AZ,building,"p0=PARCELNB, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04023 after geographic validation.,p2<>'',p2
+568,AZ,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04025 after geographic validation.,p2<>'',p2
+569,AZ,building,"p0=PIDNUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 04027 after geographic validation.,p2<>'',p2
+11,CA,class,"p0=APN, p1=UseCode",,"substr(p1,1,2) in ('11','12','13','14','15','17','18','19','21','22','23','24','25','26','27','28','29','71','72','73','74','75','77','78','91')",p1
+12,CA,text,"p0=APN, p1=Description, p2=USE_CODE, p3=BLDG_SQFT",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|RESIDENCE|RESIDENCES') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+14,CA,class,"p0=AIN, p1=UseType, p2=UseDescription, p3=Units1, p4=CENTER_LON, p5=CENTER_LAT",UseType = 'Residential',"p1='Residential' AND NOT regexp_matches(upper(p2), 'VACANT|COMMON AREA|PARKING|GARAGE ONLY|LAND ONLY')","concat(p1,' ',p2)"
+21,CA,class,"p0=ParcelNumber, p1=HomeOwnerExemption, p2=AssessClass",,"p2 IN ('SINGLE FAMILY RESIDENTIAL','MULTIPLE FAMILY RESIDENTIAL')",p2
+24,CA,class,"p0=APN, p1=USECODE, p2=NUMBER_UNITS",,"p1 IN ('10','11')",p1
+25,CA,text,"p0=APN, p1=LandUse, p2=YearBuilt",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|^CONDOS|RESIDENCE') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+27,CA,class,"p0=APN, p1=UseCodeType, p2=UseCodeDescription, p3=Value601Structure",,"p1 in ('Residential','MultiFamily') AND NOT regexp_matches(upper(p2), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')",p2
+321,CA,text,"p0=ASMT, p1=LandUseDescription, p2=Landuse1",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|^SFR-|^RURAL RES .*W/|^TWO FAMILY|^CONDO') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')) AND NOT regexp_matches(upper(p1), 'NO RES|NO DWELL|NO HOME|W/O RES')",p1
+322,CA,housing,"p0=ASSESSMENT_NO, p1=NBR_BEDROOMS, p2=YEAR_BUILT",,try_cast(p1 as double)>0 AND try_cast(p2 AS INTEGER) BETWEEN 1650 AND 2026,'Bedrooms and year built'
+323,CA,class,"p0=APN, p1=LANDUSE, p2=LU_USE",,"regexp_matches(p1,'^A[1234]') AND p2='Most probable use'",p1
+517,CA,text,"p0=parcelid, p1=use_desc",Retain origins assigned to county FIPS 06095 after geographic validation.,"regexp_matches(upper(p1),'SINGLE FAMILY|IMPROVED MULTIPLE RESIDENTIAL|DUPLEX|TRIPLEX|APARTMENT|RESIDENTIAL CONDO') AND NOT regexp_matches(upper(p1),'LAND ONLY|VACANT|UNIMPROVED|COMMON AREA|GARAGE ONLY')",p1
+755,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06005 after geographic validation.,p2<>'',p2
+756,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06007 after geographic validation.,p2<>'',p2
+757,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06011 after geographic validation.,p2<>'',p2
+758,CA,building,"p0=Asmt, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06015 after geographic validation.,p2<>'',p2
+759,CA,building,"p0=PRCL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06017 after geographic validation.,p2<>'',p2
+760,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06019 after geographic validation.,p2<>'',p2
+761,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06025 after geographic validation.,p2<>'',p2
+762,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06029 after geographic validation.,p2<>'',p2
+763,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06031 after geographic validation.,p2<>'',p2
+764,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06033 after geographic validation.,p2<>'',p2
+766,CA,building,"p0=Parcel, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06039 after geographic validation.,p2<>'',p2
+767,CA,building,"p0=Parcel, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06041 after geographic validation.,p2<>'',p2
+768,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06043 after geographic validation.,p2<>'',p2
+769,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06045 after geographic validation.,p2<>'',p2
+770,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06047 after geographic validation.,p2<>'',p2
+771,CA,building,"p0=PrntAsmtNum, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06051 after geographic validation.,p2<>'',p2
+772,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06053 after geographic validation.,p2<>'',p2
+773,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06057 after geographic validation.,p2<>'',p2
+774,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06069 after geographic validation.,p2<>'',p2
+775,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06081 after geographic validation.,p2<>'',p2
+776,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06087 after geographic validation.,p2<>'',p2
+777,CA,building,"p0=ASMT, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06089 after geographic validation.,p2<>'',p2
+778,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06093 after geographic validation.,p2<>'',p2
+779,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06099 after geographic validation.,p2<>'',p2
+780,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06101 after geographic validation.,p2<>'',p2
+781,CA,building,"p0=PARCEL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06105 after geographic validation.,p2<>'',p2
+782,CA,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06107 after geographic validation.,p2<>'',p2
+783,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06109 after geographic validation.,p2<>'',p2
+784,CA,building,"p0=apn, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06111 after geographic validation.,p2<>'',p2
+785,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06115 after geographic validation.,p2<>'',p2
+796,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06003 after geographic validation.,p2<>'',p2
+801,CA,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06009 after geographic validation.,p2<>'',p2
+802,CA,building,"p0=Name, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06113 after geographic validation.,p2<>'',p2
+807,CA,building,"p0=apn, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 06073 after geographic validation.,p2<>'',p2
+29,CO,text,"p0=parcel_id, p1=countyName, p2=landUseDsc, p3=landUseCde",,"(regexp_matches(upper(p2), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|^SF$|^MF$|^RES$|^TOWNHOME|^SING FAM|^RES.IMPROV|DUPLEX|^RURAL RES') AND NOT regexp_matches(upper(p2), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p2
+570,CO,building,"p0=pid, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08007 after geographic validation.,p2<>'',p2
+571,CO,building,"p0=PARCELNO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08015 after geographic validation.,p2<>'',p2
+572,CO,building,"p0=PARCELNO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08017 after geographic validation.,p2<>'',p2
+573,CO,building,"p0=Parcel, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08021 after geographic validation.,p2<>'',p2
+574,CO,building,"p0=ParcelNum, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08023 after geographic validation.,p2<>'',p2
+575,CO,building,"p0=TaxPIN_GIS, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08029 after geographic validation.,p2<>'',p2
+576,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08033 after geographic validation.,p2<>'',p2
+577,CO,building,"p0=PARCEL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08041 after geographic validation.,p2<>'',p2
+578,CO,building,"p0=PARCELNUMBER, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08043 after geographic validation.,p2<>'',p2
+579,CO,building,"p0=accountno, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08047 after geographic validation.,p2<>'' AND trim(p0)<>'',p2
+580,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08063 after geographic validation.,p2<>'',p2
+581,CO,building,"p0=parcelid, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08075 after geographic validation.,p2<>'',p2
+582,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08079 after geographic validation.,p2<>'',p2
+583,CO,building,"p0=Pin_, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08081 after geographic validation.,p2<>'',p2
+584,CO,building,"p0=ASSESSORSI, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08085 after geographic validation.,p2<>'',p2
+585,CO,building,"p0=PARCELNB, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08091 after geographic validation.,p2<>'',p2
+586,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08095 after geographic validation.,p2<>'',p2
+587,CO,building,"p0=PAR_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08101 after geographic validation.,p2<>'',p2
+588,CO,building,"p0=GIS_Parcel, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08105 after geographic validation.,p2<>'',p2
+589,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08113 after geographic validation.,p2<>'',p2
+590,CO,building,"p0=PPI, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08117 after geographic validation.,p2<>'',p2
+591,CO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08125 after geographic validation.,p2<>'',p2
+799,CO,building,"p0=PARCELNB, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08045 after geographic validation.,p2<>'',p2
+803,CO,building,"p0=PARCELNB, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 08087 after geographic validation.,p2<>'',p2
+30,CT,text,"p0=Parcel_ID, p1=Town_Name, p2=State_Use, p3=State_Use_Description, p4=Living_Area",,"(regexp_matches(upper(p3), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|RESI?D?$|RESIDENCE|^1-FAM|^1 FAM|^RANCH|^CAPE|^COLONIAL|^RES.?ONE|^MULTIFAM|^TWO-FAM|^RESIDENT$|^SING FAM|^RESID') AND NOT regexp_matches(upper(p3), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p3
+31,DC,use,"feature_id, parcel_id, usecode",,"usecode IN ('001','002','011','012','013','016','017','019','021','022','023','024','025','026','027','028','029')",usecode
+32,DE,building,"p0=PIN, p1=COUNTY, p2=OSM building tag",,"p2<>'' AND (not contains(upper(p1),'KENT'))",p2
+221,DE,text,"p0=Name, p1=PropertyUse, p2=StructureDesc",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|RESIDENCE') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+270,FL,use,"p0=PARCEL_ID, p1=CO_NO, p2=DOR_UC, p3=NO_RES_UNT",,try_cast(p2 as integer) BETWEEN 1 AND 8,p2
+34,GA,class,"p0=parcel_no, p1=DIGCLASS, p2=DIGSTRAT",,p1='R',p1
+38,GA,text,"p0=PARCELID, p1=LANDUSED",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+39,GA,class,"p0=PIN, p1=CLASS, p2=FMV_BLDG",,"starts_with(p1,'R') AND try_cast(p2 as double)>0",p1
+45,GA,text,"p0=PARCELID, p1=USEDSCRP, p2=BLDGAREA",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+46,GA,housing,"p0=ParcelID, p1=ClassCode, p2=LivUnits",,"starts_with(p1,'R') AND try_cast(p2 as double)>0",p1
+47,GA,class,"p0=PIN, p1=DIGCLASS_DESC, p2=DIGSTRAT_DESC",,p1='Residential',p1
+50,GA,class,"p0=parcel_no, p1=digclass, p2=propdesc, p3=proptypedesc",,p1='R',p1
+412,GA,class,"p0=PARCEL, p1=DIGCLASS",Retain origins assigned to county FIPS 13003 after geographic validation.,upper(p1)='R',p1
+413,GA,class,"p0=PARID, p1=CLASS",Retain origins assigned to county FIPS 13009 after geographic validation.,upper(p1)='R',p1
+414,GA,class,"p0=SKEY, p1=DIGCLASS",Retain origins assigned to county FIPS 13017 after geographic validation.,upper(p1)='R',p1
+415,GA,class,"p0=PROP_PIN, p1=DIGCLASS",Retain origins assigned to county FIPS 13031 after geographic validation.,upper(p1)='R',p1
+416,GA,class,"p0=Parcel_No, p1=DIGCLASS",Retain origins assigned to county FIPS 13069 after geographic validation.,upper(p1)='R',p1
+417,GA,class,"p0=Parcel_No, p1=digclass",Retain origins assigned to county FIPS 13075 after geographic validation.,upper(p1)='R',p1
+418,GA,class,"p0=PARCELNUM, p1=DIGCLASS",Retain origins assigned to county FIPS 13109 after geographic validation.,upper(p1)='R',p1
+419,GA,class,"p0=PIN, p1=Class",Retain origins assigned to county FIPS 13125 after geographic validation.,upper(p1)='R',p1
+420,GA,class,"p0=PARCEL_NO, p1=DIGCLASS",Retain origins assigned to county FIPS 13155 after geographic validation.,upper(p1)='R',p1
+421,GA,class,"p0=PARCEL_NO, p1=DIGCLASS",Retain origins assigned to county FIPS 13185 after geographic validation.,upper(p1)='R',p1
+422,GA,class,"p0=ParcelNo, p1=Dig_Class",Retain origins assigned to county FIPS 13189 after geographic validation.,upper(p1)='R',p1
+423,GA,class,"p0=Parcel_No, p1=digclass",Retain origins assigned to county FIPS 13199 after geographic validation.,upper(p1)='R',p1
+424,GA,class,"p0=Parcel_No, p1=digclass",Retain origins assigned to county FIPS 13209 after geographic validation.,upper(p1)='R',p1
+425,GA,class,"p0=PARCEL_NO, p1=DIGCLASS",Retain origins assigned to county FIPS 13211 after geographic validation.,upper(p1)='R',p1
+426,GA,class,"p0=PARCELS, p1=DIGCLASS",Retain origins assigned to county FIPS 13225 after geographic validation.,upper(p1)='R',p1
+427,GA,class,"p0=PAR_ID, p1=DIGCLASS",Retain origins assigned to county FIPS 13229 after geographic validation.,upper(p1)='R',p1
+428,GA,class,"p0=Parcel_No, p1=Class",Retain origins assigned to county FIPS 13251 after geographic validation.,upper(p1)='R',p1
+429,GA,class,"p0=Parcel_No, p1=digclass",Retain origins assigned to county FIPS 13259 after geographic validation.,upper(p1)='R',p1
+430,GA,class,"p0=Parcel_No, p1=Class",Retain origins assigned to county FIPS 13263 after geographic validation.,upper(p1)='R',p1
+431,GA,class,"p0=PIN, p1=Class",Retain origins assigned to county FIPS 13271 after geographic validation.,upper(p1)='R',p1
+432,GA,class,"p0=Parcel_No, p1=digclass",Retain origins assigned to county FIPS 13279 after geographic validation.,upper(p1)='R',p1
+433,GA,class,"p0=PIN, p1=Class",Retain origins assigned to county FIPS 13291 after geographic validation.,upper(p1)='R',p1
+434,GA,class,"p0=PARCEL_NO, p1=DIG_CLASS",Retain origins assigned to county FIPS 13299 after geographic validation.,upper(p1)='R',p1
+435,GA,class,"p0=Parcel_No, p1=DIG_CLASS",Retain origins assigned to county FIPS 13321 after geographic validation.,upper(p1)='R',p1
+476,GA,text,"p0=PARCEL_ID, p1=LAND_USE_T",Retain origins assigned to county FIPS 13049 after geographic validation.,"upper(p1) IN ('SFR','MOBILE HOME','DUPLEX','TRIPLEX','SINGLE FAMILY','MULTI FAMILY')",p1
+477,GA,class,"p0=PARCEL_ID, p1=PropertyClass, p2=ImprovementValue",Retain origins assigned to county FIPS 13177 after geographic validation.,upper(p1)='RESIDENTIAL' AND try_cast(p2 AS DOUBLE)>0,p1
+592,GA,building,"p0=Parcel_no, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13013 after geographic validation.,p2<>'',p2
+593,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13015 after geographic validation.,p2<>'',p2
+594,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13019 after geographic validation.,p2<>'',p2
+595,GA,building,"p0=REALKEY, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13027 after geographic validation.,p2<>'',p2
+596,GA,building,"p0=Parcel_num, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13053 after geographic validation.,p2<>'',p2
+597,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13059 after geographic validation.,p2<>'',p2
+598,GA,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13085 after geographic validation.,p2<>'',p2
+599,GA,building,"p0=ParcelNum, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13095 after geographic validation.,p2<>'',p2
+600,GA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13127 after geographic validation.,p2<>'',p2
+601,GA,building,"p0=CNTY_PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13129 after geographic validation.,p2<>'',p2
+602,GA,building,"p0=PARCELNO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13131 after geographic validation.,p2<>'',p2
+603,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13173 after geographic validation.,p2<>'',p2
+604,GA,building,"p0=Parcels_PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13179 after geographic validation.,p2<>'',p2
+605,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13183 after geographic validation.,p2<>'',p2
+606,GA,building,"p0=TaxPIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13215 after geographic validation.,p2<>'',p2
+607,GA,building,"p0=GPIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13223 after geographic validation.,p2<>'',p2
+608,GA,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13261 after geographic validation.,p2<>'',p2
+609,GA,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13275 after geographic validation.,p2<>'',p2
+610,GA,building,"p0=ParcelNum, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13277 after geographic validation.,p2<>'',p2
+611,GA,building,"p0=Tax_Number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13285 after geographic validation.,p2<>'',p2
+612,GA,building,"p0=PARCEL_FUL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13313 after geographic validation.,p2<>'',p2
+800,GA,building,"p0=Name, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 13219 after geographic validation.,p2<>'',p2
+240,HI,class,"p0=taxpin, p1=type | p0 replaced by joined TMK, taxratecode from positive building value file",,taxratecode='1' AND p1='1','TMK class 1 with building value'
+613,HI,building,"p0=PARID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 15007 after geographic validation.,p2<>'',p2
+614,HI,building,"p0=TMK, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 15009 after geographic validation.,p2<>'',p2
+206,IA,class,"p0=GPN, p1=Class",,"regexp_matches(upper(p1), 'RESIDENTIAL|AG DWELLING|MULTIRES')",p1
+237,IA,class,"p0=UNPARCELID, p1=COUNTYNAME, p2=PARCELCLAS",,"p2 IN ('RESIDENTIAL','MULTIRESIDENTIAL','MULTI-RESIDENTIAL') AND upper(p1) NOT IN ('LINN','LINN COUNTY')",p2
+275,ID,class,"p0=PARCEL, p1=PROPCODE",,p1='R',p1
+409,ID,text,"p0=pin, p1=propclsdescr",Retain origins assigned to county FIPS 16017 after geographic validation.,"regexp_matches(upper(p1),'RESID IMPROV|RESID IMPR|MH REAL PROP ON OWN|RESIDENTIAL IMP') AND NOT regexp_matches(upper(p1),'NON.?RES|VACANT|LAND RES')",p1
+410,ID,text,"p0=PARCEL_ID, p1=PropClassDescr",Retain origins assigned to county FIPS 16035 after geographic validation.,"regexp_matches(upper(p1),'RESIDENTIAL ON CAT|RES(IDENTIAL|ID)? IMP|MH REAL PROP ON OWN|RES ON CAT|RESID(ENTIAL)? ON') AND NOT regexp_matches(upper(p1),'NON.?RES|VACANT')",p1
+411,ID,text,"p0=PIN, p1=PropClassD",Retain origins assigned to county FIPS 16053 after geographic validation.,"regexp_matches(upper(p1),'RESIDENTIAL ON CAT|RES(IDENTIAL|ID)? IMP|MH REAL PROP ON OWN|RES ON CAT|RESID(ENTIAL)? ON') AND NOT regexp_matches(upper(p1),'NON.?RES|VACANT')",p1
+532,ID,housing,"p0=PARCELNO, p1=DwlgVal1",Retain origins assigned to county FIPS 16085 after geographic validation.,try_cast(p1 AS double)>0,'Dwelling evidence'
+615,ID,building,"p0=PM_PAR_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16003 after geographic validation.,p2<>'',p2
+616,ID,building,"p0=RP_Num, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16011 after geographic validation.,p2<>'',p2
+617,ID,building,"p0=parcel_num, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16013 after geographic validation.,p2<>'',p2
+618,ID,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16041 after geographic validation.,p2<>'',p2
+644,ID,building,"p0=PARCEL_NO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16005 after geographic validation.,p2<>'',p2
+645,ID,building,"p0=PS_PAR_15, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16049 after geographic validation.,p2<>'',p2
+646,ID,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16051 after geographic validation.,p2<>'',p2
+647,ID,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16057 after geographic validation.,p2<>'',p2
+648,ID,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16065 after geographic validation.,p2<>'',p2
+649,ID,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16081 after geographic validation.,p2<>'',p2
+707,ID,building,"p0=pin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 16019 after geographic validation.,p2<>'',p2
+57,IL,use,"p0=PIN14, p1=major_class_description, p2=BCLASS, p3=class_description",,"p2 IN ('202', '203', '204', '205', '206', '207', '208', '209', '210', '211', '212', '213', '225', '234', '236', '278', '295', '299', '313', '314', '315', '318', '391', '396', '397', '399')",p2
+58,IL,class,"p0=PIN, p1=REA017_PROP_CLASS, p2=REA017_FCV_LAND",,p1='R',p1
+59,IL,text,"p0=PIN, p1=UseCode, p2=UseCodeDescription",,"regexp_matches(upper(p2), 'RESIDENTIAL IMPROVED|HOMESITE.DWELLING|IMPROVED RESIDENTIAL|APARTMENTS|MULTI.FAMILY') AND NOT regexp_matches(upper(p2), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')",p2
+60,IL,use,"p0=PIN, p1=prop_class_pardat, p2=assess_bldg_assyr, p3=land_use_code",,p1='RES' AND p3='40-Residential Improvements',p3
+61,IL,class,"p0=ParcelNumber, p1=PropertyClass",,p1='0040',p1
+63,IL,class,"p0=parcel_number, p1=class, p2=landuse, p3=bldgval",,p1='0040' AND try_cast(p3 as double)>0,p1
+436,IL,class,"p0=PIN, p1=UseCode",Retain origins assigned to county FIPS 17001 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+437,IL,class,"p0=Name, p1=class",Retain origins assigned to county FIPS 17005 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+438,IL,class,"p0=PIN, p1=class",Retain origins assigned to county FIPS 17009 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+439,IL,class,"p0=ParcelNumber, p1=PropertyUseCode",Retain origins assigned to county FIPS 17021 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+440,IL,class,"p0=TSC_Parcel_Number, p1=TSC_Property_Class",Retain origins assigned to county FIPS 17025 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+441,IL,class,"p0=GIS_Alternate_Parcel_Number, p1=StateCodeClass",Retain origins assigned to county FIPS 17027 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+442,IL,class,"p0=GIS_Parcel_Number, p1=class",Retain origins assigned to county FIPS 17035 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+443,IL,class,"p0=ParcelNumber, p1=UseCode",Retain origins assigned to county FIPS 17039 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+444,IL,class,"p0=AltPIN, p1=class",Retain origins assigned to county FIPS 17041 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+445,IL,class,"p0=TWELVE_DIGIT_PIN, p1=StateCodeClass",Retain origins assigned to county FIPS 17045 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+446,IL,class,"p0=parcel_number, p1=class",Retain origins assigned to county FIPS 17047 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+447,IL,class,"p0=PinFormatted, p1=PropertyClass",Retain origins assigned to county FIPS 17049 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+448,IL,class,"p0=ParcelNumber, p1=StateCodeClass",Retain origins assigned to county FIPS 17051 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+449,IL,class,"p0=ParcelNumber, p1=PropertyUseCode",Retain origins assigned to county FIPS 17053 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+450,IL,class,"p0=PIN, p1=StateCodeClass",Retain origins assigned to county FIPS 17065 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+451,IL,class,"p0=parcel_number, p1=class",Retain origins assigned to county FIPS 17067 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+452,IL,class,"p0=ParcelNumber_Formatted, p1=use_code",Retain origins assigned to county FIPS 17073 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+453,IL,class,"p0=ParcelNumber, p1=ClassCode",Retain origins assigned to county FIPS 17075 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+454,IL,class,"p0=GIS_PIN, p1=class",Retain origins assigned to county FIPS 17077 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+455,IL,class,"p0=CountyPin, p1=class",Retain origins assigned to county FIPS 17079 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+456,IL,class,"p0=pin, p1=use_code",Retain origins assigned to county FIPS 17091 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+457,IL,class,"p0=pin, p1=class",Retain origins assigned to county FIPS 17093 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+458,IL,class,"p0=IndexNumber, p1=PropertyUseCode",Retain origins assigned to county FIPS 17101 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+459,IL,class,"p0=ParcelNumb, p1=UseCode",Retain origins assigned to county FIPS 17115 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+460,IL,class,"p0=ParcelNum, p1=UseCode",Retain origins assigned to county FIPS 17123 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+461,IL,class,"p0=PIN, p1=UseCode",Retain origins assigned to county FIPS 17127 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+462,IL,class,"p0=PARCELID, p1=class",Retain origins assigned to county FIPS 17109 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+463,IL,class,"p0=PARCEL_NUM, p1=UseCode",Retain origins assigned to county FIPS 17133 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+464,IL,class,"p0=PIN, p1=PropertyUse",Retain origins assigned to county FIPS 17139 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+465,IL,class,"p0=ParcelNumber, p1=class",Retain origins assigned to county FIPS 17155 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+466,IL,class,"p0=ParcelNumb, p1=class",Retain origins assigned to county FIPS 17157 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+467,IL,class,"p0=PIN, p1=class",Retain origins assigned to county FIPS 17161 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+468,IL,class,"p0=PIN, p1=UseCode",Retain origins assigned to county FIPS 17173 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+469,IL,class,"p0=PIN, p1=UseCode",Retain origins assigned to county FIPS 17175 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+470,IL,class,"p0=pin, p1=class",Retain origins assigned to county FIPS 17179 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+471,IL,class,"p0=Assessor_PIN, p1=class",Retain origins assigned to county FIPS 17183 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+472,IL,class,"p0=PARCELID, p1=StateCodeClass",Retain origins assigned to county FIPS 17187 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+473,IL,class,"p0=ParcelNumber, p1=StateCodeClass",Retain origins assigned to county FIPS 17191 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+474,IL,class,"p0=PIN, p1=Property_Class",Retain origins assigned to county FIPS 17193 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+475,IL,class,"p0=PIN, p1=Property_Class",Retain origins assigned to county FIPS 17203 after geographic validation.,"regexp_matches(upper(p1),'^0*40($| - RESIDENTIAL IMPROVED)')",p1
+478,IL,housing,"p0=PIN, p1=PropClass, p2=total_living_area",Retain origins assigned to county FIPS 17143 after geographic validation.,"p1 IN ('Single-Fam','Multi-Fam') AND try_cast(p2 AS DOUBLE)>0",p1
+619,IL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17011 after geographic validation.,p2<>'',p2
+620,IL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17095 after geographic validation.,p2<>'',p2
+621,IL,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17195 after geographic validation.,p2<>'',p2
+650,IL,building,"p0=pin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17007 after geographic validation.,p2<>'',p2
+651,IL,building,"p0=Parcel_Number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17037 after geographic validation.,p2<>'',p2
+652,IL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17113 after geographic validation.,p2<>'',p2
+708,IL,building,"p0=gis_data.parcel_number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17029 after geographic validation.,p2<>'',p2
+709,IL,building,"p0=PIN_Dash, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17071 after geographic validation.,p2<>'',p2
+710,IL,building,"p0=dbo_gis_data_parcel_number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17103 after geographic validation.,p2<>'',p2
+711,IL,building,"p0=pin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17137 after geographic validation.,p2<>'',p2
+712,IL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17167 after geographic validation.,p2<>'',p2
+713,IL,building,"p0=PrimaryPIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17201 after geographic validation.,p2<>'',p2
+797,IL,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17081 after geographic validation.,p2<>'',p2
+804,IL,building,"p0=Name, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 17057 after geographic validation.,p2<>'',p2
+272,IN,use,"p0=state_parcel_id, p1=county_id, p2=dlgf_prop_class_code",,"try_cast(p2 as int) BETWEEN 510 AND 569 OR p2 IN ('401','402','403','404','415')",p2
+66,KS,class,"p0=PARCELNUM, p1=CLASS, p2=BLDGVAL",,p1='R' AND try_cast(p2 as double)>0,p1
+67,KS,text,"p0=PARCEL_NBR, p1=LAND_USE",,"regexp_matches(upper(p1), 'SINGLE FAMILY RESIDENCE|DUPLEX|FOURPLEX|TRIPLEX|MULTIPLE DWELLING|DWELLING CONVERTED TO APARTMENTS|TOWNHOUSE UNIT|APARTMENTS|CONDOMINIUM|MOBILE HOME ON') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL|ACCESSORY|HIGHEST AND BEST USE|GARAGE')",p1
+247,KS,housing,"p0=PIN, p1=Class, p2=LivingUnits",,p1='R' AND try_cast(p2 as double)>0,p1
+70,KY,text,"p0=PIDN, p1=LANDUSE_TE",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|LANDOMINIUM|^1 - FAMILY') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+71,KY,housing,"p0=PVA_PARCEL, p1=LAND_USE, p2=LU_UNITS",,"p1 IN ('R','M') AND try_cast(p2 as double)>0",p1
+479,KY,class,"p0=PARCEL_ID, p1=PropertyClass",Retain origins assigned to county FIPS 21029 after geographic validation.,upper(p1)='RESIDENTIAL',p1
+480,KY,class,"p0=PVANUM, p1=CLASS",Retain origins assigned to county FIPS 21067 after geographic validation.,p1='R',p1
+622,KY,building,"p0=Parcel_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21163 after geographic validation.,p2<>'',p2
+714,KY,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21111 after geographic validation.,p2<>'',p2
+715,KY,building,"p0=Parcel_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21151 after geographic validation.,p2<>'',p2
+794,KY,building,"p0=GlobalID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21021 after geographic validation.,p2<>'',p2
+795,KY,building,"p0=PIDN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21015 after geographic validation.,p2<>'',p2
+798,KY,building,"p0=PIDN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21037 after geographic validation.,p2<>'',p2
+805,KY,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 21191 after geographic validation.,p2<>'',p2
+73,LA,homestead,"p0=ASSESSMENT_NUM, p1=SUM_HOMESTEAD_EXEMPTION",,try_cast(p1 as double)>0,'Homestead exemption'
+74,LA,class,"p0=ASMNTNUM, p1=PRIMARY_USE, p2=BLD_TYPE, p3=LAND_USE_DESC",,"p1='Residential' AND NOT regexp_matches(upper(p3), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')",p1
+653,LA,building,"p0=PN_Join, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22005 after geographic validation.,p2<>'',p2
+654,LA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22031 after geographic validation.,p2<>'',p2
+655,LA,building,"p0=GDO_GID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22051 after geographic validation.,p2<>'',p2
+657,LA,building,"p0=pi_code, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22089 after geographic validation.,p2<>'',p2
+658,LA,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22093 after geographic validation.,p2<>'',p2
+659,LA,building,"p0=REID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22103 after geographic validation.,p2<>'',p2
+660,LA,building,"p0=ANACCT, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22109 after geographic validation.,p2<>'',p2
+661,LA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22117 after geographic validation.,p2<>'',p2
+662,LA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 22125 after geographic validation.,p2<>'',p2
+77,MA,use,"p0=LOC_ID, p1=CITY, p2=USE_CODE, p3=USE_DESC, p4=BLDG_VAL",,"(substr(p2,1,3) in ('101','102','103','104','105','109','111','112') OR (regexp_matches(upper(p3), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)') AND NOT regexp_matches(upper(p3), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))) AND NOT regexp_matches(upper(p3), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL|ACCESSORY|DEVELOPABLE|POTENTIALLY BUILDABLE|UNBUILDABLE|BUILDABLE LAND')",p2
+202,MD,class,"p0=ACCTID, p1=JURSCODE, p2=DESCLU, p3=RESITYP",,"p2 in ('Residential','Residential Condominium','Apartments','Apartment','Residential Commercial') OR p3 IN ('SF','TH','CN','MH','AP')","coalesce(nullif(p3,''),p2)"
+79,ME,building,"p0=STATE_ID, p1=TOWN, p2=OSM building tag",,p2<>'' AND (upper(p1)<>'DEER ISLE'),p2
+303,ME,housing,"p0=STATE_ID, p1=TOWN, p2=Square_Foot_Living_Area__SFLA_",,try_cast(p2 as double)>0,'Living area'
+80,MI,use,"p0=PARCELNUM, p1=PROPCLASS",,"p1 in ('401','407')",p1
+81,MI,use,"p0=PELNUMBER, p1=PRTYCLASS, p2=PRTYCLSTXT",,"p1 in ('401','407')",p1
+84,MI,use,"p0=PIN, p1=CLASSCODE, p2=LIVING_AREA_SQFT",,"p1 in ('401','407')",p1
+85,MI,use,"p0=FinalPIN, p1=PropertyClass, p2=PropertyClassDescription",,"p1 in ('401','407')",p1
+481,MI,class,"p0=ll_uuid, p1=UseClass",Retain origins assigned to county FIPS 26103 after geographic validation.,upper(p1)='RES',p1
+484,MI,class,"p0=PARCEL_NO, p1=CLASS",Retain origins assigned to county FIPS 26009 after geographic validation.,p1='401',p1
+485,MI,class,"p0=PID, p1=PROPCLASS",Retain origins assigned to county FIPS 26011 after geographic validation.,p1='401',p1
+486,MI,class,"p0=Parcel_No, p1=propclass",Retain origins assigned to county FIPS 26059 after geographic validation.,p1='401',p1
+487,MI,class,"p0=ParcelNumber, p1=PropertyClass",Retain origins assigned to county FIPS 26111 after geographic validation.,p1='401',p1
+515,MI,class,"p0=PARCELID, p1=CLASSCD",Retain origins assigned to county FIPS 26045 after geographic validation.,p1='401',p1
+516,MI,class,"p0=PID, p1=PROP_CLASS",Retain origins assigned to county FIPS 26047 after geographic validation.,p1='401',p1
+623,MI,building,"p0=pnumber, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 26115 after geographic validation.,p2<>'',p2
+663,MI,building,"p0=mapping_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 26005 after geographic validation.,p2<>'',p2
+664,MI,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 26023 after geographic validation.,p2<>'',p2
+665,MI,building,"p0=packedParcelNumber, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 26163 after geographic validation.,p2<>'',p2
+200,MN,text,"p0=state_pin, p1=co_code, p2=useclass1, p3=dwell_type, p4=emv_bldg",,"(regexp_matches(upper(p2), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|HOMESTEAD RES|^RES[._ ]?[1234]') AND NOT regexp_matches(upper(p2), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')) AND NOT regexp_matches(upper(p2), 'AGRICULTURAL |AG HMSTD|FARM LAND')",p2
+539,MN,text,"p0=hubbgis_GIS_Parcels_PIN, p1=Class1",Retain origins assigned to county FIPS 27057 after geographic validation.,"regexp_matches(upper(p1),'RESIDENTIAL (SINGLE|MULTI|1 UNIT|TWO|THREE)|APARTMENT|HOMESTEAD RES') AND NOT regexp_matches(upper(p1),'UNDEV|VACANT|SEASONAL|RECREATIONAL')",p1
+540,MN,homestead,"p0=PIN, p1=HOMESTEAD, p2=EMV_BLDG",Retain origins assigned to county FIPS 27163 after geographic validation.,upper(p1)='Y' AND try_cast(p2 AS double)>0,'Homestead exemption'
+666,MN,building,"p0=PARCEL_NUMBER, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27011 after geographic validation.,p2<>'',p2
+667,MN,building,"p0=ParcelNo, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27013 after geographic validation.,p2<>'',p2
+668,MN,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27017 after geographic validation.,p2<>'',p2
+669,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27041 after geographic validation.,p2<>'',p2
+670,MN,building,"p0=STATE_PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27043 after geographic validation.,p2<>'',p2
+671,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27047 after geographic validation.,p2<>'',p2
+672,MN,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27051 after geographic validation.,p2<>'',p2
+673,MN,building,"p0=PARENTPIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27061 after geographic validation.,p2<>'',p2
+674,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27065 after geographic validation.,p2<>'',p2
+675,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27067 after geographic validation.,p2<>'',p2
+676,MN,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27071 after geographic validation.,p2<>'',p2
+677,MN,building,"p0=FORMATTED_PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27087 after geographic validation.,p2<>'',p2
+678,MN,building,"p0=PARCELNUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27113 after geographic validation.,p2<>'',p2
+679,MN,building,"p0=Parcel_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27119 after geographic validation.,p2<>'',p2
+680,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27135 after geographic validation.,p2<>'',p2
+681,MN,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27149 after geographic validation.,p2<>'',p2
+682,MN,building,"p0=par_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27153 after geographic validation.,p2<>'',p2
+683,MN,building,"p0=PARCEL_NUMBER, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27155 after geographic validation.,p2<>'',p2
+684,MN,building,"p0=PARCEL_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27159 after geographic validation.,p2<>'',p2
+716,MN,building,"p0=Norman_LGIM.DBO.TaxParcel.PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27107 after geographic validation.,p2<>'',p2
+717,MN,building,"p0=RedLake_LGIM.DBO.TaxParcel.PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 27125 after geographic validation.,p2<>'',p2
+90,MO,class,"p0=ParcelID, p1=prop_class",,"p1 IN ('Residential','Residential, Agricultural')",p1
+92,MO,housing,"p0=LOCATOR, p1=PROPCLASS, p2=LIVUNIT, p3=RESQFT",,p1='R' AND (try_cast(p2 as double)>0 OR try_cast(p3 as double)>0),p1
+93,MO,class,"p0=ParcelId, p1=AsrClassCode, p2=AsrLandUse1, p3=AsdImprove",,"p1='100' AND starts_with(p2,'11') AND try_cast(p3 as double)>0",p2
+251,MO,use,"p0=KIVAPIN, p1=LANDUSECODE",,"p1 IN ('1111', '1112', '1121', '1122', '1123', '1124', '1125', '1126')",p1
+685,MO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 29093 after geographic validation.,p2<>'',p2
+686,MO,building,"p0=FullPin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 29097 after geographic validation.,p2<>'',p2
+687,MO,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 29157 after geographic validation.,p2<>'',p2
+688,MO,building,"p0=uniformparcel_key, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 29213 after geographic validation.,p2<>'',p2
+95,MS,homestead,"p0=PARCELID, p1=QUALCLASS1, p2=HOMESTEADC, p3=LUCODECLAS",,"p2 IN ('1','2','3','4')",'Homestead exemption'
+97,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",,"p1 IN ('1','2','3','4')",'Homestead exemption'
+488,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28001 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+489,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28003 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+490,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28005 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+491,MS,building,"p0=parcel_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 28007 after geographic validation.,p2<>'',p2
+492,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28009 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+493,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28011 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+494,MS,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 28013 after geographic validation.,p2<>'',p2
+495,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28017 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+496,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28023 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+497,MS,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 28027 after geographic validation.,p2<>'',p2
+498,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28031 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+499,MS,homestead,"p0=PARCEL_ID, p1=HOMESTEAD",Retain origins assigned to county FIPS 28163 after geographic validation.,"p1 IN ('1','3','4')",'Homestead exemption'
+689,MS,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 28025 after geographic validation.,p2<>'',p2
+690,MS,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 28033 after geographic validation.,p2<>'',p2
+301,MT,housing,"p0=ownerParcelId, p1=CountyName, p2=ResDwellings",,try_cast(p2 as double)>0,'Residential dwellings'
+201,NC,text,"p0=parno, p1=cntyfips, p2=parusedesc, p3=improvval",,"(regexp_matches(upper(p2), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|^R$|^RES$|^MH SUBDIV|^SFR|^SFD|RESIDENCE|^RES RU|^RES (UR|SUB)|^RURAL RES|^RES-SF') AND NOT regexp_matches(upper(p2), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')) AND try_cast(p3 as double)>0",p2
+786,NC,building,"p0=parcel_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 37143 after geographic validation.,p2<>'',p2
+102,ND,building,"p0=UniqueGISID, p1=CountyName, p2=OSM building tag",,"p2<>'' AND (not contains(upper(p1),'BURLEIGH'))",p2
+215,ND,housing,"p0=PID, p1=Residential_Building_Market",,try_cast(p1 as double)>0,'Residential building value'
+754,ND,class,"p0=PIN, p1=Class",Retain origins assigned to county FIPS 38023 after geographic validation.,upper(p1)='RESIDENTIAL',p1
+103,NE,class,"p0=State_PID, p1=County_ID, p2=Property_Parcel_Type, p3=Improvements_Value, p4=Classification_Code",,"p2 IN ('01','02','07') AND try_cast(p3 as double)>0",p2
+104,NH,use,"p0=nh_gis_id, p1=townid, p2=slu, p3=sluc, p4=slum",,try_cast(p3 as integer) between 11 and 19,p3
+105,NJ,use,"p0=PAMS_PIN, p1=COUNTY, p2=PROP_CLASS",,"upper(p2) IN ('2','4C')",p2
+108,NM,class,"p0=parcelid, p1=classcd, p2=classdscrp, p3=bldgarea",,"p2 IN ('SRES','MH','CRES','MRES')",p2
+211,NM,housing,"p0=PARCELNUMBER, p1=RESIDENTIAL_YEAR_BUILT",,try_cast(p1 as integer) BETWEEN 1600 AND 2026,'Residential year built'
+691,NM,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 35001 after geographic validation.,p2<>'',p2
+692,NM,building,"p0=UPC, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 35015 after geographic validation.,p2<>'',p2
+693,NM,building,"p0=PARCELCODE, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 35025 after geographic validation.,p2<>'',p2
+694,NM,building,"p0=PARCELNO, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 35045 after geographic validation.,p2<>'',p2
+111,NV,class,"p0=APN, p1=LAND_USE",,"p1 IN ('200', '210', '220', '222', '230', '232', '233', '236', '240', '250', '260', '300', '310', '320', '330', '340', '350')",p1
+533,NV,housing,"p0=ParcelID, p1=PDWEL",Retain origins assigned to county FIPS 32013 after geographic validation.,try_cast(p1 AS double)>0,'Dwelling evidence'
+534,NV,housing,"p0=APN, p1=PNUMDWEL",Retain origins assigned to county FIPS 32019 after geographic validation.,try_cast(p1 AS double)>0,'Dwelling evidence'
+535,NV,housing,"p0=APN_TOTAL, p1=total_dwunits",Retain origins assigned to county FIPS 32029 after geographic validation.,try_cast(p1 AS double)>0,'Dwelling evidence'
+536,NV,text,"p0=APN, p1=use_dscr",Retain origins assigned to county FIPS 32017 after geographic validation.,"regexp_matches(upper(p1),'SINGLE FAMILY|MULTIPLE RESIDENTIAL|DUPLEX|TRIPLEX|APARTMENT|RESIDENTIAL CONDO|MANUFACTURED HOME') AND NOT regexp_matches(upper(p1),'VACANT|UNIMPROVED|COMMON|GARAGE|PARK|LAND ONLY')",p1
+624,NV,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 32023 after geographic validation.,p2<>'',p2
+625,NV,building,"p0=GIS_Parcel_Number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 32033 after geographic validation.,p2<>'',p2
+695,NV,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 32510 after geographic validation.,p2<>'',p2
+696,NV,building,"p0=ACAD_TEXT, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 32001 after geographic validation.,p2<>'',p2
+697,NV,building,"p0=APN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 32005 after geographic validation.,p2<>'',p2
+112,NY,use,"p0=SWIS_SBL_ID, p1=COUNTY_NAME, p2=PROP_CLASS",,"((try_cast(p2 AS INTEGER) between 200 and 299 AND p2 <> '242') OR p2='411') AND upper(p1) NOT IN ('BRONX','KINGS','NEW YORK','QUEENS','RICHMOND')",p2
+205,NY,housing,"p0=BBL, p1=Borough, p2=LandUse, p3=UnitsRes",,"p2 in ('01','02','03','04') AND try_cast(p3 as double)>0",p2
+113,OH,use,"p0=StateParcelID, p1=County, p2=StateLUC",,"(try_cast(left(p2,3) as int) BETWEEN 510 AND 599 OR left(p2,3) in ('401','402','403','404')) AND NOT regexp_matches(upper(p2), 'VACANT|GARAGE|PARKING|OTHER IMPROV|LAND ONLY')","left(p2,3)"
+114,OK,class,"p0=parcel_id, p1=prop_class, p2=bldg_val",,"p1 in ('UR','RR') AND try_cast(p2 as double)>0",p1
+115,OK,use,"p0=ParcelID, p1=LandUseCode, p2=ImprovedStatus",,"left(p1,4) in ('11UR','11RR') AND starts_with(p2,'Improved')",p1
+117,OK,class,"p0=ParcelNo, p1=UseCode, p2=PropertyGroup, p3=PropertyType, p4=YearBuilt",,"(p3 IN ('Residential','Duplex','Condo','Multiple Unit') OR p2='MULTIFAMILY') AND try_cast(p4 as double)>0","coalesce(nullif(p2,''),p3)"
+518,OK,homestead,"p0=parcelid, p1=homestead",Retain origins assigned to county FIPS 40037 after geographic validation.,try_cast(p1 AS DOUBLE)>0,'Homestead exemption'
+626,OK,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 40145 after geographic validation.,p2<>'',p2
+698,OK,building,"p0=ParcelId, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 40113 after geographic validation.,p2<>'',p2
+699,OK,building,"p0=CADASTRAL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 40131 after geographic validation.,p2<>'',p2
+118,OR,use,"p0=TLID, p1=COUNTY, p2=STATECLASS, p3=LANDUSE, p4=BLDGVAL",,"p3 in ('SFR','MFR')",p3
+120,OR,text,"p0=MAPTAXLOT, p1=PROPCLDES, p2=IMPVAL, p3=LONGITUDE, p4=LATITUDE",,"regexp_matches(upper(p1), 'RESIDENTIAL.*IMPROVED|APARTMENT|MULTI.FAMILY|RESIDENTIAL CONDO')",p1
+121,OR,text,"p0=TAXLOT, p1=PRPCLSDESC, p2=LIVINGAREA",,"regexp_matches(upper(p1), 'RESIDENTIAL.*IMPROVED|APARTMENT|MULTI.FAMILY|RESIDENTIAL CONDO')",p1
+325,OR,class,"p0=MAPLOT, p1=PROPCLASS, p2=IMPVALUE, p3=YEARBLT",,p1='101' AND try_cast(p2 as double)>0,p1
+519,OR,class,"p0=MAPTAXLOT, p1=PROP_CLASS",Retain origins assigned to county FIPS 41013 after geographic validation.,"p1 IN ('101','109')",p1
+520,OR,class,"p0=TAXID, p1=PROPCLASS",Retain origins assigned to county FIPS 41019 after geographic validation.,"p1 IN ('101','109')",p1
+521,OR,class,"p0=MapTaxlot, p1=PROPERTY_CLASS",Retain origins assigned to county FIPS 41021 after geographic validation.,"p1 IN ('101','109')",p1
+522,OR,class,"p0=MapTaxlot, p1=PROPERTY_CLASS",Retain origins assigned to county FIPS 41025 after geographic validation.,"p1 IN ('101','109')",p1
+523,OR,class,"p0=PROP_ID, p1=PROP_CLASS",Retain origins assigned to county FIPS 41035 after geographic validation.,"p1 IN ('101','109')",p1
+524,OR,class,"p0=MapTaxlot, p1=PROPCLASS",Retain origins assigned to county FIPS 41045 after geographic validation.,"p1 IN ('101','109')",p1
+525,OR,class,"p0=MAPTAXLOT, p1=PROPERTY_CLASS",Retain origins assigned to county FIPS 41069 after geographic validation.,"p1 IN ('101','109')",p1
+526,OR,text,"p0=MAPTAXLOT, p1=PROP_CLASS",Retain origins assigned to county FIPS 41027 after geographic validation.,upper(p1)='RESIDENTIAL ZONED - IMPROVED',p1
+537,OR,building,"p0=TAXLOTKEY, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41007 after geographic validation.,p2<>'',p2
+538,OR,housing,"p0=ACCOUNT_ID, p1=NUMHOUSES",Retain origins assigned to county FIPS 41009 after geographic validation.,try_cast(p1 AS double)>0,'Dwelling evidence'
+627,OR,building,"p0=MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41037 after geographic validation.,p2<>'',p2
+628,OR,building,"p0=TaxlotTemp_MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41053 after geographic validation.,p2<>'',p2
+700,OR,building,"p0=TLID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41011 after geographic validation.,p2<>'',p2
+701,OR,building,"p0=TAXLOT, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41017 after geographic validation.,p2<>'',p2
+702,OR,building,"p0=MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41023 after geographic validation.,p2<>'',p2
+703,OR,building,"p0=MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41049 after geographic validation.,p2<>'',p2
+704,OR,building,"p0=MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41057 after geographic validation.,p2<>'',p2
+705,OR,building,"p0=maptaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41071 after geographic validation.,p2<>'',p2
+718,OR,building,"p0=TLID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41059 after geographic validation.,p2<>'',p2
+719,OR,building,"p0=MapTaxlot, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 41065 after geographic validation.,p2<>'',p2
+125,PA,class,"p0=PIN, p1=CLASS, p2=VALUBLDG",,p1='R' AND try_cast(p2 as double)>0,p1
+126,PA,use,"p0=PARCEL_NUM, p1=LAND_USE_CODE, p2=BUILDING_VALUE",,try_cast(p1 AS INTEGER) BETWEEN 1001 AND 1027,p1
+127,PA,class,"p0=PIN, p1=luc, p2=Asmtbldg",,"p1 IN ('LRES','COND') AND try_cast(p2 as double)>0",p1
+129,PA,class,"p0=UPI, p1=LUC, p2=CLASS",,"p2='R' AND starts_with(p1,'R-')",p1
+132,PA,use,"p0=PIN, p1=LANDUSECD",,"p1 IN ('113', '114', '115', '116', '117', '118', '119', '120', '180')",p1
+133,PA,housing,"p0=PARCEL, p1=CLASS, p2=LIV_UNITS, p3=LAND_USE",,p1='R' AND try_cast(p2 as double)>0,p1
+134,PA,housing,"p0=PARCEL_ID, p1=RES_YEAR_BUILT, p2=SQFT_LIVING_AREA",,try_cast(p1 as double)>0 AND try_cast(p2 as double)>0,'Residential year and living area'
+135,PA,text,"p0=brt_id, p1=bldg_desc",,"regexp_matches(upper(p1), '^ROW |^SEMI.DET|^S/D |^DET |^APT |^APTS|DUPLEX|TRIPLEX|^TWIN |^SINGLE FAM|^CONDO RES|^RESIDENTIAL|^MULTI.FAM|^2 FAM|^3 FAM') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')",p1
+136,PA,housing,"p0=PIDN, p1=CLASS, p2=RES_LIVING_AREA",,p1='R' AND try_cast(p2 as double)>0,p1
+527,PA,homestead,"p0=PARCELID, p1=Homestead",Retain origins assigned to county FIPS 42067 after geographic validation.,p1='H','Homestead exemption'
+629,PA,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42023 after geographic validation.,p2<>'',p2
+630,PA,building,"p0=Parcel_Number, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42031 after geographic validation.,p2<>'',p2
+631,PA,building,"p0=PARCEL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42053 after geographic validation.,p2<>'',p2
+632,PA,building,"p0=TAXIDNUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42059 after geographic validation.,p2<>'',p2
+633,PA,building,"p0=ParcelNumber, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42119 after geographic validation.,p2<>'',p2
+720,PA,building,"p0=taxidnum, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42009 after geographic validation.,p2<>'',p2
+721,PA,building,"p0=PAR_NUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42013 after geographic validation.,p2<>'',p2
+722,PA,building,"p0=PID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42043 after geographic validation.,p2<>'',p2
+723,PA,building,"p0=TAXIDNUM, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42051 after geographic validation.,p2<>'',p2
+724,PA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42063 after geographic validation.,p2<>'',p2
+725,PA,building,"p0=LONG_PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42079 after geographic validation.,p2<>'',p2
+726,PA,building,"p0=pin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42083 after geographic validation.,p2<>'',p2
+727,PA,building,"p0=MAP_JOIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42103 after geographic validation.,p2<>'',p2
+728,PA,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42109 after geographic validation.,p2<>'',p2
+729,PA,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42113 after geographic validation.,p2<>'',p2
+730,PA,building,"p0=pin, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42123 after geographic validation.,p2<>'',p2
+731,PA,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 42129 after geographic validation.,p2<>'',p2
+306,RI,class,"p0=PIN, p1=UseCode, p2=USE_CODE",,"p1 in ('1010','1021','1040','1050')",p1
+311,RI,housing,"p0=PARCCODE, p1=ResUnits_2024, p2=VISION_Use",,try_cast(p1 as integer) between 1 and 998 OR p2='Residential','Residence or residential units'
+138,SC,text,"p0=ParcelPIN, p1=GisFile_ClassCode",,"regexp_matches(upper(p1), '^RESIMP|^MHIMP') AND NOT regexp_matches(upper(p1), 'TIMESHARE|COMMON AREA')",p1
+143,SC,text,"p0=AccountNumber, p1=LandUse",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')) AND NOT regexp_matches(upper(p1), 'HOME LOT|SUBDIVISION')",p1
+144,SC,text,"p0=ParcelID, p1=LandUseDesc, p2=ImprovedStatus",,"p2='Improved' AND regexp_matches(upper(p1), '^RES|MULTI.FAMILY|MOBILE HOME')",p1
+528,SC,text,"p0=PIN, p1=PropertyClass",Retain origins assigned to county FIPS 45029 after geographic validation.,"regexp_matches(upper(p1),'SINGLE FAMILY DWELLING|MULTI.FAMILY DWELLING|APARTMENT|DUPLEX|TRIPLEX|MOBILE HOME') AND NOT regexp_matches(upper(p1),'PARK|VACANT|LAND ONLY|UNIMPROVED')",p1
+529,SC,class,"p0=MBP, p1=LANDUSE",Retain origins assigned to county FIPS 45031 after geographic validation.,upper(p1)='RESIDENTIAL',p1
+530,SC,class,"p0=PIN, p1=PropType",Retain origins assigned to county FIPS 45047 after geographic validation.,"upper(p1) IN ('RESIDENTIAL','MULTI-FAMILY','MOBILE HOME')",p1
+531,SC,homestead,"p0=TMS, p1=Homestead",Retain origins assigned to county FIPS 45063 after geographic validation.,upper(p1)='YES','Homestead exemption'
+634,SC,building,"p0=Parcel_polygons_TMS, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45049 after geographic validation.,p2<>'',p2
+635,SC,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45057 after geographic validation.,p2<>'',p2
+732,SC,building,"p0=ParcelID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45015 after geographic validation.,p2<>'',p2
+733,SC,building,"p0=TMS, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45017 after geographic validation.,p2<>'',p2
+734,SC,building,"p0=PRSNTP_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45055 after geographic validation.,p2<>'',p2
+735,SC,building,"p0=TMS, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45059 after geographic validation.,p2<>'',p2
+736,SC,building,"p0=TMS_NUMBER, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45073 after geographic validation.,p2<>'',p2
+737,SC,building,"p0=MAPBLOLOT, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45075 after geographic validation.,p2<>'',p2
+738,SC,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45077 after geographic validation.,p2<>'',p2
+739,SC,building,"p0=SDE.DBO.Parcels.TaxMapNumber, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45081 after geographic validation.,p2<>'',p2
+806,SC,building,"p0=TMS, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 45007 after geographic validation.,p2<>'',p2
+216,SD,housing,"p0=TAG, p1=LANDUSE, p2=NUMUNITS",,try_cast(p1 as int) BETWEEN 110 AND 149 AND try_cast(p2 as double)>0,p1
+500,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46043 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+501,SD,homestead,"p0=RECORD, p1=OWNER_OCCU",Retain origins assigned to county FIPS 46057 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+502,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46065 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+503,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46073 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+504,SD,homestead,"p0=RECORD, p1=OWNER_OCCU",Retain origins assigned to county FIPS 46077 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+505,SD,homestead,"p0=RECORD, p1=OWNER_OCCU",Retain origins assigned to county FIPS 46097 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+506,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46107 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+507,SD,homestead,"p0=RECORD, p1=OWNER_OCCU",Retain origins assigned to county FIPS 46109 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+508,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46111 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+509,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46117 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+510,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46119 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+511,SD,homestead,"p0=RECORD, p1=OWNER_OCCU",Retain origins assigned to county FIPS 46029 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+512,SD,homestead,"p0=PID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46053 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+513,SD,homestead,"p0=RECORD_NUM, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46085 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+514,SD,homestead,"p0=PARCEL_ID, p1=CAMA_OWNER_OCC_STATUS",Retain origins assigned to county FIPS 46095 after geographic validation.,upper(p1)='OWNER OCCUPIED','Owner occupied'
+636,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46009 after geographic validation.,p2<>'',p2
+637,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46015 after geographic validation.,p2<>'',p2
+638,SD,building,"p0=PARCEL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46019 after geographic validation.,p2<>'',p2
+639,SD,building,"p0=Parcelid, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46023 after geographic validation.,p2<>'',p2
+640,SD,building,"p0=PARCELID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46025 after geographic validation.,p2<>'',p2
+641,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46037 after geographic validation.,p2<>'',p2
+642,SD,building,"p0=PARCEL, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46051 after geographic validation.,p2<>'',p2
+643,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46137 after geographic validation.,p2<>'',p2
+740,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46003 after geographic validation.,p2<>'',p2
+741,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46007 after geographic validation.,p2<>'',p2
+742,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46017 after geographic validation.,p2<>'',p2
+743,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46021 after geographic validation.,p2<>'',p2
+744,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46035 after geographic validation.,p2<>'',p2
+745,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46049 after geographic validation.,p2<>'',p2
+746,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46061 after geographic validation.,p2<>'',p2
+747,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46067 after geographic validation.,p2<>'',p2
+748,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46071 after geographic validation.,p2<>'',p2
+749,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46075 after geographic validation.,p2<>'',p2
+750,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46091 after geographic validation.,p2<>'',p2
+751,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46089 after geographic validation.,p2<>'',p2
+752,SD,building,"p0=parcel_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46125 after geographic validation.,p2<>'',p2
+753,SD,building,"p0=PARCEL_ID, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 46135 after geographic validation.,p2<>'',p2
+147,TN,building,"p0=PARCELID, p1=COUNTY_NAME, p2=OSM building tag",,"p2<>'' AND (not contains(upper(p1),'DAVIDSON'))",p2
+246,TN,text,"p0=STANPAR, p1=LUDesc",,"(regexp_matches(upper(p1), 'SINGLE[ -]?(FAM|RES|DW)|MULTI[ -]?(FAM|RES|UNIT|DW)|[1234] ?FAM|ONE[ -]?FAM|TWO[ -]?FAM|THREE[ -]?FAM|FOUR[ -]?FAM|RESIDEN|RES[ -]?CONDO|^RES($|[ -])|CONDOMINIUM|^CONDO|HOUSING|DUPLEX|TRIPLEX|FOURPLEX|MANUFACTURED HOME|TOWN[ -]?(HOME|HOUSE)|APARTMENT|MOBILE HOME|DWELLING|(^|[^A-Z])(SFR|SFD|MFH|MFR|SFH|APT|APTS|SF RES|SF DWG|CONDO|MOBILE HM|MFG HOME|TWNHS|RES IMP|RES SFR)([^A-Z]|$)|RESIDENTIAL CONDO|^ZERO LOT|SINGLE-FAM|^SINGLE FAMILY|^TWO FAMILY|^HORIZONTAL PROP') AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL'))",p1
+150,TX,use,"p0=PROP_ID, p1=propCategoryCode",,"p1 IN ('A','B','A1','A2','B1','B2')",p1
+151,TX,housing,"p0=PARCELID, p1=USEDSCRP, p2=RESFLRAREA",,p1='Residential' AND try_cast(p2 as double)>0,p1
+152,TX,housing,"p0=pid, p1=stateCodes, p2=imprvMainArea",,"regexp_matches(p1,'(^|,)[AB][0-9]*($|,)') AND try_cast(p2 as double)>0",p1
+160,TX,class,"p0=PARCELID, p1=USEDSCRP, p2=BLDGAREA",,p1='Residential',p1
+203,TX,use,"p0=HCAD_NUM, p1=state_class, p2=impr_value",,"p1 in ('A1','A2','A3','A4','B1','B2','B3','B4') AND try_cast(p2 as double)>0",p1
+787,TX,building,"p0=prop_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48041 after geographic validation.,p2<>'',p2
+788,TX,building,"p0=prop_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48213 after geographic validation.,p2<>'',p2
+789,TX,building,"p0=prop_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48227 after geographic validation.,p2<>'',p2
+790,TX,building,"p0=prop_id, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48283 after geographic validation.,p2<>'',p2
+791,TX,building,"p0=PIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48303 after geographic validation.,p2<>'',p2
+792,TX,building,"p0=DBO.Accounts.Parcel_Id, p1=county FIPS, p2=OSM building tag","Retain origins assigned to county FIPS 48401 after geographic validation. Match all 39961 joined rows to the service ID list, then take a single record for each of 38317 distinct TaxParcels.OBJECTID values. Exclude unmatched or ambiguous parcel references.",p2<>'' AND trim(p0)<>'',p2
+793,TX,building,"p0=TAXPIN, p1=county FIPS, p2=OSM building tag",Retain origins assigned to county FIPS 48439 after geographic validation.,p2<>'',p2
+161,UT,building,"p0=PARCEL_ID, p1=County, p2=OSM building tag",,"p2<>'' AND (upper(trim(p1)) not in ('UTAH','UTAH COUNTY') AND (upper(replace(p1,' ','')) NOT IN ('SALTLAKE','SALTLAKECOUNTY') OR p0 NOT IN (SELECT p0 FROM read_parquet('nat/raw/242/*.parquet'))))",p2
+228,UT,housing,"p0=PARCEL_NO, p1=Residential_Units",,try_cast(p1 as double)>0,'Residential units'
+242,UT,use,"p0=parcel_id, p1=property_type, p2=tax_class1",,"p1 IN ('102', '103', '104', '106', '110', '111', '112', '113', '114', '115', '116', '118', '119', '120', '142', '150', '160', '199')",p1
+162,VA,building,"p0=VGIN_QPID, p1=LOCALITY, p2=OSM building tag",,"p2<>'' AND (not contains(upper(p1),'FAIRFAX'))",p2
+290,VA,housing,"p0=PARCEL_PIN, p1=LUC_DESC, p2=YRBLT, p3=SFLA",,"(try_cast(p2 as double)>0 OR try_cast(p3 as double)>0) AND NOT regexp_matches(upper(p1), 'VACANT|VAC LAND|VAC LOT|VAC RES|UNDEV|UNIMP|COMMERCIAL|COMMON|GARAGE ONLY|PARKING|SHED|NON.RES|NONRES|HOTEL|MOTEL|STORE|CHURCH|EXEMPT|OFFICE|ASSOC|REMAINDER|RIGHT OF WAY|LAND ONLY|RES LAND|RESIDENTIAL LAND|UTILITY|INDUSTRIAL|OUTBUILDING|OPEN SPACE|CLUBHOUSE|SKILLED NURS|CEMETERY|FUTURE|HOMESITE ONLY|CONDO LAND|NO IMP|SCHOOL|PARK LAND|HOSPITAL')",p1
+163,VT,use,"p0=SPAN, p1=TNAME, p2=CAT, p3=RESCODE",,"p2 IN ('R1', 'R2', 'MHL', 'MHU', 'S1', 'S2')",p2
+164,WA,class,"p0=PARCEL_ID_NR, p1=COUNTY_NM, p2=LANDUSE_CD, p3=VALUE_BLDG",,"p2 IN ('11', '12', '13', '14', '15', '18', '19')",p2
+165,WI,class,"p0=STATEID, p1=CONAME, p2=PROPCLASS, p3=IMPVALUE",,"list_contains(string_split(replace(p2,' ',''),','),'1') AND try_cast(p3 as double)>0",p2
+166,WV,building,"p0=GISPID, p1=COUNTY, p2=OSM building tag",,"p2<>'' AND (p1 not in ('02','2','BERKELEY'))",p2
+256,WV,housing,"p0=PARID, p1=LIVING_UNI, p2=LAND_USE, p3=PROPERTY_C",,p3='R' AND try_cast(p1 as double)>0,p2
+167,WY,building,"p0=parcelnb, p1=jurisdicti, p2=OSM building tag",,p2<>'' AND (TRUE),p2

@@ -6,11 +6,11 @@ authors:
   - family-names: "DSouza"
     given-names: "Royce"
     website: "https://github.com/RoyceLeonD"
-version: "2026.12.23"
-date-released: 2026-12-23
+version: "2026.12.20"
+date-released: 2026-12-20
 url: "https://github.com/RoyceLeonD/heartaccess"
 repository-code: "https://github.com/RoyceLeonD/heartaccess"
-abstract: "Independent U.S. analysis of modeled travel to ACHA-listed sites and individually accredited centers. The study reports residential parcel summaries, equal-area estimates for ZIP areas without parcel data, and a separate Census housing comparison."
+abstract: "Independent U.S. analysis of modeled travel to ACHA-listed sites and individually accredited centers. The study reports residential parcel summaries and a separate Census housing comparison."
 keywords:
   - congenital heart disease
   - accessibility

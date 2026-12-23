@@ -1,0 +1,75 @@
+name: Publish HeartAccess
+on:
+  workflow_dispatch:
+    inputs:
+      destination:
+        description: Check credentials, upload a Pages preview, publish production or publish the release archive
+        required: true
+        default: check
+        type: choice
+        options:
+          - check
+          - preview
+          - production
+          - github-release
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: heartaccess-publication
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/verify.yml
+  pages:
+    if: inputs.destination != 'github-release'
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check the Pages project without deploying
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -eu
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::Add the Cloudflare account ID and Pages Edit token in Actions secrets"; exit 1; }
+          curl -fsS --header "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/heartaccess" |
+            jq -e '.success and .result.name == "heartaccess" and .result.production_branch == "main"'
+      - name: Retrieve the exact tested archive
+        if: inputs.destination != 'check'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "${{ github.run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          sha256sum --check SHA256SUMS
+          unzip -q 'HeartAccess-*.zip' -d site
+      - name: Publish to Cloudflare Pages
+        if: inputs.destination != 'check'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=heartaccess --branch=${{ inputs.destination == 'production' && 'main' || 'preview' }} --commit-hash=${{ github.sha }}
+  release:
+    if: inputs.destination == 'github-release'
+    needs: verify
+    permissions:
+      actions: read
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Publish the tested static archive and SHA-256 file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download "${{ github.run_id }}" --repo "$GITHUB_REPOSITORY" --name heartaccess-static
+          sha256sum --check SHA256SUMS
+          archive=$(find . -maxdepth 1 -name 'HeartAccess-*.zip' -print -quit)
+          version=$(unzip -p "$archive" data/manifest.json | jq -er .snapshot)
+          gh release create "atlas-$version-${GITHUB_SHA:0:8}" "$archive" SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "HeartAccess $version" \
+            --notes "Static access atlas and aggregate data. Refer to METHODOLOGY.md and data/credits.csv for scope and source terms."

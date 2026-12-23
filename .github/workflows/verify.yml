@@ -10,10 +10,32 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Verify repository boundaries and study invariants
-        run: python3 -m unittest discover -s tests -v
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Check data, compile the routing model and build the map
+        run: |
+          python3 -m compileall -q datasets services scripts
+          make verify routing build
+          python3 scripts/package.py
+      - name: Exercise the guide on desktop and mobile
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8000 --bind 127.0.0.1 --directory build/site >build/http.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8000/ -o /dev/null
+          node tests/smoke.mjs http://127.0.0.1:8000/
+          node tests/atlas.mjs http://127.0.0.1:8000/
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: heartaccess-static
+          path: build/release/
+          if-no-files-found: error
+          retention-days: 14
