@@ -89,12 +89,17 @@ def assemble(version, root):
             ordered.extend(rows)
         write_csv(data/'zip_areas.csv',ordered)
         print(basis, len(records), 'state/ZIP rows')
+    from datasets.lookups.discovery import discover
+    from datasets.lookups.geography import generate
     publish(root, meta, version)
+    generate(root, meta, locations)
+    discover(root, meta, locations)
     for name in ('_worker.js', '_routes.json', 'admin-tools.js', 'dx-review.js'):
         shutil.copyfile(ROOT/'site'/name, root/name)
     outputs = [p for p in root.rglob('*') if p.is_file()]
+    check(len(outputs)<=20000,'Pages file count exceeded')
     check(all(p.stat().st_size < 25*1024*1024 for p in outputs),'Oversized web file')
-    check(all(p == root/ARCHIVE or p == root/"_headers" or p.suffix in ('.json','.csv','.bin','.txt','.js','.css','.html') for p in outputs),'Unexpected output')
+    check(all(p == root/ARCHIVE or p == root/"_headers" or p.suffix in ('.xml','.json','.csv','.bin','.txt','.js','.css','.html') for p in outputs),'Unexpected output')
     print('Verified',version,meta['version'],len(outputs),'static files')
 
 
