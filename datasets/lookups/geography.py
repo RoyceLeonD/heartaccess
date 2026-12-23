@@ -68,7 +68,7 @@ def document(meta, path, title, description, body):
 <script type="application/ld+json">{structured}</script><style>{CSS}</style></head>
 <body><header><nav>{BRAND}<a href="/methodology">Methodology</a></nav></header>
 <main>{body}
-<footer id="citation"><h2>Cite this page</h2><p>{escape(citation)} <a href="{url}">{url}</a></p>
+<footer id="citation"><h2>Cite this page</h2><p>{escape(citation)} {url}</p>
 <p><a href="/data/credits.csv">Source credits</a> · <a href="/data/manifest.json">Data manifest</a> · <a href="/methodology">Methods and limitations</a></p>
 <small>ACHA clinic directory · U.S. Census Bureau · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> via Geofabrik · GeoNames</small>
 </footer></main></body></html>"""
