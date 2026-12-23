@@ -39,11 +39,15 @@ Comments remain in the namespace until the owner removes them.
 ## Embedded reviews
 
 Bind a dedicated D1 database as REVIEW_THREADS and apply scripts/threads.sql.
-The toolbar loads only on the authenticated atlas. Mark Up selects up to
-eight objects. Open Comment to inspect IDs and remove selections. Private
-to owner writes only to KV. All reviewers starts a shared thread in D1.
-Feedback shows the latest 30 active threads. Select a target to locate it,
-or Reply to continue the discussion. Existing private entries stay in KV.
+The toolbar loads only on the authenticated atlas. Use M to toggle Mark Up
+and C to open Comment. The two controls operate independently. Pick up to
+eight objects. Select again or use a chip to remove a target. Numbered boxes
+stay attached while the draft is open or minimized. Escape closes the popup
+or exits markup. Send with Command+Enter on Mac or Ctrl+Enter on Windows and
+Linux. All new toolbar comments are shared with authenticated reviewers.
+Earlier private feedback stays in KV. Feedback shows the latest 30 active
+threads. Select a target to locate it or Reply to continue the discussion.
+Use the question mark on the toolbar to replay the first-use guide.
 
 The review adapter maps state codes, state-specific five-digit ZIP areas,
 clinic IDs and corresponding table rows to stable keys after each redraw.
