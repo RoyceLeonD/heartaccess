@@ -2,6 +2,9 @@
 from collections import Counter
 from html import escape
 import hashlib
+import json
+import os
+import subprocess
 import re
 import zipfile
 
@@ -62,9 +65,42 @@ def methods(root, meta, version):
     (root/'methodology.html').write_text(body)
 
 
+def optimize(root, meta):
+    """Publish a readable default view and cache only public release files."""
+    (root/'unpack.js').write_bytes((ROOT/'site/unpack.js').read_bytes())
+    national=json.loads((root/'data/housing/national.json').read_text())[0]
+    coverage=100*national['covered_areas']/national['area_count']
+    release=hashlib.sha256((root/'data/manifest.json').read_bytes()).hexdigest()[:16]
+    page=root/'index.html'
+    markup=page.read_text().replace('<html lang="en">',f'<html lang="en" data-release="{release}">')
+    markup=markup.replace('Opening the adult congenital heart care atlas…',
+        f"{national['records']:,} housing units across {national['covered_areas']:,} ZIP areas in 50 states and D.C.")
+    markup=markup.replace('<p id="basisHelp"></p>',f'<p id="basisHelp"><strong>{coverage:.1f}% of ZIP areas represented.</strong> Each Census block’s drive is weighted by its 2020 housing count. Compare states on the same basis.</p>')
+    base='https://heartaccess.org/'
+    schema={'@context':'https://schema.org','@type':'Dataset','name':'HeartAccess',
+        'url':base,'version':meta['version'],'dateModified':meta['snapshot'],
+        'description':'Modeled drive times and distances to adult congenital heart care in the United States by state and ZIP area.',
+        'measurementTechnique':base+'methodology.html',
+        'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':base+'data/'+name}
+                        for name in ('housing/national.csv','housing/states.csv','housing/zip_areas.csv','states.csv','zip_areas.csv')]}
+    page.write_text(markup.replace('</head>','<script type="application/ld+json">'+json.dumps(schema).replace('<',r'\u003c')+'</script></head>'))
+    (root/'_headers').write_text("""/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/shapes/*
+  Cache-Control: public, max-age=86400
+/data/*
+  Cache-Control: public, max-age=900
+""")
+    # The manifest is fetched with cache:no-cache. Changing it keys all new requests.
+    if os.environ.get('HEARTACCESS_ESBUILD'):
+        files=[str(root/name) for name in (*SITE,'unpack.js') if name.endswith(('.js','.css'))]
+        subprocess.run([os.environ['HEARTACCESS_ESBUILD'],*files,'--minify','--target=es2022',
+                        '--allow-overwrite','--outdir='+str(root)],check=True)
+
+
 def version_interface(root):
     """Keep each page's CSS and complete ES module graph on one build."""
-    resources = {name:(root/name).read_bytes() for name in SITE if name.endswith(('.js','.css'))}
+    resources = {name:(root/name).read_bytes() for name in (*SITE,"unpack.js") if name.endswith(('.js','.css'))}
     identity = hashlib.sha256()
     for name,content in sorted(resources.items()):
         identity.update(name.encode() + b'\0' + hashlib.sha256(content).digest())
@@ -85,6 +121,7 @@ def version_interface(root):
 
 def publish(root, meta, version):
     methods(root, meta, version)
+    optimize(root, meta)
     version_interface(root)
     names = list(PUBLIC_TABLES)
     if meta.get('estimates'):
@@ -105,3 +142,4 @@ def publish(root, meta, version):
     with zipfile.ZipFile(path) as archive:
         check(archive.testzip() is None and set(archive.namelist()) == set(entries), path)
     print('Data archive', version, len(entries), 'files', path.stat().st_size, 'bytes')
+

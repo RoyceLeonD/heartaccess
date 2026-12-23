@@ -21,7 +21,7 @@ if meta['version'] != manifest['lookup_id']:
 path = dest/f'HeartAccess-{version}.zip'
 with zipfile.ZipFile(path,'w') as out:
     for f in paths:
-        if f.is_symlink() or (f != site/'HeartAccess-data.zip' and f.suffix not in {'.js','.html','.css','.csv','.json','.bin','.txt'}):
+        if f.is_symlink() or (f != site/'HeartAccess-data.zip' and f != site/'_headers' and f.suffix not in {'.js','.html','.css','.csv','.json','.bin','.txt'}):
             raise SystemExit('Unexpected file: '+f.name)
         entry=zipfile.ZipInfo(str(f.relative_to(site)), (1980,1,1,0,0,0))
         entry.external_attr=0o100644 << 16
@@ -33,3 +33,4 @@ with path.open('rb') as f:
     checksum=hashlib.file_digest(f,'sha256').hexdigest()
 (dest/'SHA256SUMS').write_text(f'{checksum}  {path.name}\n')
 print(path.name,len(paths),'entries',checksum)
+

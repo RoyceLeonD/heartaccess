@@ -22,15 +22,40 @@ const asID=(st,zip)=>st+'-'+zip
 const clamp=(x,m,M)=>Math.min(M,Math.max(m,x))
 const content=(id,html)=>{$(id).innerHTML=html}
 function message(msg=''){$('status').hidden=!msg;$('status').textContent=msg}
+// Only public, release-specific atlas files use the browser's HTTP cache.
 async function get(url,binary=false){
- const response=await fetch(url,{cache:'no-cache'})
- if(!response.ok)throw Error(url)
- if(!binary)return response.json()
- return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json()
+ const manifest=url==='./data/manifest.json'
+ const path=manifest?url:url+'?v='+encodeURIComponent(document.documentElement.dataset.release||'dev')
+ for(let attempt=0;attempt<2;attempt++){
+  try{
+   const response=await fetch(path,{cache:manifest?'no-cache':attempt?'reload':'default',signal:AbortSignal.timeout(20000)})
+   if(!response.ok)throw Error(url)
+   if(!binary)return await response.json()
+   return await unpack(await response.arrayBuffer())
+  }catch(error){
+   if(attempt)throw error
+   await new Promise(resolve=>setTimeout(resolve,300))
+  }
+ }
+}
+async function unpack(bytes){
+ // Keep a copy for origin policies and browsers that block worker startup.
+ let worker
+ try{
+  worker=new Worker(new URL('./unpack.js',import.meta.url))
+  return await new Promise((resolve,reject)=>{
+   const timer=setTimeout(reject,8000)
+   worker.onmessage=e=>{clearTimeout(timer);e.data.ok?resolve(e.data.value):reject()}
+   worker.onerror=e=>{e.preventDefault();clearTimeout(timer);reject()}
+   worker.postMessage(bytes)
+  })
+ }catch{
+  return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json()
+ }finally{worker?.terminate()}
 }
 const bin=k=>get('./shapes/'+k+'.bin',true)
 const parts=['#d0f1dd','#67ccaf','#149b93','#206981','#35295b'].map(x=>x.substring(1).match(/../g).map(p=>parseInt(p,16)))
-let meta,us,states,polys,borders,labels,clinics,places=[],gaz={},ST='US',Z='',source=[],layer={},data={},zipIndex={},active='accredited',sort='records',desc=true,page=0,tbl=[],run=0,zoom=1,ux=500,uy=303,pin=null,shapeMap={},focusList=[],focusIdx=-1,filter='',siteCache={},placesReady
+let meta,us,states,polys,borders={},labels,clinics={},places=[],gaz={},ST='US',Z='',source=[],layer={},data={},zipIndex={},active='accredited',sort='records',desc=true,page=0,tbl=[],run=0,zoom=1,ux=500,uy=303,pin=null,shapeMap={},focusList=[],focusIdx=-1,filter='',siteCache={},placesReady
 let streetRecord='',countyStats={}
 let gapIndex={},gridRows={},showGaps=!housing&&options.get('gaps')!=='off'
 const isGrid=r=>r?.cohort==='zip_grid_1km'
@@ -217,7 +242,7 @@ async function navigate(st='US',z='',push=true,where=null,phrase=''){
  const seq=++run;hideMatches();$('tip').hidden=true;message();$('loading').hidden=false
  try{
   let prev=ST,vals,geos,extra
-  if(st!=='US'){await placesReady;[geos,vals,extra]=await getState(st)}
+  if(st!=='US'){[[geos,vals,extra]]=await Promise.all([getState(st),loadDetails()])}
   if(seq!==run)return
   if($('dialog').open)$('dialog').close()
   ST=st;Z=z;pin=where;streetRecord=phrase;currentStep=0
@@ -322,7 +347,7 @@ function address(query){
 }
 async function locate(lat,lon){
  try{
-  await placesReady;hideMatches()
+  await loadDetails();hideMatches()
   let ctx=document.createElement('canvas').getContext('2d')
   for(let st in borders){
    let [x,y]=project(st,lat,lon);if(x<0||x>1000||y<0||y>606)continue
@@ -483,7 +508,11 @@ function init(){
  $('previous').onclick=()=>{if(page>0){page--;renderTable()}};$('next').onclick=()=>{page++;renderTable()}
  $('thead').onclick=e=>{let k=e.target.closest('[data-sort]')?.dataset.sort;if(k){desc=k===sort?!desc:k!=='area';sort=k;page=0;renderTable()}}
  $('tbody').onclick=e=>{let k=e.target.closest('[data-area]')?.dataset.area;if(k){ST==='US'?navigate(k):navigate(ST,k);window.scrollTo({top:0,behavior:'smooth'})}}
- $('query').oninput=suggest;$('query').onfocus=suggest
+ const search=()=>{
+  suggest()
+  if(!places.length)loadPlaces().catch(()=>message('Postal lookup unavailable. Try again or select a state.'))
+ }
+ $('query').oninput=search;$('query').onfocus=search
  $('query').onkeydown=e=>{
   if(e.key==='Escape')hideMatches()
   if(e.key==='Enter'&&focusList.length){e.preventDefault();chooseMatch(Math.max(0,focusIdx))}
@@ -541,16 +570,25 @@ function init(){
  })
  setInterval(async()=>{if(document.hidden)return;try{let n=await get('./data/manifest.json');if(n.version!==meta.version)message('A newer data release is available. Reload to use it.')}catch{}},300000)
 }
-async function boot(){
- $('loading').hidden=false
- const [m,u,r,geo,l,cl,bs,cov]=await Promise.all([get('./data/manifest.json'),get(endpoint+'national.json'),get(endpoint+'states.json'),bin('us'),get('./shapes/labels.json'),get('./data/clinics.json'),bin('states'),get('./data/coverage.json').catch(()=>({}))])
- meta=m;countyStats=cov;us=u[0];states=Object.fromEntries(r.map(i=>[i.state,i]));polys=geo;labels=l;clinics=Object.fromEntries(cl.map(c=>[c.clinic_id,c]));borders=bs
- $('revision').textContent=housing?(meta.housing?fmt(meta.housing.blocks)+' Census blocks':'2020 Census housing'):fmt(meta.sources)+' parcel sources'
- placesReady=bin('places').then(a=>{
+let detailRequest
+function loadDetails(){
+ return detailRequest??=Promise.all([bin('states'),get('./data/clinics.json'),loadPlaces()])
+ .then(([bs,cl])=>{borders=bs;clinics=Object.fromEntries(cl.map(c=>[c.clinic_id,c]))})
+ .catch(error=>{detailRequest=null;throw error})
+}
+function loadPlaces(){
+ return placesReady??=bin('places').then(a=>{
   places=a;gaz={}
   for(let t of a){gaz[asID(t[1],t[0])]=t;t.push(strip(t[2]+' '+t[1]),strip(t[3]+' '+t[1]))}
   if(document.activeElement===$('query'))suggest()
- })
+ }).catch(error=>{placesReady=null;throw error})
+}
+async function boot(){
+ $('loading').hidden=false
+ const [m,u,r,geo,l,cov]=await Promise.all([get('./data/manifest.json'),get(endpoint+'national.json'),get(endpoint+'states.json'),bin('us'),get('./shapes/labels.json'),housing?{}:get('./data/coverage.json').catch(()=>({}))])
+ meta=m;countyStats=cov;us=u[0];states=Object.fromEntries(r.map(i=>[i.state,i]));polys=geo;labels=l
+ $('revision').textContent=housing?(meta.housing?fmt(meta.housing.blocks)+' Census blocks':'2020 Census housing'):fmt(meta.sources)+' parcel sources'
  init()
 }
 boot().catch(e=>{message('Data could not load. Reload this page to retry.');$('loading').hidden=true;console.error(e)})
+

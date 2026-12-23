@@ -21,3 +21,9 @@ dialog{color:var(--dark);width:min(94vw,620px);border:0;border-radius:14px;paddi
 @media(max-width:900px){.basis{display:block}.basis .seg{max-width:34rem;width:100%}.basis .seg button{flex:1}.basis p{margin-top:9px}}
 @media(max-width:440px){.basis .seg button{font-size:.83rem;padding:4px}.basis p{font-size:.89rem}}
 @media(max-width:355px){.basis .seg button{white-space:normal}}
+
+
+.skip{position:absolute;left:8px;top:8px;z-index:100;background:white;padding:12px;transform:translateY(-150%)}
+.skip:focus{transform:none}
+:focus-visible{outline:3px solid #075fa3;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}

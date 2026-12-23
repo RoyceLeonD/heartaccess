@@ -3,7 +3,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HeartAccess · Travel to adult congenital heart care</title>
 <meta name="description" content="Explore the driving distance and time from U.S. Census housing units and residential parcels to ACHA-listed clinics and accredited centers by state and ZIP area.">
+<link rel="canonical" href="https://heartaccess.org/">
 <link rel="stylesheet" href="./style.css">
+<link rel="modulepreload" href="./app.js">
 <link rel="stylesheet" href="./guide.css">
 <link rel="stylesheet" href="./journey.css">
 <link rel="stylesheet" href="./reader.css">
@@ -17,8 +19,9 @@
 <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
 <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m16.6 7.4-3.1 6.1-6.1 3.1 3.1-6.1z"/></symbol>
 </svg>
+<a class="skip" href="#comparison" onclick="event.preventDefault();document.getElementById('comparison').focus()">Skip to comparison table</a>
 <header><div class="wrap nav">
-<button class="brand" id="home" aria-label="United States overview"><svg viewBox="0 0 38 40" fill="none" aria-hidden="true"><path fill="#006D66" d="M19 39C15 35 2 22 2 16.5a17 16.5 0 1 1 34 0C36 23 23 36 19 39Z"/><path d="M6 17h7l3-7 5 14 3-7h8" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>HeartAccess</button>
+<button class="brand" id="home" aria-label="HeartAccess United States overview"><svg viewBox="0 0 38 40" fill="none" aria-hidden="true"><path fill="#006D66" d="M19 39C15 35 2 22 2 16.5a17 16.5 0 1 1 34 0C36 23 23 36 19 39Z"/><path d="M6 17h7l3-7 5 14 3-7h8" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>HeartAccess</button>
 <div class="lookup" id="lookup">
 <svg class="icon"><use href="#find"/></svg>
 <input type="search" id="query" aria-label="Find a location" autocomplete="off" placeholder="Search state, city, ZIP or coordinates" role="combobox" aria-expanded="false" aria-controls="matches" aria-autocomplete="list">
@@ -26,10 +29,10 @@
 <div id="matches" role="listbox" hidden></div></div>
 <div class="actions"><a class="repoLink" href="https://github.com/RoyceLeonD/heartaccess" target="_blank" rel="noopener" title="Open the HeartAccess repository on GitHub in a new tab">GitHub<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><button id="cite" class="outline" aria-haspopup="dialog" title="Cite the study or this page"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button><button class="primary" id="export" title="Comprehensive exports" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Exports</button></div>
 </div></header>
-<main class="wrap">
+<main id="atlas" class="wrap" tabindex="-1">
 <div id="status" class="status" hidden role="status"></div>
 <div class="head"><div>
-<div id="trail" class="trail"></div>
+<div id="trail" class="trail"><strong>Adult congenital heart care</strong></div>
 <h1 id="title">United States</h1>
 <p id="lead">Opening the adult congenital heart care atlas…</p>
 </div>
@@ -66,11 +69,11 @@
 <aside class="card" id="details" aria-live="polite"></aside>
 </div>
 <div class="sectiontitle"><div><h2 id="tableTitle">State comparison</h2><p id="tableNote"></p></div><div class="filters"><label id="emptyopt" class="toggle" hidden><input type="checkbox" id="empty"> Include uncovered areas</label><input id="filter" type="search" placeholder="Filter states" aria-label="Filter comparison table"></div></div>
-<div class="tablewrap card"><div><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+<div class="tablewrap card"><div><table id="comparison" tabindex="-1" aria-labelledby="tableTitle"><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
 <div class="pager"><span id="showing"></span><button id="previous" class="outline">Previous</button><button id="next" class="outline">Next</button></div>
 </div>
 <p class="fine">Each parcel record has equal weight. The estimates describe covered records and can differ from household or population access. Coverage and assessment dates vary by jurisdiction. ZIP areas are Census approximations of postal ZIP codes.</p>
-<footer><div>Independent analysis of the <a href="https://www.achaheart.org/your-heart/resources/clinic-directory/" target="_blank" rel="noopener">ACHA directory</a> · <span id="release"></span> · <span id="revision"></span> · <a href="https://heartaccess.org/admin" rel="noreferrer">Admin login</a></div>
+<footer><div><a href="./methodology.html">Methodology</a> · <a href="./data/housing/states.csv">State data (CSV)</a> · <a href="./data/housing/zip_areas.csv">ZIP area data (CSV)</a> · <a href="./data/manifest.json">Data manifest (JSON)</a></div><div>Independent analysis of the <a href="https://www.achaheart.org/your-heart/resources/clinic-directory/" target="_blank" rel="noopener">ACHA directory</a> · <span id="release"></span> · <span id="revision"></span> · <a href="https://heartaccess.org/admin" rel="noreferrer">Admin login</a></div>
 <div>Roads and buildings <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> via Geofabrik · Boundaries from the U.S. Census Bureau · Localities from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> · <button class="jump" data-section="sources">Data sources</button> · <a href="./data/credits.csv">Source credits</a></div>
 <div>Data provided by Ottawa County, Michigan (Geospatial Insights &amp; Solutions). Retrieved December 19, 2026, filtered and combined with route estimates. Includes County of Sonoma, Oregon Metro RLIS and the Indiana GIS Data Harvest Program.</div></footer>
 </main>
