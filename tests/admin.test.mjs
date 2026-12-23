@@ -7,10 +7,11 @@ if(!crypto.subtle.timingSafeEqual) crypto.subtle.timingSafeEqual=(a,b)=>timingSa
 test('private HeartAccess review session and scoped submission',async()=>{
   const origin='https://heartaccess.org'
   const password=randomBytes(32).toString('base64url')
+  const inbox=new Map()
   const env={ADMIN_SESSION_KEY:randomBytes(32).toString('base64url'),
     ADMIN_USERS:JSON.stringify({alice:createHash('sha256').update('alice:'+password).digest('hex')}),
     ASSETS:{fetch:async()=>new Response('<body>atlas</body>')},
-    DX_STUDIO_URL:'https://dx.test/app/dx/',DX_FEEDBACK_URL:'https://dx.test/api/intake/heartaccess',DX_FEEDBACK_TOKEN:'private'}
+    REVIEW_INBOX:{put:async(k,v)=>inbox.set(k,JSON.parse(v))}}
   const get=(path,cookie='')=>worker.fetch(new Request(origin+path,{headers:{cookie}}),env)
   const login=(value)=>worker.fetch(new Request(origin+'/admin/login',{method:'POST',headers:{origin,'content-length':'80'},
     body:new URLSearchParams({user:'alice',password:value})}),env)
@@ -23,18 +24,19 @@ test('private HeartAccess review session and scoped submission',async()=>{
   assert.match(await (await get('/admin',cookie)).text(),/admin-tools.js/)
   assert.doesNotMatch(await (await get('/admin',cookie+'0')).text(),/admin-tools.js/)
   const submit=(from,session)=>worker.fetch(new Request(origin+'/admin/feedback',{method:'POST',
-    headers:{origin:from,cookie:session,'content-type':'application/json'},body:JSON.stringify({target:'useHousing',note:'Improve label'})}),env)
+    headers:{origin:from,cookie:session,'content-length':'52','content-type':'application/json'},body:JSON.stringify({target:'useHousing',note:'Improve label'})}),env)
   assert.equal((await submit('https://bad.test',cookie)).status,403)
   assert.equal((await submit(origin,'')).status,401)
-  const prior=globalThis.fetch
-  try {
-    globalThis.fetch=async(url,init)=>{
-      assert.equal(url,env.DX_FEEDBACK_URL)
-      assert.equal(JSON.parse(init.body).metadata.heartaccessReviewer,'alice')
-      return Response.json({id:'FB-7'})
-    }
-    assert.deepEqual(await (await submit(origin,cookie)).json(),{link:'https://dx.test/app/dx/?dxFeedback=FB-7'})
-  }finally{globalThis.fetch=prior}
+  const saved=await submit(origin,cookie)
+  assert.equal(saved.status,201)
+  const result=await saved.json()
+  assert.deepEqual(Object.keys(result),['receipt'])
+  assert.equal(inbox.size,1)
+  assert.equal([...inbox.values()][0].receipt,result.receipt)
+  assert.equal([...inbox.values()][0].reviewer,'alice')
+  assert.equal([...inbox.values()][0].target,'useHousing')
+  assert.equal((await get('/admin/feedback',cookie)).status,404)
+  assert.equal((await get('/admin/inbox',cookie)).status,404)
   const logout=await worker.fetch(new Request(origin+'/admin/logout',{method:'POST',headers:{origin,cookie}}),env)
   assert.match(logout.headers.get('set-cookie'),/Max-Age=0/)
   env.ADMIN_USERS='{}'

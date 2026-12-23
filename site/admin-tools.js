@@ -9,14 +9,14 @@ button{cursor:pointer;background:#94f1dd;color:#083932;font-weight:650}
 button:disabled{opacity:.55}a{color:#94f1dd}
 textarea{width:100%;box-sizing:border-box;margin:9px 0;resize:vertical}
 output{display:block;margin-top:12px;color:#c3d6e2;overflow-wrap:anywhere}
-</style><section><header><b>dxStudio · HeartAccess</b><form action="/admin/logout" method="post"><button>Sign out</button></form></header>
-<output role="status">Select an atlas control to review.</output>
-<textarea rows="3" maxlength="2000" aria-label="Feedback" placeholder="What should change?"></textarea>
-<footer><button id="pick">Select element</button><button id="send" disabled>Send to dxStudio</button></footer></section>`
+</style><section><header><b>HeartAccess review</b><form action="/admin/logout" method="post"><button>Sign out</button></form></header>
+<output role="status">Leave a general comment or select an element.</output>
+<textarea rows="3" maxlength="2000" aria-label="Comment" placeholder="What should change? Omit personal health details."></textarea>
+<footer><button id="pick">Select element</button><button id="send" disabled>Submit comment</button></footer></section>`
 document.body.append(host)
 const pick=panel.querySelector('#pick'), send=panel.querySelector('#send'), note=panel.querySelector('textarea'), status=panel.querySelector('output')
 let selecting=false, target=null, highlight=null
-function ready(){send.disabled=!target || !note.value.trim() || selecting}
+function ready(){send.disabled=!note.value.trim() || selecting}
 function toggle(value){
   selecting=value
   pick.textContent=value?'Cancel':'Select element'
@@ -47,16 +47,13 @@ document.addEventListener('click',e=>{
 send.onclick=async()=>{
   send.disabled=pick.disabled=note.disabled=true
   try{
-    const res=await fetch('/admin/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({target,note:note.value})})
+    const res=await fetch('/admin/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({target:target || 'atlas',note:note.value})})
     if(!res.ok) throw Error()
-    const link=document.createElement('a')
-    link.href=(await res.json()).link
-    link.textContent='Open feedback in dxStudio ↗'
-    link.rel='noreferrer'
-    link.target='_blank'
-    status.replaceChildren(link)
+    const {receipt}=await res.json()
+    if (!receipt) throw Error()
+    status.textContent='Comment received · '+receipt.slice(0,8)
     target=null
     note.value=''
-  }catch{status.textContent='Submission unconfirmed. Check dxStudio before retrying.'}
+  }catch{status.textContent='Could not confirm submission. Your draft is still here.'}
   finally{pick.disabled=note.disabled=false;ready()}
 }

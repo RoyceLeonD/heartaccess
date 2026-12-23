@@ -65,7 +65,7 @@ export default {
     catch { return reply('Admin access unavailable.',503) }
     if (user instanceof Response) return user
     if (url.pathname === '/admin' && request.method === 'GET') {
-      const page = await env.ASSETS.fetch(new URL('/',url))
+      const page = await env.ASSETS.fetch(new Request(new URL('/',url)))
       if (!page.ok) return reply('Atlas unavailable',503)
       return new Response((await page.text()).replace('</body>', '<script type="module" src="/admin-tools.js"></script></body>'),
         {headers:{...headers,'content-type':'text/html; charset=utf-8'}})
@@ -73,30 +73,17 @@ export default {
     if (url.pathname !== '/admin/feedback' || request.method !== 'POST') return reply('Not found',404)
     if (request.headers.get('origin') !== url.origin ||
         !request.headers.get('content-type')?.startsWith('application/json')) return reply('Forbidden',403)
-    if (!env.DX_STUDIO_URL?.startsWith('https://') || !env.DX_FEEDBACK_URL?.startsWith('https://') || !env.DX_FEEDBACK_TOKEN) return reply('Feedback integration not configured.',503)
-    if (Number(request.headers.get('content-length')) > 8192) return reply('Report too large',413)
+    if (!env.REVIEW_INBOX) return reply('Comments unavailable.',503)
+    if (Number(request.headers.get('content-length') || Infinity) > 16384) return reply('Report too large',413)
     const data = await request.json().catch(()=>null)
     if (typeof data?.note !== 'string' || !data.note.trim() || data.note.length > 2000 ||
-        !/^[a-zA-Z][\w-]{0,79}$/.test(data?.target || '') || typeof data.target !== 'string') return reply('Invalid report',400)
-    const target = {sel:'#'+data.target,componentId:'heartaccess.'+data.target, label:data.target}
-    const body = {title:'HeartAccess · '+data.note.trim().slice(0,90),body:data.note.trim(),
-      targets:[target],metadata:{heartaccessReviewer:user,note:data.note.trim(),source:'https://heartaccess.org/',targets:[target]}}
-    try {
-      const result = await fetch(env.DX_FEEDBACK_URL,{method:'POST',redirect:'error',
-        headers:{'Content-Type':'application/json',Authorization:'Bearer '+env.DX_FEEDBACK_TOKEN},
-        body:JSON.stringify(body),signal:AbortSignal.timeout(10000)})
-      if (result.ok) {
-        const value = await result.json()
-        const id = value.feedback?.id ?? value.data?.feedback?.id ?? value.data?.id ?? value.id
-        if (id && /^[a-zA-Z0-9_-]{1,128}$/.test(id)) {
-          const link = new URL(env.DX_STUDIO_URL)
-          if (link.protocol === 'https:') {
-            link.searchParams.set('dxFeedback',id)
-            return Response.json({link:link.href},{headers})
-          }
-        }
-      }
-    } catch { /* Never expose upstream errors or repeat a write. */ }
-    return reply('Check dxStudio before resubmitting.',502)
+        typeof data.target !== 'string' || !/^[a-zA-Z][\w-]{0,79}$/.test(data.target)) return reply('Invalid report',400)
+    const receipt=crypto.randomUUID()
+    const submitted=new Date().toISOString()
+    const entry={receipt,submitted,reviewer:user,target:data.target,note:data.note.trim()}
+    try{
+      await env.REVIEW_INBOX.put('feedback:'+submitted+':'+receipt, JSON.stringify(entry))
+      return Response.json({receipt},{status:201,headers})
+    }catch{return reply('Could not confirm submission.',503)}
   },
 }
