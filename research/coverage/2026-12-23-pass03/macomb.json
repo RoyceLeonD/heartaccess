@@ -1,0 +1,53 @@
+{
+  "url": "https://services6.arcgis.com/K0qS4r8AEJxrE8em/arcgis/rest/services/Macomb_County_Parcel_Data/FeatureServer/10",
+  "item": "e073e8402b3544628d684719c5cd79d1",
+  "revision": {
+    "lastEditDate": 1795890980115,
+    "schemaLastEditDate": 1795890980115,
+    "dataLastEditDate": 1795890980115
+  },
+  "count": 333069,
+  "oid_sha256_le64": "5eb346bcaaac7a9e3c7a4da96ba28c1eefc7bd72996f30cb558c7e7fbb36c273",
+  "pages": 167,
+  "invalid_geometry": 3,
+  "GlobalID_invalid": 0,
+  "GlobalID_duplicate_rows": 0,
+  "TAX_ID_invalid": 18,
+  "TAX_ID_duplicate_rows": 26,
+  "ambiguous_hits": 5598,
+  "unique_interior_ways": 97238,
+  "lots_with_building_and_key": 93686,
+  "failed_county_ok": 37,
+  "failed_zip_ok": 249,
+  "failed_block_ok": 18,
+  "unassigned_zcta": 0,
+  "zero_housing": 18,
+  "published_collisions": 0,
+  "baseline_replayed": 201484,
+  "records": 93387,
+  "status": {
+    "0": 93382,
+    "12": 4,
+    "2": 1
+  },
+  "zctas": 38,
+  "new_national": 35,
+  "new_with_pairs": 35,
+  "gap_p50_p95_m": [
+    24,
+    31
+  ],
+  "tags": {
+    "house": 90982,
+    "detached": 2107,
+    "apartments": 212,
+    "semidetached_house": 45,
+    "residential": 27,
+    "terrace": 7,
+    "static_caravan": 6,
+    "cabin": 1
+  },
+  "grid_overlap": 35,
+  "fewer_pairs": 7,
+  "thin_grid_replacements": 7
+}

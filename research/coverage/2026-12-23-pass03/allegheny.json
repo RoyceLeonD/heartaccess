@@ -1,0 +1,45 @@
+{
+  "disposition": "quarantine",
+  "shape_count": 587066,
+  "roll": {
+    "resource": "65855e14-549e-4992-b5be-d629afc676fa",
+    "version": [
+      "2026-12-01T05:57:36.254363",
+      "1619ee3892349f4c074689789544f1eb"
+    ],
+    "rows": 584996,
+    "distinct_parid": 584996,
+    "repeated_rows": 0,
+    "missing": 0,
+    "id_gaps": 2582050
+  },
+  "invalid_geometry": 63,
+  "nonunique_or_bad_pin": 1653,
+  "residential_roll": 407110,
+  "matched": 407063,
+  "unmatched_screened_roll": 47,
+  "ambiguous_outside_or_shared": 439,
+  "failed_county_ok": 228,
+  "failed_zip_ok": 5010,
+  "failed_block_ok": 320,
+  "unassigned_zcta": 0,
+  "zero_housing": 275,
+  "published_collisions": 0,
+  "baseline_replayed": 278324,
+  "records": 401232,
+  "status": {
+    "0": 401167,
+    "2": 54,
+    "12": 11
+  },
+  "zctas": 114,
+  "new_national": 99,
+  "new_with_pairs": 99,
+  "gap_p50_p95_m": [
+    25,
+    53
+  ],
+  "grid_overlap": 99,
+  "fewer_pairs": 0,
+  "thin_grid_replacements": 3
+}

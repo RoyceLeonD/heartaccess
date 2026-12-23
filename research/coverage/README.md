@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 23, 2026 · Pass 02 complete · Research only**
+**December 23, 2026 · Pass 03 complete · Research only**
 
-[Pass 02 results and next work](2026-12-23-pass02/README.md) supersede the queue below. San Francisco adds 128,357 experimental route pairs across 25 previously unrepresented parcel ZCTAs. Keep the existing grid visible. Macomb is partially inventoried. El Paso is the next untouched county. No publication changes.
+[Pass 03 findings, replay and next work](2026-12-23-pass03/README.md) supersede the older queues. Macomb has 93,382 experimental pairs in 38 ZCTAs, 35 new. Preserve seven denser grids. Allegheny is quarantined. No changes to published data or default models.
+
+## Pass 02 archive
+
+[Pass 02 results and next work](2026-12-23-pass02/README.md) superseded the pass 01 queue. San Francisco adds 128,357 experimental route pairs across 25 previously unrepresented parcel ZCTAs. Keep the existing grid visible. Macomb is partially inventoried. El Paso is the next untouched county. No publication changes.
 
 ## Pass 01 archive
 
