@@ -7,13 +7,12 @@ requests. A static file server cannot sign users in.
 
 ## Set up production
 
-1. Deploy the matching dxStudio FastAPI intake. Expose only its HTTPS POST
-   /api/intake/heartaccess to this integration. Set DX_FEEDBACK_URL to that
-   URL and DX_STUDIO_URL to the SSO-protected dxStudio UI root in Pages.
-2. Generate two independent secrets with crypto.randomBytes(32).toString('base64url')
-   in Node. Set one as ADMIN_SESSION_KEY. Put the second in DX_FEEDBACK_TOKEN
-   and the private operator's DX_HEARTACCESS_TOKEN. Use secret storage, never
-   static assets, workflow output or repository files.
+1. Bind a private Workers KV namespace as REVIEW_INBOX in Pages production.
+   The Pages worker has no route to read feedback. Review entries in the
+   Cloudflare dashboard using your own administrative account.
+2. Generate an independent random session secret with
+   crypto.randomBytes(32).toString('base64url') in Node and store it as
+   ADMIN_SESSION_KEY in the Pages secret store.
 3. Run node scripts/issue-admin.mjs alice in a private terminal. Send only the
    resulting username and password to that person privately. Add the generated
    JSON entry to the ADMIN_USERS secret, preserving the other users. Maintain
@@ -32,10 +31,7 @@ account rotation/removal, or rotation of the session key.
 
 ## Reviewer scope
 
-Select a control with an ID and enter a note. The worker sends the control
-identifier, note, reviewer username and fixed site context. Never include
-patient details. The page does not send search values, screenshots, cookies
-or location history. The returned feedback link requires separate dxStudio
-access. A reviewer cannot publish atlas changes, access the private operator
-or create board tickets using HeartAccess credentials alone. After an
-uncertain submission, check with the operator before resending.
+Reviewers submit general or element-specific comments. The private entry
+contains the note, control ID, username, time, and a receipt UUID. Only the
+receipt is returned. No browser or server connection to any tracker is needed.
+Comments remain in the namespace until the owner removes them.
