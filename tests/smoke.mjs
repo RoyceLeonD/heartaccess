@@ -76,6 +76,7 @@ async function run(browser,grid,width,height) {
     await page.goto(base.href+'?basis=parcels')
     await el('#details h2').waitFor()
     assert.equal(await el('dialog[open]').count(),0)
+    assert.ok(await el('header .repoLink').isVisible())
     assert.equal(await el('#gapOption').isVisible(),grid)
     await el('#regions [data-id=VA]').press('Enter')
     await el('#tbody [data-area="22003"] button').press('Enter')

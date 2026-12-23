@@ -7,6 +7,13 @@ assert.equal(base.hostname, '127.0.0.1')
 const browser=await chromium.launch()
 try {
   const page=await browser.newPage({reducedMotion:'reduce'})
+  const checkRepository=async()=>{
+    const link=page.locator('header').getByRole('link',{name:'GitHub',exact:true})
+    assert.ok(await link.isVisible())
+    assert.equal(await link.getAttribute('href'),'https://github.com/RoyceLeonD/heartaccess')
+    assert.equal(await link.getAttribute('target'),'_blank')
+    assert.ok((await link.getAttribute('rel')).includes('noopener'))
+  }
   const errors=[],assets=new Set()
   page.on('request',r=>{
     if(['script','stylesheet'].includes(r.resourceType()))assets.add(new URL(r.url()).pathname)
@@ -17,6 +24,7 @@ try {
   await page.locator('#title').filter({hasText:'22003'}).waitFor()
   assert.equal(await page.locator('#useHousing').getAttribute('aria-pressed'),'true')
   assert.match(await page.locator('#details').innerText(),/19,769/)
+  await checkRepository()
   assert.equal(await page.locator('header #feeds,#methods').count(),0)
   await page.locator('#metric').selectOption('extra')
   await page.locator('#cite').click()
@@ -83,6 +91,7 @@ try {
   await page.goto(new URL('?basis=housing#TX/77833',base).href)
   await page.locator('#details').filter({hasText:'10,212'}).waitFor()
   await page.goto(new URL('methodology.html#roads',base).href)
+  await checkRepository()
   assert.equal(await page.locator('.chapters a').count(),10)
   assert.equal(await page.locator('.speeds tbody tr').count(),9)
   assert.doesNotMatch(await page.locator('article').innerText(),/@@/)

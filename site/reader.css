@@ -1,3 +1,14 @@
+.repoLink{display:inline-flex;align-items:center;justify-content:center;gap:2px;padding:5px 7px;min-height:40px;color:var(--dark);font-size:.91rem;font-weight:610;text-decoration:none;white-space:nowrap}
+.repoLink .icon{width:16px;height:16px}
+.repoLink:hover,.repoLink:focus-visible{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.paperBar .repoLink{padding-inline:0}
+@media(max-width:650px){
+ .repoLink{min-height:36px;font-size:.81rem;padding:4px}
+ .repoLink .icon{display:none}
+}
+@media(max-width:370px){
+ .actions .repoLink{font-size:.77rem;padding:3px}
+}
 /* Shared guide, citation and export controls */
 #dialogNav{grid-template-columns:.85fr 1.55fr 1fr .7fr}
 #dialog[data-panel="methods"]{width:min(94vw,790px)}
