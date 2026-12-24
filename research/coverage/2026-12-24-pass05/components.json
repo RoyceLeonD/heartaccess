@@ -1,0 +1,21 @@
+{
+  "block": {
+    "count": 56,
+    "components": 39,
+    "max_nodes": 16,
+    "largest_exposure": 7,
+    "flags": {
+      "0": 56
+    },
+    "units": 2195
+  },
+  "parcel": {
+    "count": 528,
+    "components": 34,
+    "max_nodes": 9,
+    "largest_exposure": 69,
+    "flags": {
+      "0": 528
+    }
+  }
+}

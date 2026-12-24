@@ -1,0 +1,69 @@
+{
+  "layer": {
+    "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/EXTERNAL_tcad_parcel/FeatureServer/0",
+    "item": "6f5f919cf5c948cfaa3b3c326af3fba3",
+    "revision": 1796608571607,
+    "count": 386682,
+    "fields": "OBJECTID_1,PROP_ID,PID_10",
+    "id_sha256": "753f3fd185896f089e267119537c41fe4dd403fb57d24d266c5ae6d25f25eb0a",
+    "pages": 194
+  },
+  "comparison": {
+    "url": "https://gis.traviscountytx.gov/server1/rest/services/Boundaries_and_Jurisdictions/TCAD_public/MapServer/0",
+    "item": "04536aa9d78e41ce8d7da622554b937c",
+    "revision": null,
+    "count": 389622,
+    "fields": "OBJECTID,PROP_ID,geo_id",
+    "id_sha256": "9300f6669e1896883890aa2a298621fe3e87c4d3c3f672146ac8619d1cbe7928",
+    "pages": 195
+  },
+  "primary_duplicate_rows": 463,
+  "secondary_duplicate_rows": 581,
+  "bad_or_repeated": 630,
+  "primary_only": 0,
+  "other_only": 2858,
+  "unique_crosswalk": 379989,
+  "screen_keys": 379977,
+  "invalid_geometry": 48,
+  "ambiguous_hits": 0,
+  "unique_interior_ways": 62564,
+  "lots_with_building_and_key": 49717,
+  "failed_county_ok": 101,
+  "failed_zip_ok": 252,
+  "failed_block_ok": 767,
+  "unassigned_zcta": 0,
+  "zero_housing": 730,
+  "units": 562488,
+  "paired_units": 548982,
+  "zip_disagreement": 730,
+  "prior_key_or_lot": 0,
+  "published_collisions": 0,
+  "baseline_replayed": 454927,
+  "records": 48648,
+  "status": {
+    "0": 48612,
+    "2": 28,
+    "12": 8
+  },
+  "zctas": 54,
+  "new_national": 44,
+  "new_with_pairs": 44,
+  "gap_p50_p95_m": [
+    25,
+    33
+  ],
+  "tags": {
+    "detached": 28325,
+    "house": 18622,
+    "semidetached_house": 586,
+    "apartments": 522,
+    "residential": 398,
+    "terrace": 97,
+    "static_caravan": 95,
+    "cabin": 2,
+    "bungalow": 1
+  },
+  "grid_overlap": 44,
+  "fewer_pairs": 8,
+  "thin_grid_replacements": 10
+}

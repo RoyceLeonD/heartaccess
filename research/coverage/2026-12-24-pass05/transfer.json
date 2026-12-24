@@ -1,0 +1,113 @@
+{
+  "margins": {
+    "under50": {
+      "range": 24,
+      "census": 53
+    },
+    "50to199": {
+      "range": 50,
+      "census": 96
+    },
+    "200plus": {
+      "range": 114,
+      "census": 131
+    }
+  },
+  "by_units": {
+    "under50": {
+      "blocks": 1541,
+      "tracts": 168,
+      "controls": 15779,
+      "raw_joint_pct": 43.6729,
+      "adjusted_joint_pct": 94.0299,
+      "ci95_pct": [
+        92.19,
+        95.5407
+      ],
+      "census_joint_pct": 96.8202,
+      "mean_width_s": 72.465,
+      "census_width_s": 106,
+      "mean_pairs": 1.0078,
+      "miss_pair_pct": 0.0451,
+      "census_miss_pct": 0.2031
+    },
+    "50to199": {
+      "blocks": 398,
+      "tracts": 156,
+      "controls": 19928,
+      "raw_joint_pct": 24.6231,
+      "adjusted_joint_pct": 86.6834,
+      "ci95_pct": [
+        82.7846,
+        90.2202
+      ],
+      "census_joint_pct": 93.2161,
+      "mean_width_s": 144.347,
+      "census_width_s": 192,
+      "mean_pairs": 1.0251,
+      "miss_pair_pct": 0.1765,
+      "census_miss_pct": 0.8934
+    },
+    "200plus": {
+      "blocks": 40,
+      "tracts": 35,
+      "controls": 4303,
+      "raw_joint_pct": 7.5,
+      "adjusted_joint_pct": 97.5,
+      "ci95_pct": [
+        91.8919,
+        100.0
+      ],
+      "census_joint_pct": 100.0,
+      "mean_width_s": 281.05,
+      "census_width_s": 262,
+      "mean_pairs": 1.0,
+      "miss_pair_pct": 0.0,
+      "census_miss_pct": 0.0
+    }
+  },
+  "overall": {
+    "range_hit_pct": {
+      "mean": 92.6225,
+      "ci95": [
+        90.743,
+        94.2316
+      ]
+    },
+    "range_width_s": {
+      "mean": 91.1374,
+      "ci95": [
+        87.4538,
+        95.115
+      ]
+    },
+    "census_hit_pct": {
+      "mean": 96.1597,
+      "ci95": [
+        94.6686,
+        97.291
+      ]
+    },
+    "census_width_s": {
+      "mean": 126.4487,
+      "ci95": [
+        123.4029,
+        129.8489
+      ]
+    },
+    "width_change_s": {
+      "mean": -35.3113,
+      "ci95": [
+        -37.1568,
+        -33.3839
+      ]
+    },
+    "coverage_change_pp": {
+      "mean": -3.5371,
+      "ci95": [
+        -5.1356,
+        -2.0504
+      ]
+    }
+  }
+}

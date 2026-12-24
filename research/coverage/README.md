@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 23, 2026 · Pass 04 complete · Research only**
+**December 24, 2026 · Pass 05 complete · Research only**
 
-[Pass 04 results, replay and next work](2026-12-23-pass04/README.md) supersede the older queues. Santa Clara has 104,950 experimental pairs across 59 ZCTAs, 54 new against the release. Will County remains quarantined after a cross-vintage key failure. Preserve the grid and Census defaults. No active acquisition.
+[Pass 05 results, replay and next work](2026-12-24-pass05/README.md) supersede the older queues. Travis and DeKalb have 66,217 experimental route pairs across 63 previously unrepresented parcel ZCTAs and 19 already represented areas. The Will subset replaces its earlier trial for research comparisons only. Preserve all denser grids. The Sacramento uncertainty test missed the target in midsize blocks. No active acquisition or published changes.
+
+## Pass 04 archive
+
+[Pass 04 results, replay and next work](2026-12-23-pass04/README.md) superseded the pass 03 queue. Santa Clara has 104,950 experimental pairs across 59 ZCTAs, 54 new against the release. Will County remains quarantined after a cross-vintage key failure. Preserve the grid and Census defaults. No active acquisition.
 
 ## Pass 03 archive
 

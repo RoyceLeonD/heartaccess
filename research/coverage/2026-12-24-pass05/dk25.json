@@ -1,0 +1,66 @@
+{
+  "layer": {
+    "url": "https://services2.arcgis.com/IxVN2oUE9EYLSnPE/arcgis/rest/services/Tax_Parcels_2025/FeatureServer/0",
+    "item": "7aa40e4967744cb0abadd6cb0dc23c97",
+    "revision": 1784134766573,
+    "count": 246602,
+    "fields": "OBJECTID,ParcelID,TAXYR,STATUS,PROPERTY_CLASS,LANDUSECODE,BLDG_VALUE",
+    "id_sha256": "95a30b920c784da0e0f15adf6d71b7e453328712505b61b6f03047ec4ca3d227",
+    "pages": 124
+  },
+  "comparison": {
+    "url": "https://dcgis.dekalbcountyga.gov/mapping/rest/services/TaxParcels/FeatureServer/0",
+    "item": "c388629ef4214ee7972dc66201afd3c0",
+    "revision": null,
+    "count": 245755,
+    "fields": "OBJECTID,PARCELID,CLASSCD,CLASSDSCRP,STATUS,ZIP",
+    "id_sha256": "12af8649560f7358e12c89edf48b2c007d7aa23606fb514426755040d5566911",
+    "pages": 123
+  },
+  "primary_duplicate_rows": 1167,
+  "secondary_duplicate_rows": 353,
+  "bad_or_repeated": 1167,
+  "primary_only": 198,
+  "other_only": 163,
+  "unique_crosswalk": 245239,
+  "screen_keys": 216526,
+  "invalid_geometry": 894,
+  "ambiguous_hits": 72,
+  "unique_interior_ways": 19295,
+  "lots_with_building_and_key": 18161,
+  "failed_county_ok": 14,
+  "failed_zip_ok": 319,
+  "failed_block_ok": 56,
+  "unassigned_zcta": 0,
+  "zero_housing": 50,
+  "units": 326101,
+  "paired_units": 320348,
+  "zip_disagreement": 214,
+  "prior_key_or_lot": 0,
+  "published_collisions": 0,
+  "baseline_replayed": 166964,
+  "records": 17624,
+  "status": {
+    "0": 17605,
+    "12": 19
+  },
+  "zctas": 28,
+  "new_national": 19,
+  "new_with_pairs": 19,
+  "gap_p50_p95_m": [
+    28.0,
+    41.0
+  ],
+  "tags": {
+    "house": 15869,
+    "detached": 981,
+    "residential": 429,
+    "terrace": 153,
+    "apartments": 118,
+    "semidetached_house": 73,
+    "bungalow": 1
+  },
+  "grid_overlap": 19,
+  "fewer_pairs": 2,
+  "thin_grid_replacements": 3
+}

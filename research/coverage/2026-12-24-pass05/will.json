@@ -1,0 +1,21 @@
+{
+  "rows": 282294,
+  "valid_old": 282264,
+  "checked": 72034,
+  "invalid": 0,
+  "inside_both": 72034,
+  "ambiguous_or_missing": 0,
+  "overlap_under_99pct": 20,
+  "overlap_under_999permille": 26,
+  "kept": 72008,
+  "baseline_replayed": 284532,
+  "status": {
+    "0": 71781,
+    "2": 149,
+    "12": 78
+  },
+  "zctas": 39,
+  "grid_overlap": 19,
+  "fewer_pairs": 3,
+  "thin_grid_replacements": 3
+}
