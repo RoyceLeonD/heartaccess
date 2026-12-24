@@ -1,0 +1,16 @@
+{
+  "all": {
+    "missing": 486,
+    "near_excluded": 21,
+    "components": 1,
+    "connected_or_labeled": 0,
+    "max_nodes": 2
+  },
+  "strict": {
+    "missing": 3,
+    "near_excluded": 0,
+    "components": 0,
+    "connected_or_labeled": 0,
+    "max_nodes": 0
+  }
+}

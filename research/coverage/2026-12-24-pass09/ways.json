@@ -1,0 +1,56 @@
+{
+  "single_hit": 278260,
+  "matched_lots": 248575,
+  "different_block": 590,
+  "baseline_replayed": 278324,
+  "tags": {
+    "residential": 208092,
+    "house": 33091,
+    "detached": 5896,
+    "semidetached_house": 606,
+    "terrace": 299,
+    "bungalow": 1
+  },
+  "reference_status": {
+    "0": 247956,
+    "2": 21,
+    "12": 8
+  },
+  "centroid_status": {
+    "0": 247943,
+    "2": 28,
+    "12": 14
+  },
+  "centroid_only": 6,
+  "way_only": 19,
+  "common": 247937,
+  "common_blocks": 15444,
+  "common_areas": 112,
+  "baseline_missing": 2990,
+  "clinic_swaps": 226,
+  "clinic_meters": [
+    27.434388574516912,
+    3.0,
+    89.0,
+    394.0
+  ],
+  "clinic_seconds": [
+    2.4250595917511304,
+    0.0,
+    14.0,
+    33.0
+  ],
+  "accredited_swaps": 0,
+  "accredited_meters": [
+    25.591561566042987,
+    3.0,
+    89.0,
+    369.0
+  ],
+  "accredited_seconds": [
+    2.4160169720533844,
+    0.0,
+    14.0,
+    33.0
+  ]
+}

@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 24, 2026 · Pass 08 complete · Research only**
+**December 24, 2026 · Pass 09 complete · Research only**
 
-[Pass 08 results, replay and next work](2026-12-24-pass08/README.md) supersede the earlier queues. In 149 of 233 overlapping state and ZIP areas, parcel counts hide fewer distinct paired cells. Preserve the grid. Orleans has 42 strict experimental pairs in eight areas, held for geometry, dates, terms and independent evidence. The spatial uncertainty model lost 6.06 percentage points versus density on fresh geography. Keep housing and routing defaults unchanged. No active acquisition or published changes.
+[Pass 09 results, replay and next work](2026-12-24-pass09/README.md) supersede the earlier queues. Allegheny has 393,498 experimental parcel pairs, 357,467 in 98 previously unrepresented parcel ZCTAs. Keep these private for date, inventory and terms checks. Preserve all grid cells. Same-lot points reduced accredited error by 9.03 seconds against mapped building proxies on held-out tracts. Six new housing tests found no consistent improvement over the time medoid. No active acquisition or published changes.
+
+## Pass 08 archive
+
+[Pass 08 results, replay and next work](2026-12-24-pass08/README.md) superseded the earlier queues. In 149 of 233 overlapping state and ZIP areas, parcel counts hide fewer distinct paired cells. Preserve the grid. Orleans has 42 strict experimental pairs in eight areas, held for geometry, dates, terms and independent evidence. The spatial uncertainty model lost 6.06 percentage points versus density on fresh geography. Keep housing and routing defaults unchanged. No active acquisition or published changes.
 
 ## Pass 07 archive
 
