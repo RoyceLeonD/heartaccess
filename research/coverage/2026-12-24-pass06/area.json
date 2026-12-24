@@ -1,0 +1,1142 @@
+{
+  "calibration": {
+    "all": {
+      "under50": 17.799569693837945,
+      "50to199": 43.02091352161243,
+      "200plus": 87.26760367465126
+    },
+    "single": {
+      "under50": 8.009369971862442,
+      "50to199": 17.48857786514008,
+      "200plus": 34.67004763443839
+    }
+  },
+  "butler": {
+    "all": {
+      "all": {
+        "blocks": 269,
+        "tracts": 30,
+        "mean": {
+          "margin": 42.3086,
+          "hit": 79.1822,
+          "width": 135.4758,
+          "hit_vs_prior": 1.8587,
+          "hit_vs_stratified": 3.7175,
+          "hit_vs_census": 14.8699,
+          "width_vs_prior": 16.5428,
+          "width_vs_stratified": 17.7546,
+          "width_vs_census": 5.2305
+        },
+        "ci95": {
+          "hit": [
+            71.0055,
+            84.6626
+          ],
+          "hit_vs_prior": [
+            -1.1495,
+            4.8583
+          ],
+          "width_vs_prior": [
+            8.5668,
+            25.2555
+          ],
+          "hit_vs_stratified": [
+            -1.5385,
+            8.0586
+          ],
+          "width_vs_stratified": [
+            8.3746,
+            27.4644
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 207,
+        "tracts": 27,
+        "mean": {
+          "margin": 30.4203,
+          "hit": 84.058,
+          "width": 101.2947,
+          "hit_vs_prior": 2.8986,
+          "hit_vs_stratified": 2.8986,
+          "hit_vs_census": 13.0435,
+          "width_vs_prior": 12.8406,
+          "width_vs_stratified": 16.3188,
+          "width_vs_census": -4.7053
+        },
+        "ci95": {
+          "hit": [
+            76.7854,
+            88.9423
+          ],
+          "hit_vs_prior": [
+            0.3905,
+            6.25
+          ],
+          "width_vs_prior": [
+            5.1862,
+            20.9883
+          ],
+          "hit_vs_stratified": [
+            -3.3113,
+            7.8947
+          ],
+          "width_vs_stratified": [
+            5.9871,
+            26.3173
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 45,
+        "tracts": 21,
+        "mean": {
+          "margin": 66.7556,
+          "hit": 66.6667,
+          "width": 217.2889,
+          "hit_vs_prior": 0.0,
+          "hit_vs_stratified": 11.1111,
+          "hit_vs_census": 24.4444,
+          "width_vs_prior": 33.5111,
+          "width_vs_stratified": 39.1111,
+          "width_vs_census": 25.2889
+        },
+        "ci95": {
+          "hit": [
+            52.6316,
+            78.8462
+          ],
+          "hit_vs_prior": [
+            -8.5106,
+            9.5238
+          ],
+          "width_vs_prior": [
+            18.6424,
+            51.1164
+          ],
+          "hit_vs_stratified": [
+            0.0,
+            23.0769
+          ],
+          "width_vs_stratified": [
+            19.9971,
+            59.9473
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 17,
+        "tracts": 13,
+        "mean": {
+          "margin": 122.3529,
+          "hit": 52.9412,
+          "width": 335.1176,
+          "hit_vs_prior": -5.8824,
+          "hit_vs_stratified": -5.8824,
+          "hit_vs_census": 11.7647,
+          "width_vs_prior": 16.7059,
+          "width_vs_stratified": -21.2941,
+          "width_vs_census": 73.1176
+        },
+        "ci95": {
+          "hit": [
+            30.0,
+            80.0
+          ],
+          "hit_vs_prior": [
+            -15.0,
+            0.0
+          ],
+          "width_vs_prior": [
+            -11.6923,
+            42.5265
+          ],
+          "hit_vs_stratified": [
+            -15.0,
+            0.0
+          ],
+          "width_vs_stratified": [
+            -49.6923,
+            4.5265
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 242,
+        "tracts": 30,
+        "mean": {
+          "margin": 44.405,
+          "hit": 77.686,
+          "width": 142.781,
+          "hit_vs_prior": 2.4793,
+          "hit_vs_stratified": 4.9587,
+          "hit_vs_census": 17.3554,
+          "width_vs_prior": 20.6281,
+          "width_vs_stratified": 23.9587,
+          "width_vs_census": 12.186
+        },
+        "ci95": {
+          "hit": [
+            69.461,
+            83.562
+          ],
+          "hit_vs_prior": [
+            -0.7605,
+            5.6279
+          ],
+          "width_vs_prior": [
+            13.4567,
+            28.5347
+          ],
+          "hit_vs_stratified": [
+            -0.9217,
+            9.5942
+          ],
+          "width_vs_stratified": [
+            15.3021,
+            32.5
+          ]
+        }
+      }
+    },
+    "single": {
+      "all": {
+        "blocks": 269,
+        "tracts": 30,
+        "mean": {
+          "margin": 18.4312,
+          "hit": 87.7323,
+          "width": 87.7212,
+          "hit_vs_prior": 3.3457,
+          "hit_vs_stratified": 3.7175,
+          "hit_vs_census": 15.2416,
+          "width_vs_prior": 13.3903,
+          "width_vs_stratified": 14.8625,
+          "width_vs_census": 12.9628
+        },
+        "ci95": {
+          "hit": [
+            83.3959,
+            91.1504
+          ],
+          "hit_vs_prior": [
+            1.3925,
+            6.1035
+          ],
+          "width_vs_prior": [
+            9.9246,
+            17.2282
+          ],
+          "hit_vs_stratified": [
+            0.5181,
+            6.7094
+          ],
+          "width_vs_stratified": [
+            10.6595,
+            19.1957
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 207,
+        "tracts": 27,
+        "mean": {
+          "margin": 13.9662,
+          "hit": 88.8889,
+          "width": 68.3865,
+          "hit_vs_prior": 3.3816,
+          "hit_vs_stratified": 2.8986,
+          "hit_vs_census": 12.5604,
+          "width_vs_prior": 11.9324,
+          "width_vs_stratified": 12.0193,
+          "width_vs_census": 6.3865
+        },
+        "ci95": {
+          "hit": [
+            84.7132,
+            92.478
+          ],
+          "hit_vs_prior": [
+            1.1694,
+            6.7487
+          ],
+          "width_vs_prior": [
+            8.4954,
+            15.6189
+          ],
+          "hit_vs_stratified": [
+            -1.0052,
+            6.2803
+          ],
+          "width_vs_stratified": [
+            6.6538,
+            16.9199
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 45,
+        "tracts": 21,
+        "mean": {
+          "margin": 27.4,
+          "hit": 84.4444,
+          "width": 138.5778,
+          "hit_vs_prior": 0.0,
+          "hit_vs_stratified": 4.4444,
+          "hit_vs_census": 24.4444,
+          "width_vs_prior": 16.8,
+          "width_vs_stratified": 25.2,
+          "width_vs_census": 36.5778
+        },
+        "ci95": {
+          "hit": [
+            73.1707,
+            93.4783
+          ],
+          "hit_vs_prior": [
+            0.0,
+            0.0
+          ],
+          "width_vs_prior": [
+            10.8161,
+            23.9512
+          ],
+          "hit_vs_stratified": [
+            0.0,
+            11.1111
+          ],
+          "width_vs_stratified": [
+            16.923,
+            33.9546
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 17,
+        "tracts": 13,
+        "mean": {
+          "margin": 49.0588,
+          "hit": 82.3529,
+          "width": 188.5294,
+          "hit_vs_prior": 11.7647,
+          "hit_vs_stratified": 11.7647,
+          "hit_vs_census": 23.5294,
+          "width_vs_prior": 22.1176,
+          "width_vs_stratified": 22.1176,
+          "width_vs_census": 30.5294
+        },
+        "ci95": {
+          "hit": [
+            61.1111,
+            100.0
+          ],
+          "hit_vs_prior": [
+            0.0,
+            28.5714
+          ],
+          "width_vs_prior": [
+            10.9231,
+            32.3814
+          ],
+          "hit_vs_stratified": [
+            0.0,
+            28.5714
+          ],
+          "width_vs_stratified": [
+            10.9231,
+            32.3814
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 242,
+        "tracts": 30,
+        "mean": {
+          "margin": 19.3264,
+          "hit": 87.1901,
+          "width": 92.624,
+          "hit_vs_prior": 3.719,
+          "hit_vs_stratified": 4.1322,
+          "hit_vs_census": 17.7686,
+          "width_vs_prior": 15.1157,
+          "width_vs_stratified": 17.8595,
+          "width_vs_census": 17.7314
+        },
+        "ci95": {
+          "hit": [
+            82.2785,
+            91.0714
+          ],
+          "hit_vs_prior": [
+            1.5673,
+            6.566
+          ],
+          "width_vs_prior": [
+            11.8544,
+            18.6032
+          ],
+          "hit_vs_stratified": [
+            0.5812,
+            7.2417
+          ],
+          "width_vs_stratified": [
+            14.1719,
+            21.5777
+          ]
+        }
+      }
+    }
+  },
+  "cobb": {
+    "all": {
+      "all": {
+        "blocks": 1931,
+        "tracts": 146,
+        "mean": {
+          "margin": 36.5976,
+          "hit": 95.7535,
+          "width": 132.2134,
+          "hit_vs_prior": 0.3107,
+          "hit_vs_stratified": 0.8286,
+          "hit_vs_census": 10.4609,
+          "width_vs_prior": -0.116,
+          "width_vs_stratified": 21.6572,
+          "width_vs_census": -5.0078
+        },
+        "ci95": {
+          "hit": [
+            94.2711,
+            96.9548
+          ],
+          "hit_vs_prior": [
+            -0.1916,
+            0.8508
+          ],
+          "width_vs_prior": [
+            -1.3045,
+            1.0996
+          ],
+          "hit_vs_stratified": [
+            -0.0566,
+            1.6863
+          ],
+          "width_vs_stratified": [
+            18.4826,
+            24.6072
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 1348,
+        "tracts": 115,
+        "mean": {
+          "margin": 23.2233,
+          "hit": 96.8843,
+          "width": 86.0423,
+          "hit_vs_prior": -0.0742,
+          "hit_vs_stratified": 0.1484,
+          "hit_vs_census": 7.4926,
+          "width_vs_prior": -1.5534,
+          "width_vs_stratified": 15.6869,
+          "width_vs_census": -19.9577
+        },
+        "ci95": {
+          "hit": [
+            95.4842,
+            97.9543
+          ],
+          "hit_vs_prior": [
+            -0.4288,
+            0.2618
+          ],
+          "width_vs_prior": [
+            -2.3957,
+            -0.6448
+          ],
+          "hit_vs_stratified": [
+            -0.5949,
+            0.9174
+          ],
+          "width_vs_stratified": [
+            14.0302,
+            17.1867
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 438,
+        "tracts": 120,
+        "mean": {
+          "margin": 55.6781,
+          "hit": 93.1507,
+          "width": 208.3151,
+          "hit_vs_prior": 1.5982,
+          "hit_vs_stratified": 4.1096,
+          "hit_vs_census": 16.4384,
+          "width_vs_prior": 11.3562,
+          "width_vs_stratified": 60.3607,
+          "width_vs_census": 16.3151
+        },
+        "ci95": {
+          "hit": [
+            90.3222,
+            95.5308
+          ],
+          "hit_vs_prior": [
+            0.0,
+            3.3186
+          ],
+          "width_vs_prior": [
+            9.7465,
+            12.9927
+          ],
+          "hit_vs_stratified": [
+            1.7676,
+            6.3207
+          ],
+          "width_vs_stratified": [
+            53.7742,
+            66.0988
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 145,
+        "tracts": 105,
+        "mean": {
+          "margin": 103.2966,
+          "hit": 93.1034,
+          "width": 331.5655,
+          "hit_vs_prior": 0.0,
+          "hit_vs_stratified": -2.7586,
+          "hit_vs_census": 20.0,
+          "width_vs_prior": -21.4069,
+          "width_vs_stratified": -39.7517,
+          "width_vs_census": 69.5655
+        },
+        "ci95": {
+          "hit": [
+            88.6667,
+            96.7747
+          ],
+          "hit_vs_prior": [
+            -3.4965,
+            3.3113
+          ],
+          "width_vs_prior": [
+            -27.769,
+            -14.9573
+          ],
+          "hit_vs_stratified": [
+            -5.7554,
+            -0.6494
+          ],
+          "width_vs_stratified": [
+            -47.9404,
+            -31.6265
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 1793,
+        "tracts": 137,
+        "mean": {
+          "margin": 36.6492,
+          "hit": 95.7613,
+          "width": 133.6135,
+          "hit_vs_prior": 0.6135,
+          "hit_vs_stratified": 1.1154,
+          "hit_vs_census": 11.5449,
+          "width_vs_prior": 2.077,
+          "width_vs_stratified": 25.2303,
+          "width_vs_census": -1.9403
+        },
+        "ci95": {
+          "hit": [
+            94.2395,
+            96.9648
+          ],
+          "hit_vs_prior": [
+            0.1683,
+            1.128
+          ],
+          "width_vs_prior": [
+            1.0924,
+            3.1068
+          ],
+          "hit_vs_stratified": [
+            0.2247,
+            2.0147
+          ],
+          "width_vs_stratified": [
+            22.4294,
+            27.6463
+          ]
+        }
+      }
+    },
+    "single": {
+      "all": {
+        "blocks": 1931,
+        "tracts": 146,
+        "mean": {
+          "margin": 15.7892,
+          "hit": 97.5142,
+          "width": 90.5966,
+          "hit_vs_prior": 0.4661,
+          "hit_vs_stratified": 1.0357,
+          "hit_vs_census": 10.3055,
+          "width_vs_prior": 6.0829,
+          "width_vs_stratified": 18.1678,
+          "width_vs_census": 12.3149
+        },
+        "ci95": {
+          "hit": [
+            96.3789,
+            98.3902
+          ],
+          "hit_vs_prior": [
+            0.1605,
+            0.8443
+          ],
+          "width_vs_prior": [
+            5.6384,
+            6.565
+          ],
+          "hit_vs_stratified": [
+            0.3694,
+            1.6842
+          ],
+          "width_vs_stratified": [
+            16.8033,
+            19.4374
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 1348,
+        "tracts": 115,
+        "mean": {
+          "margin": 10.7203,
+          "hit": 98.4421,
+          "width": 61.0364,
+          "hit_vs_prior": 0.3709,
+          "hit_vs_stratified": 0.7418,
+          "hit_vs_census": 8.7537,
+          "width_vs_prior": 5.4407,
+          "width_vs_stratified": 13.7849,
+          "width_vs_census": -0.9636
+        },
+        "ci95": {
+          "hit": [
+            97.446,
+            99.2019
+          ],
+          "hit_vs_prior": [
+            0.0673,
+            0.8217
+          ],
+          "width_vs_prior": [
+            5.0541,
+            5.8568
+          ],
+          "hit_vs_stratified": [
+            -0.0872,
+            1.5396
+          ],
+          "width_vs_stratified": [
+            12.8594,
+            14.5974
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 438,
+        "tracts": 120,
+        "mean": {
+          "margin": 22.9247,
+          "hit": 96.5753,
+          "width": 142.8082,
+          "hit_vs_prior": 0.9132,
+          "hit_vs_stratified": 2.2831,
+          "hit_vs_census": 16.6667,
+          "width_vs_prior": 7.8493,
+          "width_vs_stratified": 35.4475,
+          "width_vs_census": 40.8082
+        },
+        "ci95": {
+          "hit": [
+            94.5031,
+            98.2843
+          ],
+          "hit_vs_prior": [
+            0.2092,
+            1.9191
+          ],
+          "width_vs_prior": [
+            7.1935,
+            8.5116
+          ],
+          "hit_vs_stratified": [
+            0.909,
+            3.8814
+          ],
+          "width_vs_stratified": [
+            32.5508,
+            37.9561
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 145,
+        "tracts": 105,
+        "mean": {
+          "margin": 41.3586,
+          "hit": 91.7241,
+          "width": 207.6897,
+          "hit_vs_prior": 0.0,
+          "hit_vs_stratified": 0.0,
+          "hit_vs_census": 5.5172,
+          "width_vs_prior": 6.7172,
+          "width_vs_stratified": 6.7172,
+          "width_vs_census": 49.6897
+        },
+        "ci95": {
+          "hit": [
+            87.0748,
+            95.8341
+          ],
+          "hit_vs_prior": [
+            0.0,
+            0.0
+          ],
+          "width_vs_prior": [
+            4.1934,
+            9.264
+          ],
+          "hit_vs_stratified": [
+            0.0,
+            0.0
+          ],
+          "width_vs_stratified": [
+            4.1934,
+            9.264
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 1793,
+        "tracts": 137,
+        "mean": {
+          "margin": 15.8444,
+          "hit": 97.6018,
+          "width": 92.0039,
+          "hit_vs_prior": 0.502,
+          "hit_vs_stratified": 1.0597,
+          "hit_vs_census": 11.0987,
+          "width_vs_prior": 6.8734,
+          "width_vs_stratified": 19.4233,
+          "width_vs_census": 14.7936
+        },
+        "ci95": {
+          "hit": [
+            96.4955,
+            98.466
+          ],
+          "hit_vs_prior": [
+            0.1793,
+            0.9276
+          ],
+          "width_vs_prior": [
+            6.4568,
+            7.3233
+          ],
+          "hit_vs_stratified": [
+            0.39,
+            1.7503
+          ],
+          "width_vs_stratified": [
+            18.21,
+            20.5155
+          ]
+        }
+      }
+    }
+  },
+  "bexar": {
+    "all": {
+      "all": {
+        "blocks": 2142,
+        "tracts": 255,
+        "mean": {
+          "margin": 35.2512,
+          "hit": 93.0439,
+          "width": 116.0612,
+          "hit_vs_prior": -1.1671,
+          "hit_vs_stratified": -2.7544,
+          "hit_vs_census": 0.1867,
+          "width_vs_prior": -11.8992,
+          "width_vs_stratified": -1.619,
+          "width_vs_census": -28.9071
+        },
+        "ci95": {
+          "hit": [
+            91.2204,
+            94.5508
+          ],
+          "hit_vs_prior": [
+            -1.9608,
+            -0.4535
+          ],
+          "width_vs_prior": [
+            -13.7055,
+            -10.2169
+          ],
+          "hit_vs_stratified": [
+            -4.1496,
+            -1.4919
+          ],
+          "width_vs_stratified": [
+            -6.529,
+            2.7412
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 1392,
+        "tracts": 189,
+        "mean": {
+          "margin": 20.0345,
+          "hit": 94.7557,
+          "width": 72.4138,
+          "hit_vs_prior": -1.3649,
+          "hit_vs_stratified": -3.2328,
+          "hit_vs_census": -0.7902,
+          "width_vs_prior": -7.931,
+          "width_vs_stratified": 2.5862,
+          "width_vs_census": -33.5862
+        },
+        "ci95": {
+          "hit": [
+            92.9824,
+            96.2493
+          ],
+          "hit_vs_prior": [
+            -2.2516,
+            -0.602
+          ],
+          "width_vs_prior": [
+            -8.7648,
+            -7.0343
+          ],
+          "hit_vs_stratified": [
+            -4.8473,
+            -1.7893
+          ],
+          "width_vs_stratified": [
+            -0.4333,
+            5.2094
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 479,
+        "tracts": 141,
+        "mean": {
+          "margin": 48.4113,
+          "hit": 89.5616,
+          "width": 161.2484,
+          "hit_vs_prior": -0.6263,
+          "hit_vs_stratified": -0.4175,
+          "hit_vs_census": 0.4175,
+          "width_vs_prior": -3.1775,
+          "width_vs_stratified": 30.952,
+          "width_vs_census": -30.7516
+        },
+        "ci95": {
+          "hit": [
+            85.6223,
+            92.766
+          ],
+          "hit_vs_prior": [
+            -2.0566,
+            0.708
+          ],
+          "width_vs_prior": [
+            -5.8345,
+            -0.162
+          ],
+          "hit_vs_stratified": [
+            -2.8702,
+            2.1317
+          ],
+          "width_vs_stratified": [
+            23.2601,
+            37.7545
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 271,
+        "tracts": 153,
+        "mean": {
+          "margin": 90.1513,
+          "hit": 90.4059,
+          "width": 260.3875,
+          "hit_vs_prior": -1.107,
+          "hit_vs_stratified": -4.428,
+          "hit_vs_census": 4.797,
+          "width_vs_prior": -47.6974,
+          "width_vs_stratified": -80.7897,
+          "width_vs_census": -1.6125
+        },
+        "ci95": {
+          "hit": [
+            86.9731,
+            93.5252
+          ],
+          "hit_vs_prior": [
+            -3.0772,
+            0.7381
+          ],
+          "width_vs_prior": [
+            -54.4794,
+            -40.3881
+          ],
+          "hit_vs_stratified": [
+            -7.0633,
+            -2.1429
+          ],
+          "width_vs_stratified": [
+            -88.3349,
+            -72.7764
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 1239,
+        "tracts": 217,
+        "mean": {
+          "margin": 38.0686,
+          "hit": 90.8797,
+          "width": 125.9241,
+          "hit_vs_prior": -0.3228,
+          "hit_vs_stratified": -2.4213,
+          "hit_vs_census": 2.5827,
+          "width_vs_prior": -1.7127,
+          "width_vs_stratified": 10.1517,
+          "width_vs_census": -15.2623
+        },
+        "ci95": {
+          "hit": [
+            88.3271,
+            93.036
+          ],
+          "hit_vs_prior": [
+            -1.2939,
+            0.5069
+          ],
+          "width_vs_prior": [
+            -3.298,
+            0.1126
+          ],
+          "hit_vs_stratified": [
+            -4.3404,
+            -0.807
+          ],
+          "width_vs_stratified": [
+            5.2684,
+            14.0077
+          ]
+        }
+      }
+    },
+    "single": {
+      "all": {
+        "blocks": 2138,
+        "tracts": 255,
+        "mean": {
+          "margin": 15.0444,
+          "hit": 94.6679,
+          "width": 75.5982,
+          "hit_vs_prior": 0.4677,
+          "hit_vs_stratified": 0.608,
+          "hit_vs_census": 2.2451,
+          "width_vs_prior": 1.6211,
+          "width_vs_stratified": 9.1366,
+          "width_vs_census": -7.4233
+        },
+        "ci95": {
+          "hit": [
+            93.1881,
+            95.9009
+          ],
+          "hit_vs_prior": [
+            0.047,
+            0.9096
+          ],
+          "width_vs_prior": [
+            0.9966,
+            2.2318
+          ],
+          "hit_vs_stratified": [
+            -0.3469,
+            1.4905
+          ],
+          "width_vs_stratified": [
+            7.1919,
+            10.8721
+          ]
+        }
+      },
+      "under50": {
+        "blocks": 1391,
+        "tracts": 189,
+        "mean": {
+          "margin": 9.2991,
+          "hit": 95.7584,
+          "width": 50.9561,
+          "hit_vs_prior": 0.5032,
+          "hit_vs_stratified": 0.2876,
+          "hit_vs_census": 1.6535,
+          "width_vs_prior": 2.5981,
+          "width_vs_stratified": 6.9044,
+          "width_vs_census": -11.0439
+        },
+        "ci95": {
+          "hit": [
+            94.193,
+            97.0082
+          ],
+          "hit_vs_prior": [
+            0.0,
+            1.0476
+          ],
+          "width_vs_prior": [
+            2.2165,
+            3.0061
+          ],
+          "hit_vs_stratified": [
+            -0.8793,
+            1.3815
+          ],
+          "width_vs_stratified": [
+            5.1362,
+            8.4394
+          ]
+        }
+      },
+      "50to199": {
+        "blocks": 478,
+        "tracts": 140,
+        "mean": {
+          "margin": 19.9812,
+          "hit": 93.3054,
+          "width": 104.4791,
+          "hit_vs_prior": 0.6276,
+          "hit_vs_stratified": 1.8828,
+          "hit_vs_census": 4.8117,
+          "width_vs_prior": 1.9623,
+          "width_vs_stratified": 23.046,
+          "width_vs_census": 2.4791
+        },
+        "ci95": {
+          "hit": [
+            90.612,
+            95.6602
+          ],
+          "hit_vs_prior": [
+            -0.2169,
+            1.5936
+          ],
+          "width_vs_prior": [
+            0.8853,
+            3.18
+          ],
+          "hit_vs_stratified": [
+            0.3552,
+            3.6037
+          ],
+          "width_vs_stratified": [
+            19.6852,
+            26.0072
+          ]
+        }
+      },
+      "200plus": {
+        "blocks": 269,
+        "tracts": 152,
+        "mean": {
+          "margin": 35.9814,
+          "hit": 91.4498,
+          "width": 151.7026,
+          "hit_vs_prior": 0.0,
+          "hit_vs_stratified": 0.0,
+          "hit_vs_census": 0.7435,
+          "width_vs_prior": -4.0372,
+          "width_vs_stratified": -4.0372,
+          "width_vs_census": -6.2974
+        },
+        "ci95": {
+          "hit": [
+            87.7953,
+            94.6619
+          ],
+          "hit_vs_prior": [
+            -1.5094,
+            1.476
+          ],
+          "width_vs_prior": [
+            -6.6189,
+            -1.19
+          ],
+          "hit_vs_stratified": [
+            -1.5094,
+            1.476
+          ],
+          "width_vs_stratified": [
+            -6.6189,
+            -1.19
+          ]
+        }
+      },
+      "large_lots_proxy": {
+        "blocks": 1237,
+        "tracts": 217,
+        "mean": {
+          "margin": 16.2999,
+          "hit": 93.1285,
+          "width": 82.291,
+          "hit_vs_prior": 1.2126,
+          "hit_vs_stratified": 1.4551,
+          "hit_vs_census": 4.6888,
+          "width_vs_prior": 5.6362,
+          "width_vs_stratified": 13.2724,
+          "width_vs_census": 1.6589
+        },
+        "ci95": {
+          "hit": [
+            90.9087,
+            94.9224
+          ],
+          "hit_vs_prior": [
+            0.6119,
+            1.9448
+          ],
+          "width_vs_prior": [
+            4.9512,
+            6.4623
+          ],
+          "hit_vs_stratified": [
+            0.1739,
+            2.7755
+          ],
+          "width_vs_stratified": [
+            10.9876,
+            15.1089
+          ]
+        }
+      }
+    }
+  }
+}

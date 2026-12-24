@@ -1,0 +1,450 @@
+{
+  "sample": {
+    "baseline_paired_blocks": 3612,
+    "training_origins": 5088,
+    "training_blocks": 473,
+    "baseline_replayed": 278324,
+    "training_status": {
+      "0": 5077,
+      "2": 11
+    },
+    "assessor_rows": 60424,
+    "unique_keys_and_locations": 60412,
+    "matched_block_zip": 53540,
+    "controls": 52149
+  },
+  "point": {
+    "eligible": 133,
+    "checked": 126,
+    "controls": {
+      "both": 1764
+    },
+    "changed_vs_tie": 5,
+    "tracts": 22,
+    "better": 21,
+    "worse": 1,
+    "metrics": {
+      "census": {
+        "clinic_bias_s": 11.857611,
+        "clinic_s": 23.699713,
+        "clinic_mi": 0.195484,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 12.24766,
+        "accredited_s": 23.790345,
+        "accredited_mi": 0.209515,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.004198,
+        "hour_flip_pct": 0.0,
+        "gap_m": 74.261905,
+        "gap_difference_m": 44.921693,
+        "within50_pct": 49.206349
+      },
+      "geographic": {
+        "clinic_bias_s": 1.817929,
+        "clinic_s": 17.12186,
+        "clinic_mi": 0.138308,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 1.930199,
+        "accredited_s": 16.954886,
+        "accredited_mi": 0.153361,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 0.806095,
+        "hour_flip_pct": 0.0,
+        "gap_m": 32.388889,
+        "gap_difference_m": 18.525654,
+        "within50_pct": 92.063492
+      },
+      "central": {
+        "clinic_bias_s": 0.183008,
+        "clinic_s": 15.189619,
+        "clinic_mi": 0.131545,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.422263,
+        "accredited_s": 15.047151,
+        "accredited_mi": 0.146736,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 0.736367,
+        "hour_flip_pct": 0.0,
+        "gap_m": 31.134921,
+        "gap_difference_m": 19.407635,
+        "within50_pct": 92.063492
+      },
+      "distance_tie": {
+        "clinic_bias_s": 0.341738,
+        "clinic_s": 15.305755,
+        "clinic_mi": 0.128288,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.56512,
+        "accredited_s": 15.160015,
+        "accredited_mi": 0.143373,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 0.75224,
+        "hour_flip_pct": 0.0,
+        "gap_m": 32.134921,
+        "gap_difference_m": 20.42507,
+        "within50_pct": 92.857143
+      },
+      "medoid": {
+        "clinic_bias_s": 0.349675,
+        "clinic_s": 15.305814,
+        "clinic_mi": 0.128296,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.58893,
+        "accredited_s": 15.161249,
+        "accredited_mi": 0.143379,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 0.738131,
+        "hour_flip_pct": 0.0,
+        "gap_m": 32.079365,
+        "gap_difference_m": 20.431243,
+        "within50_pct": 92.857143
+      },
+      "joint": {
+        "clinic_bias_s": 0.349675,
+        "clinic_s": 15.336596,
+        "clinic_mi": 0.127773,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.580993,
+        "accredited_s": 15.201555,
+        "accredited_mi": 0.142881,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 0.746067,
+        "hour_flip_pct": 0.0,
+        "gap_m": 32.865079,
+        "gap_difference_m": 20.711043,
+        "within50_pct": 91.269841
+      }
+    },
+    "joint_minus": {
+      "census": {
+        "clinic_s": {
+          "mean": -8.363117,
+          "ci95": [
+            -12.807773,
+            -5.169982
+          ]
+        },
+        "accredited_s": {
+          "mean": -8.58879,
+          "ci95": [
+            -13.100241,
+            -5.45665
+          ]
+        },
+        "extra_s": {
+          "mean": -0.258131,
+          "ci95": [
+            -0.924938,
+            0.022501
+          ]
+        },
+        "clinic_mi": {
+          "mean": -0.067711,
+          "ci95": [
+            -0.128915,
+            -0.032486
+          ]
+        },
+        "accredited_mi": {
+          "mean": -0.066634,
+          "ci95": [
+            -0.128338,
+            -0.031226
+          ]
+        },
+        "clinic_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "accredited_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hour_flip_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "geographic": {
+        "clinic_s": {
+          "mean": -1.785264,
+          "ci95": [
+            -3.042791,
+            -0.867954
+          ]
+        },
+        "accredited_s": {
+          "mean": -1.753331,
+          "ci95": [
+            -2.983845,
+            -0.835583
+          ]
+        },
+        "extra_s": {
+          "mean": -0.060028,
+          "ci95": [
+            -0.14652,
+            -0.001216
+          ]
+        },
+        "clinic_mi": {
+          "mean": -0.010535,
+          "ci95": [
+            -0.018639,
+            -0.00514
+          ]
+        },
+        "accredited_mi": {
+          "mean": -0.010481,
+          "ci95": [
+            -0.01868,
+            -0.00506
+          ]
+        },
+        "clinic_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "accredited_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hour_flip_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "central": {
+        "clinic_s": {
+          "mean": 0.146977,
+          "ci95": [
+            -0.0168,
+            0.51194
+          ]
+        },
+        "accredited_s": {
+          "mean": 0.154405,
+          "ci95": [
+            0.000989,
+            0.511809
+          ]
+        },
+        "extra_s": {
+          "mean": 0.0097,
+          "ci95": [
+            -0.014403,
+            0.04
+          ]
+        },
+        "clinic_mi": {
+          "mean": -0.003772,
+          "ci95": [
+            -0.008228,
+            -0.000707
+          ]
+        },
+        "accredited_mi": {
+          "mean": -0.003856,
+          "ci95": [
+            -0.008362,
+            -0.000761
+          ]
+        },
+        "clinic_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "accredited_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hour_flip_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "distance_tie": {
+        "clinic_s": {
+          "mean": 0.030841,
+          "ci95": [
+            7.7e-05,
+            0.083379
+          ]
+        },
+        "accredited_s": {
+          "mean": 0.041541,
+          "ci95": [
+            0.001462,
+            0.116238
+          ]
+        },
+        "extra_s": {
+          "mean": -0.006173,
+          "ci95": [
+            -0.03373,
+            0.019157
+          ]
+        },
+        "clinic_mi": {
+          "mean": -0.000515,
+          "ci95": [
+            -0.001513,
+            8e-05
+          ]
+        },
+        "accredited_mi": {
+          "mean": -0.000493,
+          "ci95": [
+            -0.001513,
+            0.000148
+          ]
+        },
+        "clinic_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "accredited_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hour_flip_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "medoid": {
+        "clinic_s": {
+          "mean": 0.030782,
+          "ci95": [
+            0.0,
+            0.083256
+          ]
+        },
+        "accredited_s": {
+          "mean": 0.040306,
+          "ci95": [
+            0.0,
+            0.115251
+          ]
+        },
+        "extra_s": {
+          "mean": 0.007937,
+          "ci95": [
+            0.0,
+            0.026322
+          ]
+        },
+        "clinic_mi": {
+          "mean": -0.000523,
+          "ci95": [
+            -0.001518,
+            7.3e-05
+          ]
+        },
+        "accredited_mi": {
+          "mean": -0.000499,
+          "ci95": [
+            -0.001519,
+            0.000142
+          ]
+        },
+        "clinic_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "accredited_wrong_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "hour_flip_pct": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "near_road": {
+      "at_most_50": {
+        "n": 62,
+        "accredited_s": {
+          "census": 13.55988,
+          "geographic": 11.26364,
+          "central": 10.47808,
+          "distance_tie": 10.47808,
+          "medoid": 10.47987,
+          "joint": 10.54439
+        }
+      },
+      "over_50": {
+        "n": 64,
+        "accredited_s": {
+          "census": 33.7011,
+          "geographic": 22.46828,
+          "central": 19.47344,
+          "distance_tie": 19.69564,
+          "medoid": 19.69634,
+          "joint": 19.71319
+        }
+      }
+    }
+  },
+  "fallback": {
+    "blocks": 3130,
+    "status": {
+      "both": 52112,
+      "no_road_300m": 37
+    },
+    "accredited_s": {
+      "census": 27.50079,
+      "geographic": 27.22562,
+      "central": 27.14882,
+      "distance_tie": 27.15337,
+      "medoid": 27.15342,
+      "joint": 27.15504
+    }
+  }
+}

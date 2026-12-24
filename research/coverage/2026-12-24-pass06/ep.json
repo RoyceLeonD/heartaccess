@@ -1,0 +1,58 @@
+{
+  "layer": {
+    "url": "https://services2.arcgis.com/fKvlzLJczghwPYHS/arcgis/rest/services/ElPasoCADWebService/FeatureServer/0",
+    "item": "47bef768aea0456a9a67d449b0a72b97",
+    "revision": 1798074019024,
+    "count": 402126,
+    "fields": "ObjectID_1,prop_id,prop_id_text,geo_id,owner_tax_yr,imprv_val,situs_zip",
+    "id_sha256": "2e0d042286deae512e28f5ff22e58084cad54685404a40f1363090b2418b237a",
+    "pages": 202
+  },
+  "duplicate_rows": 2318,
+  "key_disagreement": 0,
+  "tax_years": {
+    "2027": 402126
+  },
+  "bad_keys": 2318,
+  "no_improvement": 139301,
+  "confirmed_keys": 261456,
+  "invalid_geometry": 37,
+  "ambiguous_hits": 0,
+  "unique_interior_ways": 3672,
+  "lots_with_building_and_key": 2877,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 33,
+  "failed_block_ok": 8,
+  "unassigned_zcta": 0,
+  "zero_housing": 8,
+  "units": 317894,
+  "paired_units": 309333,
+  "zip_disagreement": 59,
+  "prior_key_or_lot": 0,
+  "published_collisions": 0,
+  "baseline_replayed": 454927,
+  "records": 2786,
+  "status": {
+    "0": 2785,
+    "2": 1
+  },
+  "zctas": 25,
+  "new_national": 21,
+  "new_with_pairs": 21,
+  "gap_p50_p95_m": [
+    24.0,
+    32.79999999999973
+  ],
+  "tags": {
+    "house": 2342,
+    "detached": 323,
+    "apartments": 50,
+    "residential": 28,
+    "static_caravan": 25,
+    "semidetached_house": 13,
+    "terrace": 5
+  },
+  "grid_overlap": 25,
+  "fewer_pairs": 10,
+  "thin_grid_replacements": 11
+}

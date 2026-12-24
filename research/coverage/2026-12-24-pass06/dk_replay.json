@@ -1,0 +1,13 @@
+{
+  "records": 17138,
+  "baseline_replayed": 166964,
+  "paired": 17121,
+  "zctas": 28,
+  "new_areas": 19,
+  "pairs_in_new": 13557,
+  "denser": 2,
+  "cells": 78,
+  "lots": 5,
+  "strong": 11,
+  "median_abs_delta_minutes": 0.5533
+}

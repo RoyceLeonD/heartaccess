@@ -1,0 +1,1487 @@
+{
+  "calibration": {
+    "all": {
+      "under50": {
+        "range": 24,
+        "census": 53,
+        "low": 44,
+        "low_n": [
+          342,
+          420
+        ],
+        "high": 14,
+        "high_n": [
+          1592,
+          903
+        ]
+      },
+      "50to199": {
+        "range": 50,
+        "census": 96,
+        "low": 68,
+        "low_n": [
+          263,
+          555
+        ],
+        "high": 16,
+        "high_n": [
+          180,
+          289
+        ]
+      },
+      "200plus": {
+        "range": 114,
+        "census": 131,
+        "low": 133,
+        "low_n": [
+          83,
+          159
+        ],
+        "high": 114,
+        "high_n": [
+          6,
+          30
+        ]
+      }
+    },
+    "single": {
+      "under50": {
+        "range": 8,
+        "census": 31,
+        "low": 21,
+        "low_n": [
+          340,
+          420
+        ],
+        "high": 3,
+        "high_n": [
+          1587,
+          903
+        ]
+      },
+      "50to199": {
+        "range": 19,
+        "census": 51,
+        "low": 24,
+        "low_n": [
+          262,
+          555
+        ],
+        "high": 1,
+        "high_n": [
+          180,
+          289
+        ]
+      },
+      "200plus": {
+        "range": 38,
+        "census": 79,
+        "low": 38,
+        "low_n": [
+          82,
+          159
+        ],
+        "high": 38,
+        "high_n": [
+          6,
+          30
+        ]
+      }
+    }
+  },
+  "dupage": {
+    "all": {
+      "census": {
+        "joint_pct": 94.8255,
+        "ci95": [
+          94.0232,
+          95.5573
+        ],
+        "width_s": 119.9359,
+        "diagnostic_width90_s": 99.1169,
+        "diagnostic_hit_pct": 90.0616
+      },
+      "prior": {
+        "joint_pct": 91.6838,
+        "ci95": [
+          90.6025,
+          92.6637
+        ],
+        "width_s": 89.0621,
+        "diagnostic_width90_s": 84.2588,
+        "diagnostic_hit_pct": 90.2259
+      },
+      "stratified": {
+        "joint_pct": 93.3881,
+        "ci95": [
+          92.5164,
+          94.1846
+        ],
+        "width_s": 87.649,
+        "diagnostic_width90_s": 77.1703,
+        "diagnostic_hit_pct": 90.0205
+      },
+      "width_change": {
+        "mean": -1.41314,
+        "ci95": [
+          -3.1192,
+          0.3643
+        ]
+      },
+      "hit_change": {
+        "mean": 1.70431,
+        "ci95": [
+          0.8076,
+          2.606
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 4137,
+          "tracts": 209,
+          "miss_set_pct": 0.0772,
+          "miss_census_pct": 0.5775,
+          "census_hit": 95.2864,
+          "census_width": 106.0,
+          "prior_hit": 91.8057,
+          "prior_width": 75.4905,
+          "stratified_hit": 93.5944,
+          "stratified_width": 73.373
+        },
+        "50to199": {
+          "blocks": 664,
+          "tracts": 186,
+          "miss_set_pct": 0.4205,
+          "miss_census_pct": 0.8221,
+          "census_hit": 91.8675,
+          "census_width": 192.0,
+          "prior_hit": 90.3614,
+          "prior_width": 152.7869,
+          "stratified_hit": 91.5663,
+          "stratified_width": 151.6664
+        },
+        "200plus": {
+          "blocks": 69,
+          "tracts": 59,
+          "miss_set_pct": 1.38,
+          "miss_census_pct": 2.5861,
+          "census_hit": 95.6522,
+          "census_width": 262.0,
+          "prior_hit": 97.1014,
+          "prior_width": 289.5362,
+          "stratified_hit": 98.5507,
+          "stratified_width": 327.5362
+        },
+        "discordant": {
+          "blocks": 69,
+          "tracts": 23,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 31.3017,
+          "census_hit": 92.7536,
+          "census_width": 128.9855,
+          "prior_hit": 94.2029,
+          "prior_width": 108.7754,
+          "stratified_hit": 94.2029,
+          "stratified_width": 96.1087
+        }
+      },
+      "blocks": 4870,
+      "tracts": 213,
+      "status": {
+        "both": 93487,
+        "no_path": 3,
+        "no_road_300m": 1
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 92.8542,
+        "ci95": [
+          91.9786,
+          93.7027
+        ],
+        "width_s": 68.814,
+        "diagnostic_width90_s": 59.9347,
+        "diagnostic_hit_pct": 90.0821
+      },
+      "prior": {
+        "joint_pct": 89.3429,
+        "ci95": [
+          88.1192,
+          90.5195
+        ],
+        "width_s": 51.2716,
+        "diagnostic_width90_s": 53.2565,
+        "diagnostic_hit_pct": 90.0411
+      },
+      "stratified": {
+        "joint_pct": 89.9795,
+        "ci95": [
+          88.8209,
+          91.04
+        ],
+        "width_s": 51.0161,
+        "diagnostic_width90_s": 51.1794,
+        "diagnostic_hit_pct": 90.0205
+      },
+      "width_change": {
+        "mean": -0.25544,
+        "ci95": [
+          -1.1869,
+          0.76
+        ]
+      },
+      "hit_change": {
+        "mean": 0.63655,
+        "ci95": [
+          -0.4328,
+          1.7468
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 4137,
+          "tracts": 209,
+          "miss_set_pct": 0.0967,
+          "miss_census_pct": 0.6285,
+          "census_hit": 93.7394,
+          "census_width": 62.0,
+          "prior_hit": 89.2918,
+          "prior_width": 43.4905,
+          "stratified_hit": 90.1378,
+          "stratified_width": 44.22
+        },
+        "50to199": {
+          "blocks": 664,
+          "tracts": 186,
+          "miss_set_pct": 0.4518,
+          "miss_census_pct": 0.9036,
+          "census_hit": 87.6506,
+          "census_width": 102.0,
+          "prior_hit": 89.006,
+          "prior_width": 90.7869,
+          "stratified_hit": 88.4036,
+          "stratified_width": 84.3682
+        },
+        "200plus": {
+          "blocks": 69,
+          "tracts": 59,
+          "miss_set_pct": 1.4493,
+          "miss_census_pct": 4.3478,
+          "census_hit": 89.8551,
+          "census_width": 158.0,
+          "prior_hit": 95.6522,
+          "prior_width": 137.5362,
+          "stratified_hit": 95.6522,
+          "stratified_width": 137.5362
+        },
+        "discordant": {
+          "blocks": 69,
+          "tracts": 23,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 39.1304,
+          "census_hit": 91.3043,
+          "census_width": 73.7101,
+          "prior_hit": 98.5507,
+          "prior_width": 65.9058,
+          "stratified_hit": 95.6522,
+          "stratified_width": 58.8043
+        }
+      },
+      "blocks": 4870,
+      "tracts": 213,
+      "status": {
+        "both": 4870
+      }
+    }
+  },
+  "chester": {
+    "all": {
+      "census": {
+        "joint_pct": 75.4797,
+        "ci95": [
+          65.7264,
+          82.7032
+        ],
+        "width_s": 131.7441,
+        "diagnostic_width90_s": 228.6879,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "prior": {
+        "joint_pct": 70.1493,
+        "ci95": [
+          58.4663,
+          78.2612
+        ],
+        "width_s": 106.6087,
+        "diagnostic_width90_s": 192.5695,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "stratified": {
+        "joint_pct": 74.8401,
+        "ci95": [
+          66.2193,
+          80.9011
+        ],
+        "width_s": 114.2676,
+        "diagnostic_width90_s": 181.3426,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "width_change": {
+        "mean": 7.65885,
+        "ci95": [
+          2.442,
+          14.8877
+        ]
+      },
+      "hit_change": {
+        "mean": 4.69083,
+        "ci95": [
+          1.3806,
+          9.4126
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 340,
+          "tracts": 80,
+          "miss_set_pct": 0.2463,
+          "miss_census_pct": 0.4595,
+          "census_hit": 80.5882,
+          "census_width": 106.0,
+          "prior_hit": 76.4706,
+          "prior_width": 80.7926,
+          "stratified_hit": 79.4118,
+          "stratified_width": 83.7338
+        },
+        "50to199": {
+          "blocks": 115,
+          "tracts": 56,
+          "miss_set_pct": 0.7834,
+          "miss_census_pct": 1.5054,
+          "census_hit": 60.0,
+          "census_width": 192.0,
+          "prior_hit": 49.5652,
+          "prior_width": 160.3043,
+          "stratified_hit": 60.0,
+          "stratified_width": 178.2174
+        },
+        "200plus": {
+          "blocks": 14,
+          "tracts": 12,
+          "miss_set_pct": 7.9198,
+          "miss_census_pct": 0.7769,
+          "census_hit": 78.5714,
+          "census_width": 262.0,
+          "prior_hit": 85.7143,
+          "prior_width": 292.5,
+          "stratified_hit": 85.7143,
+          "stratified_width": 330.5
+        },
+        "discordant": {
+          "blocks": 6,
+          "tracts": 5,
+          "miss_set_pct": 3.3333,
+          "miss_census_pct": 29.256,
+          "census_hit": 50.0,
+          "census_width": 163.3333,
+          "prior_hit": 33.3333,
+          "prior_width": 164.5,
+          "stratified_hit": 33.3333,
+          "stratified_width": 191.8333
+        }
+      },
+      "blocks": 469,
+      "tracts": 95,
+      "status": {
+        "both": 15215,
+        "no_path": 3,
+        "no_road_300m": 3
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 79.7441,
+        "ci95": [
+          72.7273,
+          84.4963
+        ],
+        "width_s": 74.6738,
+        "diagnostic_width90_s": 128.8489,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "prior": {
+        "joint_pct": 76.1194,
+        "ci95": [
+          68.2352,
+          81.4454
+        ],
+        "width_s": 63.6706,
+        "diagnostic_width90_s": 104.2452,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "stratified": {
+        "joint_pct": 76.9723,
+        "ci95": [
+          69.8863,
+          82.1252
+        ],
+        "width_s": 66.8902,
+        "diagnostic_width90_s": 103.8574,
+        "diagnostic_hit_pct": 90.1919
+      },
+      "width_change": {
+        "mean": 3.21962,
+        "ci95": [
+          0.7033,
+          6.6277
+        ]
+      },
+      "hit_change": {
+        "mean": 0.85288,
+        "ci95": [
+          -1.8573,
+          3.8992
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 340,
+          "tracts": 80,
+          "miss_set_pct": 0.8824,
+          "miss_census_pct": 0.8824,
+          "census_hit": 82.3529,
+          "census_width": 62.0,
+          "prior_hit": 79.7059,
+          "prior_width": 48.7926,
+          "stratified_hit": 80.0,
+          "stratified_width": 52.5574
+        },
+        "50to199": {
+          "blocks": 115,
+          "tracts": 56,
+          "miss_set_pct": 0.8696,
+          "miss_census_pct": 2.6087,
+          "census_hit": 71.3043,
+          "census_width": 102.0,
+          "prior_hit": 66.087,
+          "prior_width": 98.3043,
+          "stratified_hit": 68.6957,
+          "stratified_width": 100.3043
+        },
+        "200plus": {
+          "blocks": 14,
+          "tracts": 12,
+          "miss_set_pct": 7.1429,
+          "miss_census_pct": 0.0,
+          "census_hit": 85.7143,
+          "census_width": 158.0,
+          "prior_hit": 71.4286,
+          "prior_width": 140.5,
+          "stratified_hit": 71.4286,
+          "stratified_width": 140.5
+        },
+        "discordant": {
+          "blocks": 6,
+          "tracts": 5,
+          "miss_set_pct": 16.6667,
+          "miss_census_pct": 50.0,
+          "census_hit": 33.3333,
+          "census_width": 88.6667,
+          "prior_hit": 50.0,
+          "prior_width": 112.5,
+          "stratified_hit": 50.0,
+          "stratified_width": 121.8333
+        }
+      },
+      "blocks": 469,
+      "tracts": 95,
+      "status": {
+        "both": 469
+      }
+    }
+  },
+  "pima": {
+    "all": {
+      "census": {
+        "joint_pct": 89.2653,
+        "ci95": [
+          87.072,
+          91.2436
+        ],
+        "width_s": 124.9198,
+        "diagnostic_width90_s": 129.6337,
+        "diagnostic_hit_pct": 90.0701
+      },
+      "prior": {
+        "joint_pct": 98.053,
+        "ci95": [
+          97.5778,
+          98.5011
+        ],
+        "width_s": 109.0858,
+        "diagnostic_width90_s": 63.9105,
+        "diagnostic_hit_pct": 90.0052
+      },
+      "stratified": {
+        "joint_pct": 96.6641,
+        "ci95": [
+          96.0113,
+          97.2645
+        ],
+        "width_s": 89.4129,
+        "diagnostic_width90_s": 65.7204,
+        "diagnostic_hit_pct": 90.0701
+      },
+      "width_change": {
+        "mean": -19.6729,
+        "ci95": [
+          -20.7308,
+          -18.605
+        ]
+      },
+      "hit_change": {
+        "mean": -1.38889,
+        "ci95": [
+          -1.8653,
+          -0.9543
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 6211,
+          "tracts": 236,
+          "miss_set_pct": 0.0043,
+          "miss_census_pct": 0.4819,
+          "census_hit": 91.032,
+          "census_width": 106.0,
+          "prior_hit": 98.4383,
+          "prior_width": 85.1188,
+          "stratified_hit": 97.3434,
+          "stratified_width": 67.901
+        },
+        "50to199": {
+          "blocks": 1245,
+          "tracts": 232,
+          "miss_set_pct": 0.1353,
+          "miss_census_pct": 0.9186,
+          "census_hit": 82.3293,
+          "census_width": 192.0,
+          "prior_hit": 96.3855,
+          "prior_width": 182.9831,
+          "stratified_hit": 93.0924,
+          "stratified_width": 142.3823
+        },
+        "200plus": {
+          "blocks": 248,
+          "tracts": 150,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 1.4739,
+          "census_hit": 79.8387,
+          "census_width": 262.0,
+          "prior_hit": 96.7742,
+          "prior_width": 338.3468,
+          "stratified_hit": 97.5806,
+          "stratified_width": 362.25
+        },
+        "discordant": {
+          "blocks": 125,
+          "tracts": 26,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 34.5007,
+          "census_hit": 86.4,
+          "census_width": 138.992,
+          "prior_hit": 97.6,
+          "prior_width": 129.992,
+          "stratified_hit": 96.0,
+          "stratified_width": 108.776
+        }
+      },
+      "blocks": 7704,
+      "tracts": 246,
+      "status": {
+        "both": 102005,
+        "no_road_300m": 169,
+        "no_path": 41
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 89.2468,
+        "ci95": [
+          87.6671,
+          90.7422
+        ],
+        "width_s": 71.5491,
+        "diagnostic_width90_s": 74.3187,
+        "diagnostic_hit_pct": 90.013
+      },
+      "prior": {
+        "joint_pct": 97.961,
+        "ci95": [
+          97.5606,
+          98.3138
+        ],
+        "width_s": 68.3032,
+        "diagnostic_width90_s": 50.0419,
+        "diagnostic_hit_pct": 90.4935
+      },
+      "stratified": {
+        "joint_pct": 95.5455,
+        "ci95": [
+          95.0134,
+          96.0732
+        ],
+        "width_s": 57.7129,
+        "diagnostic_width90_s": 50.4505,
+        "diagnostic_hit_pct": 90.6753
+      },
+      "width_change": {
+        "mean": -10.59039,
+        "ci95": [
+          -11.1469,
+          -10.0405
+        ]
+      },
+      "hit_change": {
+        "mean": -2.41558,
+        "ci95": [
+          -2.8256,
+          -2.0084
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 6209,
+          "tracts": 236,
+          "miss_set_pct": 0.0161,
+          "miss_census_pct": 0.4832,
+          "census_hit": 90.1594,
+          "census_width": 62.0,
+          "prior_hit": 98.0834,
+          "prior_width": 53.1272,
+          "stratified_hit": 95.3294,
+          "stratified_width": 44.7855
+        },
+        "50to199": {
+          "blocks": 1243,
+          "tracts": 232,
+          "miss_set_pct": 0.1609,
+          "miss_census_pct": 1.2872,
+          "census_hit": 85.0362,
+          "census_width": 102.0,
+          "prior_hit": 97.3451,
+          "prior_width": 120.5583,
+          "stratified_hit": 96.1384,
+          "stratified_width": 96.6227
+        },
+        "200plus": {
+          "blocks": 248,
+          "tracts": 150,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.4032,
+          "census_hit": 87.5,
+          "census_width": 158.0,
+          "prior_hit": 97.9839,
+          "prior_width": 186.3468,
+          "stratified_hit": 97.9839,
+          "stratified_width": 186.3468
+        },
+        "discordant": {
+          "blocks": 125,
+          "tracts": 26,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 35.2,
+          "census_hit": 90.4,
+          "census_width": 79.408,
+          "prior_hit": 99.2,
+          "prior_width": 80.712,
+          "stratified_hit": 96.8,
+          "stratified_width": 69.048
+        }
+      },
+      "blocks": 7700,
+      "tracts": 246,
+      "status": {
+        "both": 7700,
+        "no_path": 3,
+        "no_road_300m": 1
+      }
+    }
+  },
+  "berks": {
+    "all": {
+      "census": {
+        "joint_pct": 78.3964,
+        "ci95": [
+          70.4431,
+          85.2419
+        ],
+        "width_s": 120.1292,
+        "diagnostic_width90_s": 197.6465,
+        "diagnostic_hit_pct": 90.2004
+      },
+      "prior": {
+        "joint_pct": 77.951,
+        "ci95": [
+          70.3013,
+          83.8951
+        ],
+        "width_s": 91.2639,
+        "diagnostic_width90_s": 157.9413,
+        "diagnostic_hit_pct": 90.2004
+      },
+      "stratified": {
+        "joint_pct": 77.0601,
+        "ci95": [
+          71.8899,
+          81.6125
+        ],
+        "width_s": 91.4065,
+        "diagnostic_width90_s": 138.3188,
+        "diagnostic_hit_pct": 90.2004
+      },
+      "width_change": {
+        "mean": 0.14254,
+        "ci95": [
+          -4.4636,
+          5.6986
+        ]
+      },
+      "hit_change": {
+        "mean": -0.89087,
+        "ci95": [
+          -5.6872,
+          4.8518
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 385,
+          "tracts": 55,
+          "miss_set_pct": 0.1299,
+          "miss_census_pct": 0.4576,
+          "census_hit": 81.039,
+          "census_width": 106.0,
+          "prior_hit": 81.8182,
+          "prior_width": 77.0104,
+          "stratified_hit": 78.961,
+          "stratified_width": 72.7506
+        },
+        "50to199": {
+          "blocks": 52,
+          "tracts": 33,
+          "miss_set_pct": 0.5609,
+          "miss_census_pct": 1.5636,
+          "census_hit": 59.6154,
+          "census_width": 192.0,
+          "prior_hit": 50.0,
+          "prior_width": 149.8077,
+          "stratified_hit": 59.6154,
+          "stratified_width": 173.8077
+        },
+        "200plus": {
+          "blocks": 12,
+          "tracts": 10,
+          "miss_set_pct": 8.0556,
+          "miss_census_pct": 0.2778,
+          "census_hit": 75.0,
+          "census_width": 262.0,
+          "prior_hit": 75.0,
+          "prior_width": 294.875,
+          "stratified_hit": 91.6667,
+          "stratified_width": 332.875
+        },
+        "discordant": {
+          "blocks": 7,
+          "tracts": 4,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 19.5238,
+          "census_hit": 71.4286,
+          "census_width": 118.2857,
+          "prior_hit": 71.4286,
+          "prior_width": 110.5714,
+          "stratified_hit": 71.4286,
+          "stratified_width": 124.2857
+        }
+      },
+      "blocks": 449,
+      "tracts": 61,
+      "status": {
+        "both": 7675,
+        "no_road_300m": 1
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 78.6192,
+        "ci95": [
+          71.1215,
+          85.1016
+        ],
+        "width_s": 69.1982,
+        "diagnostic_width90_s": 120.0924,
+        "diagnostic_hit_pct": 90.2004
+      },
+      "prior": {
+        "joint_pct": 77.7283,
+        "ci95": [
+          73.3475,
+          81.6983
+        ],
+        "width_s": 52.5824,
+        "diagnostic_width90_s": 78.249,
+        "diagnostic_hit_pct": 90.2004
+      },
+      "stratified": {
+        "joint_pct": 78.6192,
+        "ci95": [
+          73.9499,
+          83.192
+        ],
+        "width_s": 52.6492,
+        "diagnostic_width90_s": 87.6942,
+        "diagnostic_hit_pct": 90.4232
+      },
+      "width_change": {
+        "mean": 0.06682,
+        "ci95": [
+          -2.2106,
+          2.7749
+        ]
+      },
+      "hit_change": {
+        "mean": 0.89087,
+        "ci95": [
+          -2.4015,
+          4.8458
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 385,
+          "tracts": 55,
+          "miss_set_pct": 0.2597,
+          "miss_census_pct": 0.7792,
+          "census_hit": 80.7792,
+          "census_width": 62.0,
+          "prior_hit": 79.4805,
+          "prior_width": 45.0104,
+          "stratified_hit": 79.4805,
+          "stratified_width": 44.4545
+        },
+        "50to199": {
+          "blocks": 52,
+          "tracts": 33,
+          "miss_set_pct": 1.9231,
+          "miss_census_pct": 0.0,
+          "census_hit": 65.3846,
+          "census_width": 102.0,
+          "prior_hit": 67.3077,
+          "prior_width": 87.8077,
+          "stratified_hit": 75.0,
+          "stratified_width": 92.5
+        },
+        "200plus": {
+          "blocks": 12,
+          "tracts": 10,
+          "miss_set_pct": 8.3333,
+          "miss_census_pct": 0.0,
+          "census_hit": 66.6667,
+          "census_width": 158.0,
+          "prior_hit": 66.6667,
+          "prior_width": 142.875,
+          "stratified_hit": 66.6667,
+          "stratified_width": 142.875
+        },
+        "discordant": {
+          "blocks": 7,
+          "tracts": 4,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 28.5714,
+          "census_hit": 71.4286,
+          "census_width": 67.7143,
+          "prior_hit": 85.7143,
+          "prior_width": 74.2857,
+          "stratified_hit": 100.0,
+          "stratified_width": 82.5714
+        }
+      },
+      "blocks": 449,
+      "tracts": 61,
+      "status": {
+        "both": 449
+      }
+    }
+  },
+  "cobb": {
+    "all": {
+      "census": {
+        "joint_pct": 85.2926,
+        "ci95": [
+          82.5915,
+          87.8662
+        ],
+        "width_s": 137.2211,
+        "diagnostic_width90_s": 161.0406,
+        "diagnostic_hit_pct": 90.0052
+      },
+      "prior": {
+        "joint_pct": 95.4428,
+        "ci95": [
+          93.8892,
+          96.6836
+        ],
+        "width_s": 132.3294,
+        "diagnostic_width90_s": 92.448,
+        "diagnostic_hit_pct": 90.0052
+      },
+      "stratified": {
+        "joint_pct": 94.9249,
+        "ci95": [
+          93.5731,
+          96.0601
+        ],
+        "width_s": 110.5562,
+        "diagnostic_width90_s": 88.4684,
+        "diagnostic_hit_pct": 90.0052
+      },
+      "width_change": {
+        "mean": -21.77317,
+        "ci95": [
+          -23.995,
+          -19.287
+        ]
+      },
+      "hit_change": {
+        "mean": -0.51787,
+        "ci95": [
+          -1.3527,
+          0.3796
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 1348,
+          "tracts": 115,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 89.3917,
+          "census_width": 106.0,
+          "prior_hit": 96.9585,
+          "prior_width": 87.5957,
+          "stratified_hit": 96.7359,
+          "stratified_width": 70.3553
+        },
+        "50to199": {
+          "blocks": 438,
+          "tracts": 120,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 76.7123,
+          "census_width": 192.0,
+          "prior_hit": 91.5525,
+          "prior_width": 196.9589,
+          "stratified_hit": 89.0411,
+          "stratified_width": 147.9543
+        },
+        "200plus": {
+          "blocks": 145,
+          "tracts": 105,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 73.1034,
+          "census_width": 262.0,
+          "prior_hit": 93.1034,
+          "prior_width": 352.9724,
+          "stratified_hit": 95.8621,
+          "stratified_width": 371.3172
+        }
+      },
+      "blocks": 1931,
+      "tracts": 146,
+      "status": {
+        "both": 67023,
+        "no_path": 7
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 87.2087,
+        "ci95": [
+          85.2721,
+          88.9618
+        ],
+        "width_s": 78.2817,
+        "diagnostic_width90_s": 89.0263,
+        "diagnostic_hit_pct": 90.1088
+      },
+      "prior": {
+        "joint_pct": 97.0482,
+        "ci95": [
+          95.7696,
+          98.0267
+        ],
+        "width_s": 84.5137,
+        "diagnostic_width90_s": 60.8967,
+        "diagnostic_hit_pct": 90.057
+      },
+      "stratified": {
+        "joint_pct": 96.4785,
+        "ci95": [
+          95.431,
+          97.3446
+        ],
+        "width_s": 72.4288,
+        "diagnostic_width90_s": 59.9122,
+        "diagnostic_hit_pct": 90.0052
+      },
+      "width_change": {
+        "mean": -12.08493,
+        "ci95": [
+          -13.1016,
+          -10.9774
+        ]
+      },
+      "hit_change": {
+        "mean": -0.56965,
+        "ci95": [
+          -1.1988,
+          0.1094
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 1348,
+          "tracts": 115,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 89.6884,
+          "census_width": 62.0,
+          "prior_hit": 98.0712,
+          "prior_width": 55.5957,
+          "stratified_hit": 97.7003,
+          "stratified_width": 47.2515
+        },
+        "50to199": {
+          "blocks": 438,
+          "tracts": 120,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 79.9087,
+          "census_width": 102.0,
+          "prior_hit": 95.6621,
+          "prior_width": 134.9589,
+          "stratified_hit": 94.2922,
+          "stratified_width": 107.3607
+        },
+        "200plus": {
+          "blocks": 145,
+          "tracts": 105,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 86.2069,
+          "census_width": 158.0,
+          "prior_hit": 91.7241,
+          "prior_width": 200.9724,
+          "stratified_hit": 91.7241,
+          "stratified_width": 200.9724
+        }
+      },
+      "blocks": 1931,
+      "tracts": 146,
+      "status": {
+        "both": 1931
+      }
+    }
+  },
+  "bexar": {
+    "all": {
+      "census": {
+        "joint_pct": 92.8571,
+        "ci95": [
+          90.9701,
+          94.4964
+        ],
+        "width_s": 144.9683,
+        "diagnostic_width90_s": 123.8271,
+        "diagnostic_hit_pct": 90.056
+      },
+      "prior": {
+        "joint_pct": 94.211,
+        "ci95": [
+          92.598,
+          95.6091
+        ],
+        "width_s": 127.9603,
+        "diagnostic_width90_s": 100.4932,
+        "diagnostic_hit_pct": 90.0093
+      },
+      "stratified": {
+        "joint_pct": 95.7983,
+        "ci95": [
+          94.4444,
+          96.8986
+        ],
+        "width_s": 117.6802,
+        "diagnostic_width90_s": 87.8013,
+        "diagnostic_hit_pct": 90.1027
+      },
+      "width_change": {
+        "mean": -10.28011,
+        "ci95": [
+          -13.8258,
+          -6.221
+        ]
+      },
+      "hit_change": {
+        "mean": 1.5873,
+        "ci95": [
+          0.556,
+          2.6904
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 1392,
+          "tracts": 189,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 95.546,
+          "census_width": 106.0,
+          "prior_hit": 96.1207,
+          "prior_width": 80.3448,
+          "stratified_hit": 97.9885,
+          "stratified_width": 69.8276
+        },
+        "50to199": {
+          "blocks": 479,
+          "tracts": 141,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 89.1441,
+          "census_width": 192.0,
+          "prior_hit": 90.1879,
+          "prior_width": 164.4259,
+          "stratified_hit": 89.9791,
+          "stratified_width": 130.2965
+        },
+        "200plus": {
+          "blocks": 271,
+          "tracts": 153,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 85.6089,
+          "census_width": 262.0,
+          "prior_hit": 91.5129,
+          "prior_width": 308.0849,
+          "stratified_hit": 94.8339,
+          "stratified_width": 341.1771
+        }
+      },
+      "blocks": 2142,
+      "tracts": 255,
+      "status": {
+        "both": 64135,
+        "no_road_300m": 220,
+        "no_path": 37
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 92.4228,
+        "ci95": [
+          91.0216,
+          93.7619
+        ],
+        "width_s": 83.0215,
+        "diagnostic_width90_s": 72.8447,
+        "diagnostic_hit_pct": 90.0374
+      },
+      "prior": {
+        "joint_pct": 94.2002,
+        "ci95": [
+          92.6749,
+          95.485
+        ],
+        "width_s": 73.9771,
+        "diagnostic_width90_s": 58.6944,
+        "diagnostic_hit_pct": 90.0374
+      },
+      "stratified": {
+        "joint_pct": 94.0599,
+        "ci95": [
+          92.6206,
+          95.2556
+        ],
+        "width_s": 66.4616,
+        "diagnostic_width90_s": 54.0649,
+        "diagnostic_hit_pct": 90.0374
+      },
+      "width_change": {
+        "mean": -7.51543,
+        "ci95": [
+          -9.1034,
+          -5.6612
+        ]
+      },
+      "hit_change": {
+        "mean": -0.14032,
+        "ci95": [
+          -0.9511,
+          0.7466
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 1391,
+          "tracts": 189,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 94.105,
+          "census_width": 62.0,
+          "prior_hit": 95.2552,
+          "prior_width": 48.358,
+          "stratified_hit": 95.4709,
+          "stratified_width": 44.0518
+        },
+        "50to199": {
+          "blocks": 478,
+          "tracts": 140,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 88.4937,
+          "census_width": 102.0,
+          "prior_hit": 92.6778,
+          "prior_width": 102.5167,
+          "stratified_hit": 91.4226,
+          "stratified_width": 81.4331
+        },
+        "200plus": {
+          "blocks": 269,
+          "tracts": 152,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 90.7063,
+          "census_width": 158.0,
+          "prior_hit": 91.4498,
+          "prior_width": 155.7398,
+          "stratified_hit": 91.4498,
+          "stratified_width": 155.7398
+        }
+      },
+      "blocks": 2138,
+      "tracts": 255,
+      "status": {
+        "both": 2138,
+        "no_road_300m": 2,
+        "no_path": 2
+      }
+    }
+  },
+  "butler": {
+    "all": {
+      "census": {
+        "joint_pct": 64.3123,
+        "ci95": [
+          54.3922,
+          72.3478
+        ],
+        "width_s": 130.2454,
+        "diagnostic_width90_s": 265.9176,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "prior": {
+        "joint_pct": 77.3234,
+        "ci95": [
+          69.3119,
+          82.609
+        ],
+        "width_s": 118.9331,
+        "diagnostic_width90_s": 215.939,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "stratified": {
+        "joint_pct": 75.4647,
+        "ci95": [
+          69.2308,
+          80.2014
+        ],
+        "width_s": 117.7212,
+        "diagnostic_width90_s": 189.1424,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "width_change": {
+        "mean": -1.2119,
+        "ci95": [
+          -5.9806,
+          5.5143
+        ]
+      },
+      "hit_change": {
+        "mean": -1.85874,
+        "ci95": [
+          -5.3382,
+          2.4393
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 207,
+          "tracts": 27,
+          "miss_set_pct": 0.0966,
+          "miss_census_pct": 1.57,
+          "census_hit": 71.0145,
+          "census_width": 106.0,
+          "prior_hit": 81.1594,
+          "prior_width": 88.4541,
+          "stratified_hit": 81.1594,
+          "stratified_width": 84.9758
+        },
+        "50to199": {
+          "blocks": 45,
+          "tracts": 21,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.3865,
+          "census_hit": 42.2222,
+          "census_width": 192.0,
+          "prior_hit": 66.6667,
+          "prior_width": 183.7778,
+          "stratified_hit": 55.5556,
+          "stratified_width": 178.1778
+        },
+        "200plus": {
+          "blocks": 17,
+          "tracts": 13,
+          "miss_set_pct": 2.7926,
+          "miss_census_pct": 4.6547,
+          "census_hit": 41.1765,
+          "census_width": 262.0,
+          "prior_hit": 58.8235,
+          "prior_width": 318.4118,
+          "stratified_hit": 58.8235,
+          "stratified_width": 356.4118
+        },
+        "discordant": {
+          "blocks": 7,
+          "tracts": 3,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 48.9041,
+          "census_hit": 57.1429,
+          "census_width": 140.5714,
+          "prior_hit": 71.4286,
+          "prior_width": 149.1429,
+          "stratified_hit": 71.4286,
+          "stratified_width": 145.4286
+        }
+      },
+      "blocks": 269,
+      "tracts": 30,
+      "status": {
+        "both": 9017,
+        "no_road_300m": 3
+      }
+    },
+    "single": {
+      "census": {
+        "joint_pct": 72.4907,
+        "ci95": [
+          65.1929,
+          78.8556
+        ],
+        "width_s": 74.7584,
+        "diagnostic_width90_s": 168.8092,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "prior": {
+        "joint_pct": 84.3866,
+        "ci95": [
+          79.8028,
+          87.4577
+        ],
+        "width_s": 74.3309,
+        "diagnostic_width90_s": 107.5624,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "stratified": {
+        "joint_pct": 84.0149,
+        "ci95": [
+          79.2268,
+          87.879
+        ],
+        "width_s": 72.8587,
+        "diagnostic_width90_s": 94.8587,
+        "diagnostic_hit_pct": 90.3346
+      },
+      "width_change": {
+        "mean": -1.47212,
+        "ci95": [
+          -3.6563,
+          1.5825
+        ]
+      },
+      "hit_change": {
+        "mean": -0.37175,
+        "ci95": [
+          -2.9127,
+          2.5773
+        ]
+      },
+      "by_band": {
+        "under50": {
+          "blocks": 207,
+          "tracts": 27,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 1.4493,
+          "census_hit": 76.3285,
+          "census_width": 62.0,
+          "prior_hit": 85.5072,
+          "prior_width": 56.4541,
+          "stratified_hit": 85.9903,
+          "stratified_width": 56.3671
+        },
+        "50to199": {
+          "blocks": 45,
+          "tracts": 21,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 0.0,
+          "census_hit": 60.0,
+          "census_width": 102.0,
+          "prior_hit": 84.4444,
+          "prior_width": 121.7778,
+          "stratified_hit": 80.0,
+          "stratified_width": 113.3778
+        },
+        "200plus": {
+          "blocks": 17,
+          "tracts": 13,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 5.8824,
+          "census_hit": 58.8235,
+          "census_width": 158.0,
+          "prior_hit": 70.5882,
+          "prior_width": 166.4118,
+          "stratified_hit": 70.5882,
+          "stratified_width": 166.4118
+        },
+        "discordant": {
+          "blocks": 7,
+          "tracts": 3,
+          "miss_set_pct": 0.0,
+          "miss_census_pct": 42.8571,
+          "census_hit": 57.1429,
+          "census_width": 81.4286,
+          "prior_hit": 85.7143,
+          "prior_width": 95.7143,
+          "stratified_hit": 71.4286,
+          "stratified_width": 90.0
+        }
+      },
+      "blocks": 269,
+      "tracts": 30,
+      "status": {
+        "both": 269
+      }
+    }
+  }
+}

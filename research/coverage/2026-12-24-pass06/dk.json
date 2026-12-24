@@ -1,0 +1,21 @@
+{
+  "comparison": {
+    "url": "https://dcgis.dekalbcountyga.gov/mapping/rest/services/TaxParcels/FeatureServer/0",
+    "item": "c388629ef4214ee7972dc66201afd3c0",
+    "revision": null,
+    "count": 245755,
+    "fields": "OBJECTID,PARCELID,CLASSCD,CLASSDSCRP,STATUS,ZIP",
+    "id_sha256": "12af8649560f7358e12c89edf48b2c007d7aa23606fb514426755040d5566911",
+    "pages": 123
+  },
+  "equal_attribute_rows": 245755,
+  "invalid_comparison": 59,
+  "tested": 17624,
+  "matched_valid": 17624,
+  "unique_hit": 17623,
+  "inside": 17545,
+  "under99": 17624,
+  "under999": 17624,
+  "kept": 0,
+  "dropped_pairs": 17605
+}

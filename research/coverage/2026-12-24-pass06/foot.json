@@ -1,0 +1,137 @@
+{
+  "layer": {
+    "url": "https://www.horrycountysc.gov/parcelapp/rest/services/HorryCountyGIS/MapServer/27",
+    "item": null,
+    "revision": null,
+    "count": 417124,
+    "fields": "OBJECTID,FTR_CODE,SOURCE,RuleID",
+    "id_sha256": "98504933ff3bba2885938cd8330ede64e2ca67fdbe88f6396642a4829d417dc3",
+    "pages": 209
+  },
+  "codes": {
+    "1800": 198021,
+    "1840": 110819,
+    "1880": 73751,
+    "1810": 12855,
+    "1870": 12406,
+    "1820": 7473,
+    "1850": 1482,
+    "1830": 221,
+    "1890": 96
+  },
+  "source": {
+    "2023": 136610,
+    "1998": 67572,
+    "2005": 55239,
+    "2020": 39926,
+    "2014": 37928,
+    "2017": 31370,
+    "2008": 27971,
+    "2009": 7295,
+    "2001": 6812,
+    "2010": 4782,
+    "0": 1604,
+    "2006": 9,
+    "1999": 4,
+    "2007": 2
+  },
+  "invalid_total": 1,
+  "residential_rule_and_year": 196504,
+  "lots_invalid_pin": 3,
+  "roll_invalid_pin": 3,
+  "zip_invalid_pin": 6721,
+  "bad_or_repeated": 71411,
+  "duplicate_pins": 7,
+  "repeated_globalid": 0,
+  "lot_only": 2,
+  "roll_only": 0,
+  "bad_join": 71411,
+  "missing_effective_date": 207801,
+  "unique_postal_records": 154832,
+  "postal_failures": 174574,
+  "positive_improvements": 192826,
+  "key_and_class": 84576,
+  "invalid_lots": 87,
+  "invalid_principal": 0,
+  "multiple_lots": 27527,
+  "multiple_buildings": 59323,
+  "not_strictly_contained": 464,
+  "outside_after_centroid": 80,
+  "before_boundaries": 60050,
+  "failed_county_ok": 95,
+  "failed_zip_ok": 208,
+  "failed_block_ok": 54,
+  "unassigned_zcta": 0,
+  "zero_housing": 54,
+  "zip_disagreement": 642,
+  "baseline_replayed": 106455,
+  "records": 59171,
+  "missing_date": 51137,
+  "source_selected": {
+    "1998": 16321,
+    "2005": 12068,
+    "2008": 8616,
+    "2014": 6519,
+    "2017": 5644,
+    "2020": 3445,
+    "2023": 2493,
+    "2001": 1619,
+    "2009": 1409,
+    "2010": 1036,
+    "2006": 1
+  },
+  "status": {
+    "0": 59114,
+    "2": 53,
+    "12": 4
+  },
+  "zctas": 16,
+  "gap_p50_p95_m": [
+    26,
+    50
+  ],
+  "matched_osm": {
+    "overlap_lots": 13576,
+    "same_block": 13573,
+    "both_paired": 13575,
+    "only_county_paired": 0,
+    "only_osm_paired": 1,
+    "clinic_switch": 0,
+    "clinic_seconds": {
+      "bias": 0.0491,
+      "absolute_p50_p95_p99": [
+        0.0,
+        1.0,
+        5.0
+      ]
+    },
+    "clinic_meters": {
+      "bias": 1.8018,
+      "absolute_p50_p95_p99": [
+        1.0,
+        4.0,
+        46.0
+      ]
+    },
+    "accredited_switch": 0,
+    "accredited_seconds": {
+      "bias": 0.0566,
+      "absolute_p50_p95_p99": [
+        0.0,
+        1.0,
+        5.0
+      ]
+    },
+    "accredited_meters": {
+      "bias": 0.7154,
+      "absolute_p50_p95_p99": [
+        1.0,
+        4.0,
+        45.26
+      ]
+    }
+  },
+  "grid_overlap": 16,
+  "fewer_pairs": 0,
+  "thin_grid_replacements": 0
+}

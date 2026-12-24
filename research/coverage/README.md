@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 24, 2026 · Pass 05 complete · Research only**
+**December 24, 2026 · Pass 06 complete · Research only**
 
-[Pass 05 results, replay and next work](2026-12-24-pass05/README.md) supersede the older queues. Travis and DeKalb have 66,217 experimental route pairs across 63 previously unrepresented parcel ZCTAs and 19 already represented areas. The Will subset replaces its earlier trial for research comparisons only. Preserve all denser grids. The Sacramento uncertainty test missed the target in midsize blocks. No active acquisition or published changes.
+[Pass 06 results, replay and next work](2026-12-24-pass06/README.md) supersede the earlier queues. Horry has 59,114 experimental paired routes across 16 previously unrepresented parcel ZCTAs, held for dates and terms. The stricter Travis and DeKalb checks removed 609 earlier trial pairs. El Paso remains quarantined. Keep Census and grid estimates unchanged. Seven held-out counties showed uneven uncertainty coverage. No active acquisition or published changes.
+
+## Pass 05 archive
+
+[Pass 05 results, replay and next work](2026-12-24-pass05/README.md) superseded the older queues. Travis and DeKalb have 66,217 experimental route pairs across 63 previously unrepresented parcel ZCTAs and 19 already represented areas. The Will subset replaces its earlier trial for research comparisons only. Preserve all denser grids. The Sacramento uncertainty test missed the target in midsize blocks. No active acquisition or published changes.
 
 ## Pass 04 archive
 

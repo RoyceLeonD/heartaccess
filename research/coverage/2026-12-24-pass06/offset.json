@@ -1,0 +1,47 @@
+{
+  "checked": 1484,
+  "native": {
+    "median_dx_m": -0.0001,
+    "median_dy_m": 0.0,
+    "p05_median_p95_m": [
+      5e-05,
+      0.00012,
+      0.00998
+    ],
+    "median_overlap": 0.999988,
+    "pass_999": 1457
+  },
+  "web": {
+    "median_dx_m": 0.38511,
+    "median_dy_m": -0.71476,
+    "p05_median_p95_m": [
+      0.80807,
+      0.81191,
+      0.81657
+    ],
+    "median_overlap": 0.938843,
+    "pass_999": 0
+  },
+  "old_export": {
+    "median_dx_m": -0.38513,
+    "median_dy_m": 0.71475,
+    "p05_median_p95_m": [
+      0.81014,
+      0.8119,
+      0.81651
+    ],
+    "median_overlap": 0.938789,
+    "pass_999": 0
+  },
+  "new_export": {
+    "median_dx_m": -0.0,
+    "median_dy_m": -0.0,
+    "p05_median_p95_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "median_overlap": 1.0,
+    "pass_999": 1484
+  }
+}

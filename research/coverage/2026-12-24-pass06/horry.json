@@ -1,0 +1,82 @@
+{
+  "layer": {
+    "url": "https://www.horrycountysc.gov/parcelapp/rest/services/HorryCountyGIS/MapServer/40",
+    "item": null,
+    "revision": null,
+    "count": 303004,
+    "fields": "OBJECTID,PARCELTYPE,PIN,TMS,GlobalID,EffectiveDate",
+    "id_sha256": "c377a9046ee8519a93f5a42f62bb8b813945fe2775d6f08a8f0355fcba65d04f",
+    "pages": 152
+  },
+  "roll": {
+    "url": "https://www.horrycountysc.gov/parcelapp/rest/services/HorryCountyGIS/MapServer/24",
+    "item": null,
+    "revision": null,
+    "count": 303003,
+    "fields": "OBJECTID,PIN,TMS,PARCELTYPE,LandUseCode,MarketImprv",
+    "id_sha256": "f82d07970a963814d3a32aa8049d15cc1da04adb252fb2551dc6b5859c578611",
+    "pages": 152
+  },
+  "addresses": {
+    "url": "https://www.horrycountysc.gov/parcelapp/rest/services/HorryCountyGIS/MapServer/42",
+    "item": null,
+    "revision": null,
+    "count": 245083,
+    "fields": "OBJECTID,PIN,TMS,ZIPCODE",
+    "id_sha256": "b6864addb76a91a5d0f7b83679eb547e3e8bd986a3a4eb2f2ecc6f5f8ee55db3",
+    "pages": 123
+  },
+  "lots_invalid_pin": 3,
+  "roll_invalid_pin": 3,
+  "zip_invalid_pin": 6721,
+  "bad_or_repeated": 71411,
+  "duplicate_pins": 7,
+  "repeated_globalid": 0,
+  "lot_only": 2,
+  "roll_only": 0,
+  "bad_join": 71411,
+  "missing_effective_date": 207801,
+  "unique_postal_records": 154832,
+  "postal_failures": 174574,
+  "positive_improvements": 192826,
+  "confirmed_keys": 114024,
+  "invalid_geometry": 87,
+  "ambiguous_hits": 1736,
+  "unique_interior_ways": 29997,
+  "lots_with_building_and_key": 20357,
+  "failed_county_ok": 41,
+  "failed_zip_ok": 46,
+  "failed_block_ok": 76,
+  "unassigned_zcta": 0,
+  "zero_housing": 76,
+  "units": 203702,
+  "paired_units": 185245,
+  "zip_disagreement": 157,
+  "prior_key_or_lot": 0,
+  "published_collisions": 0,
+  "baseline_replayed": 106455,
+  "records": 20128,
+  "status": {
+    "0": 20127,
+    "2": 1
+  },
+  "zctas": 16,
+  "new_national": 16,
+  "new_with_pairs": 16,
+  "gap_p50_p95_m": [
+    25,
+    39
+  ],
+  "tags": {
+    "detached": 15348,
+    "house": 4188,
+    "terrace": 452,
+    "residential": 102,
+    "apartments": 30,
+    "static_caravan": 7,
+    "semidetached_house": 1
+  },
+  "grid_overlap": 16,
+  "fewer_pairs": 5,
+  "thin_grid_replacements": 3
+}

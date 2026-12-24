@@ -1,0 +1,86 @@
+{
+  "pima": {
+    "records": 188428,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "cobb": {
+    "records": 179277,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "dupage": {
+    "records": 192463,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "berks": {
+    "records": 113591,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "butler": {
+    "records": 52149,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "chester": {
+    "records": 152333,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "bexar": {
+    "records": 468034,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  }
+}

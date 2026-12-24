@@ -1,0 +1,22 @@
+{
+  "tested": 17624,
+  "valid_both": 17624,
+  "inside_unique_both": 17545,
+  "overlap_pass": 17248,
+  "median_iou": 0.9999889,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 34,
+  "failed_block_ok": 0,
+  "unassigned_zcta": 0,
+  "zero_housing": 0,
+  "baseline_replayed": 166964,
+  "retained": 17138,
+  "status": {
+    "0": 17121,
+    "12": 17
+  },
+  "zctas": 28,
+  "grid_overlap": 19,
+  "fewer_pairs": 2,
+  "thin_grid_replacements": 3
+}

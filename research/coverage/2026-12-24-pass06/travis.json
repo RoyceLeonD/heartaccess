@@ -1,0 +1,31 @@
+{
+  "comparison": {
+    "url": "https://gis.traviscountytx.gov/server1/rest/services/Boundaries_and_Jurisdictions/TCAD_public/MapServer/0",
+    "item": "04536aa9d78e41ce8d7da622554b937c",
+    "revision": null,
+    "count": 389622,
+    "fields": "OBJECTID,PROP_ID,geo_id",
+    "id_sha256": "9300f6669e1896883890aa2a298621fe3e87c4d3c3f672146ac8619d1cbe7928",
+    "pages": 195
+  },
+  "equal_attribute_rows": 389622,
+  "invalid_comparison": 14,
+  "tested": 48648,
+  "matched_valid": 48647,
+  "unique_hit": 48646,
+  "inside": 48646,
+  "under99": 103,
+  "under999": 124,
+  "kept": 48523,
+  "dropped_pairs": 125,
+  "baseline_replayed": 454927,
+  "status": {
+    "0": 48487,
+    "2": 28,
+    "12": 8
+  },
+  "zctas": 54,
+  "grid_overlap": 44,
+  "fewer_pairs": 8,
+  "thin_grid_replacements": 10
+}
