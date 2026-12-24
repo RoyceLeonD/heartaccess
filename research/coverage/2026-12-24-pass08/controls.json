@@ -1,0 +1,86 @@
+{
+  "bibb": {
+    "records": 4102,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "hall": {
+    "records": 67694,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "macon": {
+    "records": 36423,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "rock": {
+    "records": 45392,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "tazewell": {
+    "records": 38998,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "lafayette": {
+    "records": 91625,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "stlouis": {
+    "records": 81158,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  }
+}

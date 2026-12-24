@@ -1,0 +1,159 @@
+{
+  "assess": {
+    "url": "https://maps.nola.gov/server/rest/services/Assessor/Landbase_Layers/MapServer/0",
+    "item": "8686150059ff44649caa252562c09017",
+    "revision": null,
+    "count": 151247,
+    "fields": "OBJECTID,GEOPIN",
+    "id_sha256": "b8b42d3859035e3fe3435e46112a6355af32f7174307fd75e82c5b5ce792ded8",
+    "pages": 76,
+    "invalid": 2,
+    "repeat_rows": 2,
+    "unique_keys": 151246,
+    "not_in_assessor": 0,
+    "assessor_without": 0
+  },
+  "prop": {
+    "url": "https://gis.nola.gov/arcgis/rest/services/apps/property3/MapServer/15",
+    "item": null,
+    "revision": null,
+    "count": 161891,
+    "fields": "OBJECTID,PARCELID,TAXBILLID,PARID,USECD",
+    "id_sha256": "fa2d3a191963d471f0a23996e8ae568612909ef5e40a577e8ec6a2bcd95c9ebd",
+    "pages": 162,
+    "invalid": 0,
+    "repeat_rows": 13079,
+    "unique_keys": 150590,
+    "not_in_assessor": 1,
+    "assessor_without": 657
+  },
+  "monthly": {
+    "url": "https://data.nola.gov/resource/pzqp-4ri7.json",
+    "total": 163625,
+    "rowsUpdatedAt": 1798111739,
+    "id_sha256": "0246f13b9ff47d5de80e02a8fb40913a3a4096d1a7a20674344dc1133e563560",
+    "pages": 41,
+    "invalid": 1,
+    "repeat_rows": 16015,
+    "unique_keys": 150583,
+    "not_in_assessor": 13,
+    "assessor_without": 677
+  },
+  "null_use": 161891,
+  "tax_id_bad": 1566,
+  "property_parid_repeat": 2,
+  "monthly_parid_repeat": 1770,
+  "keys_confirmed": 146137,
+  "ab": {
+    "median_offset_m": [
+      0.5569127463968471,
+      -0.5869083283469081
+    ],
+    "iou_quantiles": [
+      0.8287302264035024,
+      0.8993508475302978,
+      0.9505908497868258
+    ]
+  },
+  "bc": {
+    "median_offset_m": [
+      -0.5569070311030373,
+      0.5869093695655465
+    ],
+    "iou_quantiles": [
+      0.8254480498940645,
+      0.8990344658616833,
+      0.9505253878848665
+    ]
+  },
+  "ac": {
+    "median_offset_m": [
+      -3.4924596548080444e-08,
+      -2.561137080192566e-08
+    ],
+    "iou_quantiles": [
+      0.999999986323177,
+      0.9999999936149901,
+      0.9999999972093349
+    ]
+  },
+  "minimum_pair_iou": {
+    "0.9": 71107,
+    "0.95": 7598,
+    "0.99": 303,
+    "0.999": 4
+  },
+  "invalid_geometry": 2,
+  "ambiguous_hits": 0,
+  "unique_interior_ways": 2982,
+  "lots_with_building_and_key": 1954,
+  "cross_registry_ambiguous": 1,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 5,
+  "failed_block_ok": 4,
+  "unassigned_zcta": 0,
+  "zero_housing": 4,
+  "units": 193840,
+  "paired_units": 193203,
+  "zip_disagreement": 4,
+  "published_collisions": 0,
+  "baseline_replayed": 92971,
+  "original": {
+    "0.99": 2,
+    "0.999": 0
+  },
+  "wide": {
+    "records": 1944,
+    "status": {
+      "0": 1943,
+      "2": 1
+    },
+    "zctas": 14,
+    "new_national": 14,
+    "new_paired": 14,
+    "gaps_m": [
+      23,
+      30
+    ],
+    "within50": 1941,
+    "tags": {
+      "house": 1864,
+      "detached": 37,
+      "residential": 20,
+      "apartments": 14,
+      "static_caravan": 5,
+      "semidetached_house": 3,
+      "terrace": 1
+    },
+    "blocks": 160,
+    "grid_overlap": 14,
+    "fewer_pairs": 7,
+    "thin_grid_replacements": 10
+  },
+  "strict": {
+    "records": 43,
+    "status": {
+      "0": 42,
+      "2": 1
+    },
+    "zctas": 8,
+    "new_national": 8,
+    "new_paired": 8,
+    "gaps_m": [
+      24.0,
+      47.84999999999999
+    ],
+    "within50": 41,
+    "tags": {
+      "house": 23,
+      "apartments": 8,
+      "residential": 7,
+      "static_caravan": 4,
+      "detached": 1
+    },
+    "blocks": 30,
+    "grid_overlap": 8,
+    "fewer_pairs": 8,
+    "thin_grid_replacements": 8
+  }
+}

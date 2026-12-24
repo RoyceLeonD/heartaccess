@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 24, 2026 · Pass 07 complete · Research only**
+**December 24, 2026 · Pass 08 complete · Research only**
 
-[Pass 07 results, replay and next work](2026-12-24-pass07/README.md) supersede the earlier queues. Chatham has 39,218 experimental pairs across 13 previously unrepresented parcel ZCTAs. Keep these private pending footprint dating and terms. Preserve the grid in all trials. A count-only comparison missed 63 areas with fewer distinct paired cells. Five new assessor tests found no consistent advantage over the time medoid. No active acquisition or published changes.
+[Pass 08 results, replay and next work](2026-12-24-pass08/README.md) supersede the earlier queues. In 149 of 233 overlapping state and ZIP areas, parcel counts hide fewer distinct paired cells. Preserve the grid. Orleans has 42 strict experimental pairs in eight areas, held for geometry, dates, terms and independent evidence. The spatial uncertainty model lost 6.06 percentage points versus density on fresh geography. Keep housing and routing defaults unchanged. No active acquisition or published changes.
+
+## Pass 07 archive
+
+[Pass 07 results, replay and next work](2026-12-24-pass07/README.md) superseded the earlier queues. Chatham has 39,218 experimental pairs across 13 previously unrepresented parcel ZCTAs. Keep these private pending footprint dating and terms. Preserve the grid in all trials. A count-only comparison missed 63 areas with fewer distinct paired cells. Five new assessor tests found no consistent advantage over the time medoid. No active acquisition or published changes.
 
 ## Pass 06 archive
 
