@@ -1,0 +1,44 @@
+{
+  "corroborated": {
+    "records": 4013,
+    "baseline_replayed": 166964,
+    "paired": 3956
+  },
+  "digest": {
+    "records": 42210,
+    "baseline_replayed": 166964,
+    "paired": 39218
+  },
+  "blocks": {
+    "no_road": 107,
+    "within300": 66,
+    "components": 65,
+    "max_nodes": 31,
+    "connected_or_labeled": 0,
+    "in_31411": 62,
+    "within300_in_31411": 54,
+    "units": 7586,
+    "within300_units": 4536
+  },
+  "lots": {
+    "no_road": 2977,
+    "within300": 2918,
+    "components": 692,
+    "max_nodes": 156,
+    "connected_or_labeled": 0,
+    "in_31411": 2786,
+    "within300_in_31411": 2740
+  },
+  "31411": {
+    "parcel_status": {
+      "2": 2786,
+      "0": 737,
+      "12": 15
+    },
+    "housing_units": {
+      "both": 779,
+      "no_road_300m": 3768
+    }
+  },
+  "year_after_2021": 12
+}

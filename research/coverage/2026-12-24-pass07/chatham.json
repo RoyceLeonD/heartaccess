@@ -1,0 +1,179 @@
+{
+  "structures": {
+    "url": "https://pub.sagis.org/arcgis/rest/services/OpenData/Community/MapServer/8",
+    "item": "7f9db9888d1f41e6ad06f26f82bd3fac",
+    "revision": null,
+    "count": 138287,
+    "fields": "OBJECTID,outline_id,PIN,status",
+    "id_sha256": "bd3e7e4da884cac0e18c3eb6c34b2b779c74a4c240121c6447d63ceaed4f778d",
+    "pages": 70
+  },
+  "2025": {
+    "url": "https://pub.sagis.org/arcgis/rest/services/OpenData/Parcels/MapServer/27",
+    "item": "64bc56413ff74aeeb18e398c79bfa7e5",
+    "revision": null,
+    "count": 125326,
+    "fields": "OBJECTID,PIN,PropAddress_Zip,FMV_Building,Property_Use,YearBuilt,Land_Use_1",
+    "id_sha256": "6697707a65ded909574eb6ade5e83d1f26c7aec50d347554717821c040e66039",
+    "pages": 63,
+    "malformed": 168,
+    "repeated_rows": 38,
+    "residential_lots": 108710,
+    "positive_building": 107954,
+    "built_year_ok": 96189,
+    "eligible": 94355,
+    "invalid_lots": 15,
+    "invalid_principal": 0,
+    "multiple_lots": 19345,
+    "multiple_buildings": 35022,
+    "not_strictly_contained": 1122,
+    "outside_after_centroid": 75,
+    "pin_conflict": 79,
+    "linked": 43708
+  },
+  "2024": {
+    "url": "https://pub.sagis.org/arcgis/rest/services/OpenData/Parcels/MapServer/26",
+    "item": "64bc56413ff74aeeb18e398c79bfa7e5",
+    "revision": null,
+    "count": 122834,
+    "fields": "OBJECTID,PIN,PropAddress_Zip,FMV_Building,Property_Use,YearBuilt,Land_Use_1",
+    "id_sha256": "dd591a53071b27149793543e02c771f8c5c45694502bc6a1a188cdc22dfe9237",
+    "pages": 62,
+    "malformed": 164,
+    "repeated_rows": 32,
+    "residential_lots": 106343,
+    "positive_building": 106246,
+    "built_year_ok": 94870,
+    "eligible": 93042,
+    "invalid_lots": 14,
+    "invalid_principal": 0,
+    "multiple_lots": 19333,
+    "multiple_buildings": 35019,
+    "not_strictly_contained": 1122,
+    "outside_after_centroid": 75,
+    "pin_conflict": 78,
+    "linked": 43717
+  },
+  "status_counts": {
+    "existing": 120753,
+    "new": 9594,
+    "changed": 4607,
+    "unknown": 3333
+  },
+  "repeated_outline": 0,
+  "repeated_footprint_pin": 73639,
+  "only_2025": 2602,
+  "only_2024": 113,
+  "common": 43664,
+  "source_zip_mismatch": 0,
+  "YearBuilt_mismatch": 7,
+  "outline_id_mismatch": 0,
+  "Land_Use_1_mismatch": 867,
+  "lon_e6_mismatch": 0,
+  "lat_e6_mismatch": 0,
+  "median_iou": 1.0,
+  "below_threshold": 20,
+  "before_geography": 42770,
+  "failed_county_ok": 12,
+  "failed_zip_ok": 106,
+  "failed_block_ok": 3,
+  "unassigned_zcta": 0,
+  "zero_housing": 3,
+  "units": 134146,
+  "paired_units": 126476,
+  "zip_disagreement": 498,
+  "baseline_replayed": 166964,
+  "records": 42210,
+  "status": {
+    "0": 39218,
+    "2": 2977,
+    "12": 15
+  },
+  "paired": 39218,
+  "zctas": 13,
+  "new": 13,
+  "new_pairs": 39218,
+  "gap": [
+    22,
+    43
+  ],
+  "blocks": 2938,
+  "grid_overlap": 13,
+  "fewer_pairs": 0,
+  "thin_grid_replacements": 0,
+  "corroborated": {
+    "before_geography": 4013,
+    "failed_county_ok": 0,
+    "failed_zip_ok": 0,
+    "failed_block_ok": 0,
+    "unassigned_zcta": 0,
+    "zero_housing": 0,
+    "baseline_replayed": 166964,
+    "records": 4013,
+    "status": {
+      "0": 3956,
+      "2": 57
+    },
+    "paired": 3956,
+    "zctas": 13,
+    "new": 13,
+    "new_pairs": 3956,
+    "gap": [
+      25,
+      45
+    ],
+    "blocks": 476,
+    "grid_overlap": 13,
+    "fewer_pairs": 2,
+    "thin_grid_replacements": 4,
+    "comparison": {
+      "overlap_lots": 4013,
+      "same_block": 4013,
+      "both_paired": 3956,
+      "only_county_paired": 1,
+      "only_osm_paired": 0,
+      "clinic_switch": 0,
+      "clinic_seconds": {
+        "bias": -0.0655,
+        "absolute_p50_p95_p99": [
+          0.0,
+          1.0,
+          5.0
+        ]
+      },
+      "clinic_meters": {
+        "bias": 0.0784,
+        "absolute_p50_p95_p99": [
+          1.0,
+          4.0,
+          50.45
+        ]
+      },
+      "accredited_switch": 0,
+      "accredited_seconds": {
+        "bias": -0.0571,
+        "absolute_p50_p95_p99": [
+          0.0,
+          1.0,
+          5.0
+        ]
+      },
+      "accredited_meters": {
+        "bias": -0.0872,
+        "absolute_p50_p95_p99": [
+          1.0,
+          4.0,
+          46.0
+        ]
+      }
+    },
+    "tags": {
+      "house": 3616,
+      "residential": 223,
+      "detached": 143,
+      "semidetached_house": 18,
+      "bungalow": 11,
+      "apartments": 2
+    }
+  }
+}

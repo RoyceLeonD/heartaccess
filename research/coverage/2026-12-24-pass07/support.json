@@ -1,0 +1,72 @@
+{
+  "digest": {
+    "grid_paired": 540,
+    "trial_pairs": 39218,
+    "trial_cells": 505,
+    "shared": 410,
+    "unmatched_grid": 130,
+    "trial_only_cells": 95,
+    "areas": 13,
+    "reconstructed_state_cells": 33300,
+    "fewer_pairs": 0,
+    "fewer_cells": 7,
+    "areas_missing_any": 12,
+    "count_pass_cell_loss": 7
+  },
+  "corroborated": {
+    "grid_paired": 540,
+    "trial_pairs": 3956,
+    "trial_cells": 194,
+    "shared": 170,
+    "unmatched_grid": 370,
+    "trial_only_cells": 24,
+    "areas": 13,
+    "reconstructed_state_cells": 33300,
+    "fewer_pairs": 2,
+    "fewer_cells": 12,
+    "areas_missing_any": 13,
+    "count_pass_cell_loss": 10
+  },
+  "horry": {
+    "grid_paired": 1382,
+    "trial_pairs": 59114,
+    "trial_cells": 1896,
+    "shared": 1123,
+    "unmatched_grid": 259,
+    "trial_only_cells": 773,
+    "areas": 16,
+    "reconstructed_state_cells": 18439,
+    "fewer_pairs": 0,
+    "fewer_cells": 3,
+    "areas_missing_any": 16,
+    "count_pass_cell_loss": 3
+  },
+  "dekalb": {
+    "grid_paired": 746,
+    "trial_pairs": 13557,
+    "trial_cells": 271,
+    "shared": 249,
+    "unmatched_grid": 497,
+    "trial_only_cells": 22,
+    "areas": 19,
+    "reconstructed_state_cells": 33300,
+    "fewer_pairs": 2,
+    "fewer_cells": 19,
+    "areas_missing_any": 19,
+    "count_pass_cell_loss": 17
+  },
+  "travis": {
+    "grid_paired": 1806,
+    "trial_pairs": 24884,
+    "trial_cells": 666,
+    "shared": 601,
+    "unmatched_grid": 1205,
+    "trial_only_cells": 65,
+    "areas": 44,
+    "reconstructed_state_cells": 101768,
+    "fewer_pairs": 8,
+    "fewer_cells": 44,
+    "areas_missing_any": 44,
+    "count_pass_cell_loss": 36
+  }
+}

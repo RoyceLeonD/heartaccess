@@ -1,0 +1,501 @@
+{
+  "digest": {
+    "no_road_300m": {
+      "total_blocks": 87,
+      "paired_references": 30,
+      "without_training": 4,
+      "any": {
+        "offered": 38,
+        "heldout_status": {
+          "0": 27,
+          "2": 11
+        },
+        "tracts": 20,
+        "paired_pct": [
+          71.0526,
+          55.7684,
+          96.0
+        ]
+      },
+      "all_three": {
+        "offered": 21,
+        "heldout_status": {
+          "0": 21
+        },
+        "tracts": 17,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "strict": {
+        "offered": 7,
+        "heldout_status": {
+          "0": 7
+        },
+        "tracts": 6,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "all_lot_status": {
+        "2": 2748,
+        "0": 1775,
+        "12": 12
+      },
+      "all_lot_status_31411": {
+        "2": 2628,
+        "0": 289,
+        "12": 12
+      }
+    },
+    "both": {
+      "total_blocks": 2851,
+      "paired_references": 2846,
+      "without_training": 306,
+      "any": {
+        "offered": 2545,
+        "heldout_status": {
+          "0": 2540,
+          "2": 5
+        },
+        "tracts": 85,
+        "paired_pct": [
+          99.8035,
+          99.4536,
+          100.0
+        ]
+      },
+      "all_three": {
+        "offered": 1936,
+        "heldout_status": {
+          "0": 1936
+        },
+        "tracts": 82,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "strict": {
+        "offered": 787,
+        "heldout_status": {
+          "0": 787
+        },
+        "tracts": 73,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "all_lot_status": {
+        "0": 37443,
+        "2": 229,
+        "12": 3
+      },
+      "all_lot_status_31411": {
+        "0": 448,
+        "2": 158,
+        "12": 3
+      }
+    },
+    "point_blocks": 787,
+    "census": {
+      "clinic_seconds": [
+        14.3558,
+        12.7781,
+        15.8964
+      ],
+      "accredited_seconds": [
+        13.7205,
+        12.1056,
+        15.3723
+      ],
+      "clinic_meters": [
+        180.2834,
+        155.1899,
+        208.366
+      ],
+      "accredited_meters": [
+        170.6493,
+        148.2609,
+        193.6351
+      ],
+      "road_gap_m": [
+        22.5032,
+        20.2986,
+        24.9369
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "geography": {
+      "clinic_seconds": [
+        13.5972,
+        12.0651,
+        15.2037
+      ],
+      "accredited_seconds": [
+        13.4956,
+        11.8643,
+        15.2436
+      ],
+      "clinic_meters": [
+        160.6353,
+        140.1343,
+        183.1941
+      ],
+      "accredited_meters": [
+        162.8679,
+        142.4152,
+        185.5549
+      ],
+      "road_gap_m": [
+        5.7751,
+        5.0814,
+        6.5616
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "medoid": {
+      "clinic_seconds": [
+        11.9454,
+        10.5806,
+        13.3008
+      ],
+      "accredited_seconds": [
+        11.8043,
+        10.3797,
+        13.313
+      ],
+      "clinic_meters": [
+        160.2376,
+        134.4517,
+        197.0505
+      ],
+      "accredited_meters": [
+        150.5527,
+        133.8224,
+        168.6295
+      ],
+      "road_gap_m": [
+        5.7166,
+        4.9604,
+        6.6067
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "central": {
+      "clinic_seconds": [
+        11.9682,
+        10.634,
+        13.3147
+      ],
+      "accredited_seconds": [
+        11.9136,
+        10.4839,
+        13.4201
+      ],
+      "clinic_meters": [
+        159.9047,
+        134.0952,
+        197.3455
+      ],
+      "accredited_meters": [
+        156.2897,
+        137.9604,
+        175.3901
+      ],
+      "road_gap_m": [
+        5.6201,
+        4.9032,
+        6.465
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "gap": {
+      "clinic_seconds": [
+        11.9034,
+        10.5584,
+        13.2404
+      ],
+      "accredited_seconds": [
+        11.8272,
+        10.4038,
+        13.3339
+      ],
+      "clinic_meters": [
+        154.5324,
+        132.8793,
+        181.8235
+      ],
+      "accredited_meters": [
+        149.6785,
+        133.3204,
+        166.9355
+      ],
+      "road_gap_m": [
+        4.4295,
+        3.8648,
+        5.056
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    }
+  },
+  "corroborated": {
+    "no_road_300m": {
+      "total_blocks": 31,
+      "paired_references": 15,
+      "without_training": 12,
+      "any": {
+        "offered": 13,
+        "heldout_status": {
+          "0": 11,
+          "2": 2
+        },
+        "tracts": 10,
+        "paired_pct": [
+          84.6154,
+          68.75,
+          100.0
+        ]
+      },
+      "all_three": {
+        "offered": 7,
+        "heldout_status": {
+          "0": 7
+        },
+        "tracts": 6,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "strict": {
+        "offered": 1,
+        "heldout_status": {
+          "0": 1
+        },
+        "tracts": 1,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "all_lot_status": {
+        "0": 203,
+        "2": 49
+      },
+      "all_lot_status_31411": {
+        "2": 29,
+        "0": 10
+      }
+    },
+    "both": {
+      "total_blocks": 445,
+      "paired_references": 443,
+      "without_training": 159,
+      "any": {
+        "offered": 285,
+        "heldout_status": {
+          "0": 285
+        },
+        "tracts": 45,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "all_three": {
+        "offered": 182,
+        "heldout_status": {
+          "0": 182
+        },
+        "tracts": 32,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "strict": {
+        "offered": 63,
+        "heldout_status": {
+          "0": 63
+        },
+        "tracts": 13,
+        "paired_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "all_lot_status": {
+        "0": 3753,
+        "2": 8
+      },
+      "all_lot_status_31411": {
+        "2": 6,
+        "0": 6
+      }
+    },
+    "point_blocks": 63,
+    "census": {
+      "clinic_seconds": [
+        11.0952,
+        6.3994,
+        12.654
+      ],
+      "accredited_seconds": [
+        10.1111,
+        6.1298,
+        12.1445
+      ],
+      "clinic_meters": [
+        188.1111,
+        77.1834,
+        242.1604
+      ],
+      "accredited_meters": [
+        160.4603,
+        77.2445,
+        202.0638
+      ],
+      "road_gap_m": [
+        25.1905,
+        18.0128,
+        34.286
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "geography": {
+      "clinic_seconds": [
+        9.8889,
+        6.1896,
+        11.5677
+      ],
+      "accredited_seconds": [
+        9.2063,
+        6.4545,
+        10.2804
+      ],
+      "clinic_meters": [
+        207.7937,
+        97.133,
+        275.2671
+      ],
+      "accredited_meters": [
+        177.0317,
+        94.3478,
+        258.4461
+      ],
+      "road_gap_m": [
+        5.4603,
+        3.3585,
+        7.2501
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "medoid": {
+      "clinic_seconds": [
+        9.1111,
+        6.8428,
+        10.3542
+      ],
+      "accredited_seconds": [
+        7.7619,
+        6.3255,
+        8.6737
+      ],
+      "clinic_meters": [
+        199.9683,
+        93.2589,
+        276.5637
+      ],
+      "accredited_meters": [
+        158.1746,
+        80.0731,
+        234.6756
+      ],
+      "road_gap_m": [
+        4.1111,
+        3.1281,
+        4.7424
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "central": {
+      "clinic_seconds": [
+        9.2222,
+        6.8693,
+        10.6112
+      ],
+      "accredited_seconds": [
+        7.8571,
+        6.2777,
+        8.9474
+      ],
+      "clinic_meters": [
+        189.8571,
+        73.7467,
+        247.7814
+      ],
+      "accredited_meters": [
+        154.4603,
+        74.7455,
+        222.4765
+      ],
+      "road_gap_m": [
+        4.2381,
+        3.1667,
+        5.1087
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    },
+    "gap": {
+      "clinic_seconds": [
+        9.2063,
+        6.7857,
+        10.5522
+      ],
+      "accredited_seconds": [
+        7.6984,
+        6.3214,
+        8.5385
+      ],
+      "clinic_meters": [
+        200.5873,
+        101.1306,
+        270.7858
+      ],
+      "accredited_meters": [
+        153.2698,
+        89.5755,
+        223.9514
+      ],
+      "road_gap_m": [
+        3.5397,
+        2.9583,
+        4.9048
+      ],
+      "clinic_id": 0.0,
+      "accredited_id": 0.0
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "pinal": {
+    "records": 145312,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "richmond": {
+    "records": 67006,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "mchenry": {
+    "records": 87706,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "stclair": {
+    "records": 82774,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "williamson": {
+    "records": 152664,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  }
+}

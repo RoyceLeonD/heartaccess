@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 24, 2026 · Pass 06 complete · Research only**
+**December 24, 2026 · Pass 07 complete · Research only**
 
-[Pass 06 results, replay and next work](2026-12-24-pass06/README.md) supersede the earlier queues. Horry has 59,114 experimental paired routes across 16 previously unrepresented parcel ZCTAs, held for dates and terms. The stricter Travis and DeKalb checks removed 609 earlier trial pairs. El Paso remains quarantined. Keep Census and grid estimates unchanged. Seven held-out counties showed uneven uncertainty coverage. No active acquisition or published changes.
+[Pass 07 results, replay and next work](2026-12-24-pass07/README.md) supersede the earlier queues. Chatham has 39,218 experimental pairs across 13 previously unrepresented parcel ZCTAs. Keep these private pending footprint dating and terms. Preserve the grid in all trials. A count-only comparison missed 63 areas with fewer distinct paired cells. Five new assessor tests found no consistent advantage over the time medoid. No active acquisition or published changes.
+
+## Pass 06 archive
+
+[Pass 06 results, replay and next work](2026-12-24-pass06/README.md) superseded the earlier queues. Horry has 59,114 experimental paired routes across 16 previously unrepresented parcel ZCTAs, held for dates and terms. The stricter Travis and DeKalb checks removed 609 earlier trial pairs. El Paso remains quarantined. Keep Census and grid estimates unchanged. Seven held-out counties showed uneven uncertainty coverage. No active acquisition or published changes.
 
 ## Pass 05 archive
 

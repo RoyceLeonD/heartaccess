@@ -1,0 +1,18 @@
+{
+  "tested": 48523,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 0,
+  "failed_block_ok": 0,
+  "unassigned_zcta": 0,
+  "zero_housing": 0,
+  "retained": 48523,
+  "dropped_pairs": 0,
+  "status": {
+    "0": 48487,
+    "2": 28,
+    "12": 8
+  },
+  "grid_overlap": 44,
+  "fewer_pairs": 8,
+  "thin_grid_replacements": 10
+}
