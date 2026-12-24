@@ -1,0 +1,42 @@
+{
+  "roll": {
+    "bulk_sha256": "fbfca59d40e612f626fcec52f7f292a7d271efccf3a2bf562b1b67b04d18b457",
+    "catalog_hash": "845633371ce06c23a85d9b9f5c969701e9bb821a32fd8869aa54fc118b19385c",
+    "bytes": 435386690,
+    "api": 584996,
+    "bulk": 584996,
+    "bulk_ids": 584996,
+    "api_only": 0,
+    "bulk_only": 0,
+    "different_fields": {
+      "CLASSDESC": 0,
+      "USEDESC": 0,
+      "YEARBLT": 0,
+      "FINISHEDLIVINGAREA": 0,
+      "has_number": 0
+    },
+    "different_rows": 0,
+    "screen_disagreements": 0,
+    "trial_unconfirmed": 0
+  },
+  "geometry": {
+    "geojson_sha256": "28447d3ef1a7af821aabd58ce77881841445a71774f4b0bba95bd1cac18cacdc",
+    "shapes": 587066,
+    "geojson": 587066,
+    "shared_globalid": 587066,
+    "export_only": 0,
+    "shape_only": 0,
+    "pin_raw_difference": 8,
+    "pin_difference": 0,
+    "invalid_either": 63,
+    "valid_nonidentical": 0,
+    "nonidentical_shapes": 20,
+    "trial_unconfirmed": 0,
+    "released_cross_checks": {
+      "rows": 125,
+      "inside_verified_shapes": 1,
+      "intersecting_trial_lots": 0,
+      "within_25m": 0
+    }
+  }
+}

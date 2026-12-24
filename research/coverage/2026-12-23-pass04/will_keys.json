@@ -1,0 +1,21 @@
+{
+  "february": 282294,
+  "november": 284164,
+  "shared_globalid": 0,
+  "globalid_only_february": 282294,
+  "globalid_only_november": 284164,
+  "pin_changed": 0,
+  "shared_pins": 281882,
+  "same_unique_pin_id_subtype": 0,
+  "candidate_stable": 0,
+  "paired_stable": 0,
+  "february_pins": 282289,
+  "november_pins": 284157,
+  "unique_both": 281875,
+  "unique_both_same_subtype": 281810,
+  "candidate_repeat_pin": 72034,
+  "paired_repeat_pin": 71807,
+  "grid_overlap": 19,
+  "fewer_pairs": 3,
+  "thin_grid_replacements": 3
+}

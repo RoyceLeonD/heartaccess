@@ -1,0 +1,47 @@
+{
+  "url": "https://webapp.willcountyillinois.com/WebsiteDataStore/WillCounty_Tax_Map_Parcels_LY.zip",
+  "sha256": "e736e7da9ac655f99b5318f4cb23f3824eb9487c7dc59c8adb28b711f1d7b842",
+  "export": "2026-11-20",
+  "rows": 284164,
+  "globalids": 284164,
+  "pins": 284157,
+  "invalid_geometry": 30,
+  "duplicate_pin_rows": 12,
+  "invalid_pin": 0,
+  "other_subtypes": 13858,
+  "ambiguous_hits": 454,
+  "unique_interior_ways": 73762,
+  "lots_with_building_and_key": 73214,
+  "failed_county_ok": 96,
+  "failed_zip_ok": 576,
+  "failed_block_ok": 551,
+  "unassigned_zcta": 0,
+  "zero_housing": 551,
+  "published_collisions": 0,
+  "baseline_replayed": 284532,
+  "records": 72040,
+  "status": {
+    "0": 71813,
+    "2": 149,
+    "12": 78
+  },
+  "zctas": 39,
+  "new_national": 19,
+  "new_with_pairs": 19,
+  "gap_p50_p95_m": [
+    26,
+    36
+  ],
+  "tags": {
+    "house": 70134,
+    "residential": 926,
+    "detached": 372,
+    "apartments": 349,
+    "semidetached_house": 139,
+    "terrace": 91,
+    "static_caravan": 29
+  },
+  "grid_overlap": 19,
+  "fewer_pairs": 3,
+  "thin_grid_replacements": 3
+}

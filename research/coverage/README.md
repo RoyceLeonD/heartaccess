@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 23, 2026 · Pass 03 complete · Research only**
+**December 23, 2026 · Pass 04 complete · Research only**
 
-[Pass 03 findings, replay and next work](2026-12-23-pass03/README.md) supersede the older queues. Macomb has 93,382 experimental pairs in 38 ZCTAs, 35 new. Preserve seven denser grids. Allegheny is quarantined. No changes to published data or default models.
+[Pass 04 results, replay and next work](2026-12-23-pass04/README.md) supersede the older queues. Santa Clara has 104,950 experimental pairs across 59 ZCTAs, 54 new against the release. Will County remains quarantined after a cross-vintage key failure. Preserve the grid and Census defaults. No active acquisition.
+
+## Pass 03 archive
+
+[Pass 03 findings, replay and next work](2026-12-23-pass03/README.md) superseded the pass 02 queue. Macomb has 93,382 experimental pairs in 38 ZCTAs, 35 new. Preserve seven denser grids. Allegheny is quarantined. No changes to published data or default models.
 
 ## Pass 02 archive
 

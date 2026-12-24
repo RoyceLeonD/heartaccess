@@ -1,0 +1,55 @@
+{
+  "url": "https://services2.arcgis.com/tcv2cMrq63AgvbHF/arcgis/rest/services/Parcels_Public_View/FeatureServer/0",
+  "item": "beb8b2e587d1450792e66cf07d831616",
+  "revision": {
+    "lastEditDate": 1797608888843,
+    "schemaLastEditDate": 1797608888843,
+    "dataLastEditDate": 1797608888843
+  },
+  "count": 505060,
+  "oid_sha256_le64": "7c5759abfba99022b3253af6441888f55ff82c8748a5168efee12acee649d025",
+  "pages": 253,
+  "invalid_geometry": 58,
+  "invalid_apn": 8427,
+  "repeated_nonnull_apn": 0,
+  "dashed_mismatch": 0,
+  "invalid_year": 30256,
+  "ambiguous_hits": 2090,
+  "unique_interior_ways": 117600,
+  "lots_with_building_and_key": 107203,
+  "failed_county_ok": 13,
+  "failed_zip_ok": 927,
+  "failed_block_ok": 53,
+  "unassigned_zcta": 0,
+  "zero_housing": 53,
+  "prior_point_or_id_overlap": 0,
+  "published_collisions": 0,
+  "baseline_replayed": 377384,
+  "records": 106224,
+  "status": {
+    "0": 104950,
+    "2": 1216,
+    "12": 58
+  },
+  "zctas": 59,
+  "new_national": 54,
+  "new_with_pairs": 54,
+  "gap_p50_p95_m": [
+    24,
+    37
+  ],
+  "tags": {
+    "detached": 49516,
+    "house": 46173,
+    "residential": 6776,
+    "apartments": 1906,
+    "terrace": 1182,
+    "semidetached_house": 617,
+    "static_caravan": 40,
+    "bungalow": 13,
+    "cabin": 1
+  },
+  "grid_overlap": 54,
+  "fewer_pairs": 2,
+  "thin_grid_replacements": 3
+}
