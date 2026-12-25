@@ -1,0 +1,85 @@
+{
+  "erie": {
+    "url": "https://gis.eriecountypa.gov/server/rest/services/Hosted/TaxParcel049_Final_WFL1/FeatureServer/1",
+    "n": 113168,
+    "revision": {
+      "lastEditDate": 1788390017856
+    },
+    "fields": "fid,taxpin,muni,district,class,luc,lucdesc,str1desc,str2desc,bldgval,sqft",
+    "invalid": 31,
+    "invalid_id": 126,
+    "duplicate_valid_rows": 26,
+    "unique_id": 113030,
+    "pages": 57,
+    "fid_holes": 0
+  },
+  "second": {
+    "url": "https://gis.eriecountypa.gov/server/rest/services/Hosted/TP049_PublicM/FeatureServer/0",
+    "n": 112682,
+    "revision": {
+      "lastEditDate": 1797624065281
+    },
+    "fields": "fid,taxpin,sqft",
+    "invalid": 34,
+    "invalid_id": 123,
+    "duplicate_valid_rows": 38,
+    "unique_id": 112541,
+    "pages": 57,
+    "fid_holes": 0
+  },
+  "old_only": 957,
+  "new_only": 459,
+  "eligible": 69415,
+  "matched": 69366,
+  "equal_sqft": 68592,
+  "exact_geometry": 0,
+  "consistent": 67019,
+  "unique_xy": 67019,
+  "exclusive": 66963,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 369,
+  "failed_zip_ok": 753,
+  "failed_block_ok": 50,
+  "unassigned_zcta": 0,
+  "zero_housing": 49,
+  "units": 119791,
+  "paired_units": 108022,
+  "block_zcta_mismatch": 49,
+  "baseline_replayed": 278324,
+  "records": 65804,
+  "status": {
+    "0": 65705,
+    "2": 99
+  },
+  "types": {
+    "R-10": 65804
+  },
+  "blocks": 4806,
+  "areas": 30,
+  "new_paired_areas": 29,
+  "new_pairs": 63610,
+  "near50": 56503,
+  "gap_p50_p95": [
+    29.0,
+    88.0
+  ],
+  "state_cells": 41616,
+  "grid": {
+    "areas": 29,
+    "fewer_pairs": 2,
+    "fewer_cells": 5,
+    "hidden_loss": 3,
+    "missing_any": 22,
+    "hidden_inside": 8,
+    "hidden_outside": 0,
+    "grid_paired": 1151,
+    "trial_pairs": 63610,
+    "trial_cells": 1765,
+    "shared": 913,
+    "unmatched_grid": 238,
+    "trial_only_cells": 852,
+    "unmatched_inside": 96,
+    "unmatched_outside": 142
+  }
+}
