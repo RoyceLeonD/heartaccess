@@ -1,0 +1,51 @@
+{
+  "input": 256810,
+  "single_hit": 203788,
+  "also_mapped": 40942,
+  "matched_lots": 129471,
+  "different_block": 308,
+  "baseline_replayed": 201484,
+  "tags": {
+    "address": 129163
+  },
+  "reference_status": {
+    "0": 128419,
+    "2": 744
+  },
+  "centroid_status": {
+    "0": 128300,
+    "2": 863
+  },
+  "centroid_only": 102,
+  "way_only": 221,
+  "common": 128198,
+  "common_blocks": 5819,
+  "common_areas": 39,
+  "baseline_missing": 11397,
+  "clinic_swaps": 43,
+  "clinic_meters": [
+    22.056670150860388,
+    2.0,
+    70.0,
+    359.02999999999884
+  ],
+  "clinic_seconds": [
+    2.0655938470178943,
+    0.0,
+    12.0,
+    34.0
+  ],
+  "accredited_swaps": 0,
+  "accredited_meters": [
+    22.206516482316417,
+    2.0,
+    70.0,
+    363.02999999999884
+  ],
+  "accredited_seconds": [
+    2.069556467339584,
+    0.0,
+    12.0,
+    34.0
+  ]
+}

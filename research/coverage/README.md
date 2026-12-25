@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 24, 2026 · Pass 10 complete · Research only**
+**December 25, 2026 · Pass 11 complete · Research only**
 
-[Pass 10 results, replay and next work](2026-12-24-pass10/README.md) supersede the earlier queues. Fort Bend and Erie have 308,496 experimental paired parcel routes, including 223,739 in 52 previously unrepresented parcel ZCTAs. Keep them private for date, geography, inventory and terms checks. Preserve 717 unmatched grid cells. Same-lot accuracy gains did not extend to different lots. Reject the 50 m housing rule. No active acquisition or published changes.
+[Pass 11 results, replay and next work](2026-12-25-pass11/README.md) supersede the earlier queues. Kent County MI has 173,694 experimental paired parcel routes, including 152,419 in 30 previously unrepresented parcel ZCTAs. Preserve the grid and the Census default. Keep the private records on hold for inventory, vintage, projection and reuse checks. In 317 Kent address reviews the competing-edge warning identified 78 minute-level differences versus 16 by road gap. No active acquisition or published changes.
+
+## Pass 10 archive
+
+[Pass 10 results, replay and next work](2026-12-24-pass10/README.md) superseded the earlier queues. Fort Bend and Erie have 308,496 experimental paired parcel routes, including 223,739 in 52 previously unrepresented parcel ZCTAs. Keep them private for date, geography, inventory and terms checks. Preserve 717 unmatched grid cells. Same-lot accuracy gains did not extend to different lots. Reject the 50 m housing rule. No active acquisition or published changes.
 
 ## Pass 09 archive
 

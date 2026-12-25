@@ -1,0 +1,82 @@
+{
+  "erie": {
+    "common": 15181,
+    "budget": 44,
+    "events": 25,
+    "captured": 18,
+    "gap_captured": 4,
+    "warn_wrong": 0,
+    "gap_wrong": 0,
+    "total_wrong": 0,
+    "overlap": 2,
+    "tracts": 63,
+    "tracts_better": 3,
+    "tracts_worse": 2,
+    "recall_gain_pp": 56.0,
+    "ci_recall_gain_pp": [
+      -50.0,
+      87.5
+    ],
+    "draws_without_events": 0
+  },
+  "fortbend": {
+    "common": 9811,
+    "budget": 110,
+    "events": 31,
+    "captured": 22,
+    "gap_captured": 2,
+    "warn_wrong": 6,
+    "gap_wrong": 0,
+    "total_wrong": 8,
+    "overlap": 6,
+    "tracts": 88,
+    "tracts_better": 8,
+    "tracts_worse": 2,
+    "recall_gain_pp": 64.5161,
+    "ci_recall_gain_pp": [
+      30.7609,
+      81.6335
+    ],
+    "draws_without_events": 0
+  },
+  "kent": {
+    "common": 41800,
+    "budget": 91,
+    "events": 37,
+    "captured": 16,
+    "gap_captured": 4,
+    "warn_wrong": 21,
+    "gap_wrong": 0,
+    "total_wrong": 29,
+    "overlap": 5,
+    "tracts": 131,
+    "tracts_better": 8,
+    "tracts_worse": 1,
+    "recall_gain_pp": 32.4324,
+    "ci_recall_gain_pp": [
+      10.7096,
+      52.7778
+    ],
+    "draws_without_events": 0
+  },
+  "addresses": {
+    "common": 128198,
+    "budget": 317,
+    "events": 383,
+    "captured": 78,
+    "gap_captured": 16,
+    "warn_wrong": 21,
+    "gap_wrong": 2,
+    "total_wrong": 43,
+    "overlap": 7,
+    "tracts": 144,
+    "tracts_better": 36,
+    "tracts_worse": 4,
+    "recall_gain_pp": 16.188,
+    "ci_recall_gain_pp": [
+      10.8041,
+      22.5405
+    ],
+    "draws_without_events": 0
+  }
+}
