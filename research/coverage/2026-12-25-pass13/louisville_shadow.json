@@ -1,0 +1,49 @@
+{
+  "n": 192748,
+  "both": 192711,
+  "reference": 192715,
+  "warn": 829,
+  "missing_alt_only_diagnostic": 4,
+  "common": 192705,
+  "over_minute": 434,
+  "caught": 236,
+  "all": {
+    "rows": 192705,
+    "tracts": 213,
+    "mae_s": 2.3114190083287927,
+    "over_minute": 434,
+    "wrong": 77,
+    "mean_road_gap": 30.796554565429688,
+    "minute_pct": [
+      0.2252,
+      0.1724,
+      0.2851
+    ]
+  },
+  "flagged": {
+    "rows": 829,
+    "tracts": 124,
+    "mae_s": 26.324487334137515,
+    "over_minute": 236,
+    "wrong": 48,
+    "mean_road_gap": 40.869205474853516,
+    "minute_pct": [
+      28.468,
+      23.5145,
+      33.6172
+    ]
+  },
+  "other": {
+    "rows": 191876,
+    "tracts": 213,
+    "mae_s": 2.2076705789155495,
+    "over_minute": 198,
+    "wrong": 29,
+    "mean_road_gap": 30.75303840637207,
+    "minute_pct": [
+      0.1032,
+      0.0739,
+      0.1364
+    ]
+  }
+}

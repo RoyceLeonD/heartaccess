@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 25, 2026 · Pass 12 complete · Research only**
+**December 25, 2026 · Pass 13 complete · Research only**
 
-[Pass 12 results, replay and next work](2026-12-25-pass12/README.md) supersede the earlier queues. Two private trials added 129,622 experimental paired parcel routes across Genesee County MI and Peachtree Corners GA. Keep both on hold. Preserve all grid cells and the housing default. The two-search warning missed more destination changes in Allegheny. No active acquisition or published changes.
+[Pass 13 results, replay and next work](2026-12-25-pass13/README.md) supersede the earlier queues. Restore both new private archives. Nueces TX has 78,187 experimental paired parcel routes on hold. Jefferson KY address sites support a routing review experiment only. At 805 reviews the directional ranking caught 265 large differences versus 237 for voting in withheld tracts. Validate on independent buildings. Preserve all grid cells and the housing default. No active acquisition or published changes.
+
+## Pass 12 archive
+
+[Pass 12 results, replay and next work](2026-12-25-pass12/README.md) superseded the earlier queues. Two private trials added 129,622 experimental paired parcel routes across Genesee County MI and Peachtree Corners GA. Keep both on hold. Preserve all grid cells and the housing default. The two-search warning missed more destination changes in Allegheny. No active acquisition or published changes.
 
 ## Pass 11 archive
 

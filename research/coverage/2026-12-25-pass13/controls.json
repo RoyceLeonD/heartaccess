@@ -1,0 +1,50 @@
+{
+  "peach": {
+    "records": 9469,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "clinton": {
+    "records": 11585,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "jackson": {
+    "records": 13353,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "woodford": {
+    "records": 10434,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  }
+}

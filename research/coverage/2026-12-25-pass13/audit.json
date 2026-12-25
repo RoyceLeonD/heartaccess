@@ -1,0 +1,78 @@
+{
+  "roll": {
+    "orphan_ids": 906,
+    "orphan_a1": 788,
+    "gis08": {
+      "orphan_rows_with_polygon_id": 693,
+      "a1_polygon_rows_without_property": 620
+    },
+    "gis10": {
+      "orphan_rows_with_polygon_id": 687,
+      "a1_polygon_rows_without_property": 625
+    }
+  },
+  "overlap": {
+    "p5/tcad": {
+      "coordinates": 0,
+      "blocks": 0,
+      "zctas": 0
+    },
+    "p6/ep": {
+      "coordinates": 0,
+      "blocks": 0,
+      "zctas": 0
+    },
+    "p7/travis_union": {
+      "coordinates": 0,
+      "blocks": 0,
+      "zctas": 0
+    },
+    "p10/fortbend": {
+      "coordinates": 0,
+      "blocks": 0,
+      "zctas": 0
+    },
+    "Bell": {
+      "rows": 5626,
+      "coordinates": 0
+    },
+    "Caldwell": {
+      "rows": 63,
+      "coordinates": 0
+    },
+    "Cameron": {
+      "rows": 185062,
+      "coordinates": 0
+    },
+    "Galveston": {
+      "rows": 18229,
+      "coordinates": 0
+    }
+  },
+  "gates": {
+    "14": {
+      "kept": 33,
+      "above_units": 17,
+      "spread": 10,
+      "nonunanimous": 5,
+      "different": 1,
+      "now_selected": 32
+    },
+    "15": {
+      "kept": 29,
+      "above_units": 20,
+      "spread": 11,
+      "nonunanimous": 0,
+      "different": 0,
+      "now_selected": 29
+    },
+    "16": {
+      "kept": 2,
+      "above_units": 2,
+      "spread": 0,
+      "nonunanimous": 0,
+      "different": 0,
+      "now_selected": 2
+    }
+  }
+}

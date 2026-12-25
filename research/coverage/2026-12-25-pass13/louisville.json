@@ -1,0 +1,85 @@
+{
+  "ky": {
+    "total": 293489,
+    "gaps": 430073
+  },
+  "repeat_lrsn": 132,
+  "repeat_parcel": 5886,
+  "repeat_guid": 0,
+  "invalid": 28,
+  "parcel_type": 284777,
+  "id_pass": 284703,
+  "unique_centroid": 284694,
+  "interior": 283865,
+  "mapped_before_release_exclusion": 11635,
+  "prior_key_or_lot": 11871,
+  "prior_coordinate": 0,
+  "failed_county_ok": 536,
+  "failed_zip_ok": 4065,
+  "failed_block_ok": 7590,
+  "unassigned_zcta": 32,
+  "zero_housing": 7397,
+  "units": 356887,
+  "paired_units": 355504,
+  "block_zcta_mismatch": 7397,
+  "mapped_after_exclusion": 0,
+  "land": {
+    "total": 287934,
+    "gaps": 0
+  },
+  "invalid_land": 75,
+  "historic_one": 223844,
+  "unique_land": 209257,
+  "median_iou": 1.0,
+  "historic_overlap": 196871,
+  "addr": {
+    "total": 452054,
+    "gaps": 0
+  },
+  "active_codes": 1,
+  "repeat_address_parcel_rows": 192237,
+  "unique_addresses": 259817,
+  "address_dual_key": 193668,
+  "site_zip_match": 192933,
+  "unique_both": 192932,
+  "same_block": 192748,
+  "mapped_final": 0,
+  "cad_primary_y": 4,
+  "baseline_replayed": 93089,
+  "records": 192748,
+  "status": {
+    "0": 192711,
+    "2": 32,
+    "12": 5
+  },
+  "types": {
+    "Historical single-family location test": 192748
+  },
+  "blocks": 7364,
+  "areas": 37,
+  "new_paired_areas": 1,
+  "new_pairs": 2862,
+  "near50": 185336,
+  "gap_p50_p95": [
+    29.0,
+    47.0
+  ],
+  "state_cells": 37278,
+  "grid": {
+    "areas": 1,
+    "fewer_pairs": 0,
+    "fewer_cells": 1,
+    "hidden_loss": 1,
+    "missing_any": 1,
+    "hidden_inside": 1,
+    "hidden_outside": 0,
+    "grid_paired": 15,
+    "trial_pairs": 2862,
+    "trial_cells": 14,
+    "shared": 14,
+    "unmatched_grid": 1,
+    "trial_only_cells": 0,
+    "unmatched_inside": 1,
+    "unmatched_outside": 0
+  }
+}

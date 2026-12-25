@@ -1,0 +1,33 @@
+{
+  "sites": 192748,
+  "centroid_only": 6,
+  "address_only": 10,
+  "common": 192705,
+  "mapped_common": 0,
+  "clinic_swaps": 77,
+  "clinic_seconds": [
+    2.2194442282244884,
+    0.0,
+    14.0,
+    31.0
+  ],
+  "clinic_meters": [
+    21.674933188033524,
+    2.0,
+    76.0,
+    359.0
+  ],
+  "accredited_swaps": 0,
+  "accredited_seconds": [
+    2.2191328714875067,
+    0.0,
+    15.0,
+    31.0
+  ],
+  "accredited_meters": [
+    21.612298591110765,
+    2.0,
+    76.0,
+    351.0
+  ]
+}

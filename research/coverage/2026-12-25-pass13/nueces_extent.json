@@ -1,0 +1,135 @@
+{
+  "all": {
+    "common": 3752,
+    "budget": 4,
+    "events": 5,
+    "wrong": 0,
+    "tracts": 26,
+    "methods": {
+      "gap": {
+        "captured": 0,
+        "wrong": 0,
+        "near50": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "direction_better": 1,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          60.0,
+          60.0
+        ]
+      },
+      "previous": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "vote": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "direction": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "locked": 0
+  },
+  "fresh": {
+    "common": 3592,
+    "budget": 4,
+    "events": 5,
+    "wrong": 0,
+    "tracts": 26,
+    "methods": {
+      "gap": {
+        "captured": 0,
+        "wrong": 0,
+        "near50": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "direction_better": 1,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          60.0,
+          60.0
+        ]
+      },
+      "previous": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "vote": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "direction": {
+        "captured": 3,
+        "wrong": 0,
+        "near50": 4,
+        "precision": 0.75,
+        "recall": 0.6,
+        "direction_better": 0,
+        "direction_worse": 0,
+        "valid_samples": 3161,
+        "direction_minus_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "locked": 0
+  },
+  "removed": 160
+}
