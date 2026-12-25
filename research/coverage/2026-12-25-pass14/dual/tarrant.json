@@ -1,0 +1,93 @@
+{
+  "Parcels.zip": {
+    "size": 111242488,
+    "sha256": "8da0b468cf23a8038a55f50d3d5880cda0dde4ef2599e1f21952ae10813358a8",
+    "members": 8,
+    "records": 696473
+  },
+  "PropertyData(Delimited).ZIP": {
+    "size": 103934890,
+    "sha256": "bdd1e22703f7a0ad7f8297427e5bcd215f86fbff3c2ed8efcd3c607c68209a8b",
+    "members": 1,
+    "records": 2295426,
+    "bad": 1,
+    "types": {
+      "M": 1207793,
+      "R": 670591,
+      "": 286691,
+      "P": 68313,
+      "C": 62038
+    }
+  },
+  "PropertyData(Delimited)_R.ZIP": {
+    "size": 51564111,
+    "sha256": "a97c6e0751f132781eb977a5376a83548c80b319f5021f2f042a1d706b5216b9",
+    "members": 1,
+    "records": 670591,
+    "bad": 0,
+    "types": {
+      "R": 670591
+    }
+  },
+  "dual": true,
+  "duplicate_accounts": 11855,
+  "duplicate_pidn": 12782,
+  "duplicate_links": 46842,
+  "residential": 508412,
+  "invalid": 33,
+  "missing_pin": 14,
+  "repeated_pin": 46,
+  "no_polygon": 45,
+  "strict_roll": 507111,
+  "unique": 504995,
+  "exclusive": 504948,
+  "old": 378099,
+  "controls": 378022,
+  "prior_coordinate": 0,
+  "failed_county_ok": 216,
+  "failed_zip_ok": 1416,
+  "failed_block_ok": 5934,
+  "unassigned_zcta": 0,
+  "zero_housing": 5860,
+  "units": 808364,
+  "paired_units": 800292,
+  "new": 121276,
+  "old_valid": 376126,
+  "baseline_replayed": 454927,
+  "records": 121276,
+  "status": {
+    "0": 120407,
+    "2": 653,
+    "12": 216
+  },
+  "types": {
+    "Residential A improved": 121276
+  },
+  "blocks": 8074,
+  "areas": 72,
+  "new_paired_areas": 1,
+  "new_pairs": 116,
+  "near50": 111558,
+  "gap_p50_p95": [
+    26.0,
+    60.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 1,
+    "fewer_pairs": 0,
+    "fewer_cells": 1,
+    "hidden_loss": 1,
+    "missing_any": 1,
+    "hidden_inside": 0,
+    "hidden_outside": 17,
+    "grid_paired": 20,
+    "trial_pairs": 116,
+    "trial_cells": 5,
+    "shared": 3,
+    "unmatched_grid": 17,
+    "trial_only_cells": 2,
+    "unmatched_inside": 0,
+    "unmatched_outside": 17
+  }
+}

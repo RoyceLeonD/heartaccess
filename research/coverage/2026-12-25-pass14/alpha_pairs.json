@@ -1,0 +1,33 @@
+{
+  "recovered": 135492,
+  "sites": 135426,
+  "common": 134963,
+  "only_centroid": 27,
+  "only_way": 5,
+  "clinic_changed": 26,
+  "clinic_seconds": [
+    0.8681860954483821,
+    0.0,
+    3.0,
+    19.0
+  ],
+  "clinic_meters": [
+    11.524803094181369,
+    2.0,
+    37.0,
+    231.0
+  ],
+  "accredited_changed": 34,
+  "accredited_seconds": [
+    0.8697124397056971,
+    0.0,
+    3.0,
+    19.0
+  ],
+  "accredited_meters": [
+    13.337759237717004,
+    2.0,
+    37.0,
+    242.0
+  ]
+}

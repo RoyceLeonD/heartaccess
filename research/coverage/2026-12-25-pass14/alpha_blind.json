@@ -1,0 +1,3974 @@
+{
+  "block": {
+    "all": {
+      "rows": 134061,
+      "common": 134036,
+      "minute": 128,
+      "swaps": 59,
+      "tracts": 409,
+      "methods": {
+        "gap": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 9,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 44,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              58.0952,
+              83.6366
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 15,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              50.0,
+              81.0356
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 87,
+          "swaps": 36,
+          "minute_delta": {
+            "tracts_up": 15,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              4.9383,
+              17.2727
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.7931
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 604,
+          "unavailable": 12,
+          "events": 96,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -0.6455,
+              8.2192
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              2.5641,
+              20.8342
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 604,
+          "unavailable": 10,
+          "events": 97,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -2.1054,
+              8.6623
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 7,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              7.4074,
+              32.1014
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 604,
+          "unavailable": 14,
+          "events": 101,
+          "swaps": 40,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 604,
+          "unavailable": 14,
+          "events": 99,
+          "swaps": 40,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              4.4444
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 130129,
+      "common": 130122,
+      "minute": 89,
+      "swaps": 47,
+      "tracts": 409,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 40,
+            "tracts_down": 0,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              78.2609,
+              93.1376
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 12,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              51.5152,
+              85.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 393,
+          "unavailable": 3,
+          "events": 69,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 10,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              1.851,
+              17.3077
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              16.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 384,
+          "unavailable": 2,
+          "events": 75,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -3.4091,
+              7.8947
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              2.6299,
+              23.6842
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 388,
+          "unavailable": 1,
+          "events": 75,
+          "swaps": 25,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -4.9383,
+              9.6794
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              4.5455,
+              32.4333
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 378,
+          "unavailable": 3,
+          "events": 77,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 375,
+          "unavailable": 3,
+          "events": 75,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              6.25
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 3932,
+      "common": 3914,
+      "minute": 39,
+      "swaps": 12,
+      "tracts": 192,
+      "methods": {
+        "gap": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 9,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 1,
+            "max_gain": 7,
+            "draws": 5000,
+            "ci_pp": [
+              4.6512,
+              68.9655
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4914,
+            "ci_pp": [
+              25.0,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 211,
+          "unavailable": 10,
+          "events": 18,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              6.25,
+              25.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 220,
+          "unavailable": 10,
+          "events": 21,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.1515
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 216,
+          "unavailable": 9,
+          "events": 22,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.1579
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              100.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 226,
+          "unavailable": 11,
+          "events": 24,
+          "swaps": 5,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 229,
+          "unavailable": 11,
+          "events": 24,
+          "swaps": 5,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 26775,
+      "common": 26760,
+      "minute": 81,
+      "swaps": 32,
+      "tracts": 400,
+      "methods": {
+        "gap": {
+          "reviewed": 209,
+          "unavailable": 9,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 26,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              43.4204,
+              78.4002
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 12,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              46.5096,
+              90.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 175,
+          "unavailable": 5,
+          "events": 49,
+          "swaps": 17,
+          "minute_delta": {
+            "tracts_up": 8,
+            "tracts_down": 1,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              2.7778,
+              18.0334
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              24.1379
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 172,
+          "unavailable": 4,
+          "events": 52,
+          "swaps": 14,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              12.2807
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 5000,
+            "ci_pp": [
+              5.8824,
+              33.3333
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 174,
+          "unavailable": 3,
+          "events": 53,
+          "swaps": 11,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              11.5399
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 6,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 5000,
+            "ci_pp": [
+              10.5218,
+              55.5556
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 195,
+          "unavailable": 5,
+          "events": 57,
+          "swaps": 21,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 196,
+          "unavailable": 5,
+          "events": 56,
+          "swaps": 21,
+          "minute_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              4.5455
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "block_destination": {
+    "all": {
+      "rows": 134061,
+      "common": 134036,
+      "minute": 128,
+      "swaps": 59,
+      "tracts": 409,
+      "methods": {
+        "gap": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 9,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 43,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              56.5207,
+              82.0144
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 15,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              50.0,
+              81.0356
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 87,
+          "swaps": 36,
+          "minute_delta": {
+            "tracts_up": 13,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              3.6496,
+              15.3846
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.7931
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 604,
+          "unavailable": 12,
+          "events": 96,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -1.7391,
+              6.087
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              2.5641,
+              20.8342
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 604,
+          "unavailable": 10,
+          "events": 97,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 4,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -3.9376,
+              6.8966
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 7,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              7.4074,
+              32.1014
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 604,
+          "unavailable": 14,
+          "events": 101,
+          "swaps": 40,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 2,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              -4.4444,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 604,
+          "unavailable": 14,
+          "events": 99,
+          "swaps": 40,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 130129,
+      "common": 130122,
+      "minute": 89,
+      "swaps": 47,
+      "tracts": 409,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 39,
+            "tracts_down": 0,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              75.4386,
+              91.1392
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 12,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              51.5152,
+              85.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 393,
+          "unavailable": 3,
+          "events": 69,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 8,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              14.1309
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              16.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 384,
+          "unavailable": 2,
+          "events": 75,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -4.918,
+              4.2105
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              2.6299,
+              23.6842
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 388,
+          "unavailable": 1,
+          "events": 75,
+          "swaps": 25,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 4,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -7.5274,
+              7.0595
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              4.5455,
+              32.4333
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 378,
+          "unavailable": 3,
+          "events": 77,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 2,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              -6.25,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 375,
+          "unavailable": 3,
+          "events": 75,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 3932,
+      "common": 3914,
+      "minute": 39,
+      "swaps": 12,
+      "tracts": 192,
+      "methods": {
+        "gap": {
+          "reviewed": 604,
+          "unavailable": 13,
+          "events": 9,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 1,
+            "max_gain": 7,
+            "draws": 5000,
+            "ci_pp": [
+              4.6512,
+              68.9655
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4914,
+            "ci_pp": [
+              25.0,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 211,
+          "unavailable": 10,
+          "events": 18,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              6.25,
+              25.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 220,
+          "unavailable": 10,
+          "events": 21,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.1515
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 216,
+          "unavailable": 9,
+          "events": 22,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.1579
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              100.0
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 226,
+          "unavailable": 11,
+          "events": 24,
+          "swaps": 5,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 229,
+          "unavailable": 11,
+          "events": 24,
+          "swaps": 5,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4914,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 26775,
+      "common": 26760,
+      "minute": 81,
+      "swaps": 32,
+      "tracts": 400,
+      "methods": {
+        "gap": {
+          "reviewed": 209,
+          "unavailable": 9,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 25,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              42.1034,
+              77.3591
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 12,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              46.5096,
+              90.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 175,
+          "unavailable": 5,
+          "events": 49,
+          "swaps": 17,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 1,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              1.5873,
+              16.3265
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              24.1379
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 172,
+          "unavailable": 4,
+          "events": 52,
+          "swaps": 14,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -0.8953,
+              10.3903
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 5000,
+            "ci_pp": [
+              5.8824,
+              33.3333
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 174,
+          "unavailable": 3,
+          "events": 53,
+          "swaps": 11,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -1.6393,
+              9.5748
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 6,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 5000,
+            "ci_pp": [
+              10.5218,
+              55.5556
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 195,
+          "unavailable": 5,
+          "events": 57,
+          "swaps": 21,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 1,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              -4.5455,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 196,
+          "unavailable": 5,
+          "events": 56,
+          "swaps": 21,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tract": {
+    "all": {
+      "rows": 125186,
+      "common": 125172,
+      "minute": 113,
+      "swaps": 55,
+      "tracts": 389,
+      "methods": {
+        "gap": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 42,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              57.6085,
+              84.6778
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 13,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              50.0,
+              82.7586
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 78,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 13,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              3.773,
+              16.364
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              11.5793
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 542,
+          "unavailable": 7,
+          "events": 85,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -1.266,
+              8.5368
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              20.0
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 85,
+          "swaps": 27,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -2.2734,
+              9.7826
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 6,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              6.8946,
+              31.8587
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 89,
+          "swaps": 38,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 89,
+          "swaps": 38,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 121835,
+      "common": 121830,
+      "minute": 87,
+      "swaps": 44,
+      "tracts": 389,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 39,
+            "tracts_down": 0,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              79.3087,
+              93.8782
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 11,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              56.0,
+              86.4878
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 378,
+          "unavailable": 3,
+          "events": 68,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 10,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              1.8864,
+              17.6471
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              12.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 371,
+          "unavailable": 2,
+          "events": 74,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -3.4483,
+              7.9212
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              22.0588
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 377,
+          "unavailable": 1,
+          "events": 74,
+          "swaps": 25,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -4.8387,
+              9.616
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              3.5683,
+              32.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 373,
+          "unavailable": 3,
+          "events": 76,
+          "swaps": 34,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 372,
+          "unavailable": 3,
+          "events": 76,
+          "swaps": 34,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 3351,
+      "common": 3342,
+      "minute": 26,
+      "swaps": 11,
+      "tracts": 179,
+      "methods": {
+        "gap": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -11.7647,
+              50.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4771,
+            "ci_pp": [
+              25.0,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 164,
+          "unavailable": 6,
+          "events": 10,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              21.7391
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 171,
+          "unavailable": 5,
+          "events": 11,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.75
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 165,
+          "unavailable": 4,
+          "events": 11,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.75
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              100.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 169,
+          "unavailable": 6,
+          "events": 13,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 170,
+          "unavailable": 6,
+          "events": 13,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 24874,
+      "common": 24866,
+      "minute": 66,
+      "swaps": 30,
+      "tracts": 380,
+      "methods": {
+        "gap": {
+          "reviewed": 153,
+          "unavailable": 5,
+          "events": 5,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 24,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              37.2549,
+              79.1686
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 10,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              42.8571,
+              88.8889
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 145,
+          "unavailable": 4,
+          "events": 40,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              16.6667
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.9189
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 139,
+          "unavailable": 3,
+          "events": 41,
+          "swaps": 13,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              14.0625
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              30.7692
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 138,
+          "unavailable": 2,
+          "events": 41,
+          "swaps": 10,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              14.0351
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 5000,
+            "ci_pp": [
+              7.6923,
+              54.5455
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 158,
+          "unavailable": 4,
+          "events": 45,
+          "swaps": 19,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 158,
+          "unavailable": 4,
+          "events": 45,
+          "swaps": 19,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tract_destination": {
+    "all": {
+      "rows": 125186,
+      "common": 125172,
+      "minute": 113,
+      "swaps": 55,
+      "tracts": 389,
+      "methods": {
+        "gap": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 42,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              57.6085,
+              84.6778
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 13,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              50.0,
+              82.7586
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 78,
+          "swaps": 35,
+          "minute_delta": {
+            "tracts_up": 13,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              3.773,
+              16.364
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              11.5793
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 542,
+          "unavailable": 7,
+          "events": 85,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -1.266,
+              8.5368
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              20.0
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 85,
+          "swaps": 27,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -2.2734,
+              9.7826
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 6,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              6.8946,
+              31.8587
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 89,
+          "swaps": 38,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 542,
+          "unavailable": 9,
+          "events": 89,
+          "swaps": 38,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 121835,
+      "common": 121830,
+      "minute": 87,
+      "swaps": 44,
+      "tracts": 389,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 39,
+            "tracts_down": 0,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              79.3087,
+              93.8782
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 11,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              56.0,
+              86.4878
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 378,
+          "unavailable": 3,
+          "events": 68,
+          "swaps": 32,
+          "minute_delta": {
+            "tracts_up": 10,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              1.8864,
+              17.6471
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              12.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 371,
+          "unavailable": 2,
+          "events": 74,
+          "swaps": 28,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 2,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -3.4483,
+              7.9212
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              22.0588
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 377,
+          "unavailable": 1,
+          "events": 74,
+          "swaps": 25,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 3,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -4.8387,
+              9.616
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              3.5683,
+              32.0
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 373,
+          "unavailable": 3,
+          "events": 76,
+          "swaps": 34,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 372,
+          "unavailable": 3,
+          "events": 76,
+          "swaps": 34,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 3351,
+      "common": 3342,
+      "minute": 26,
+      "swaps": 11,
+      "tracts": 179,
+      "methods": {
+        "gap": {
+          "reviewed": 542,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -11.7647,
+              50.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4771,
+            "ci_pp": [
+              25.0,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 164,
+          "unavailable": 6,
+          "events": 10,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              21.7391
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 171,
+          "unavailable": 5,
+          "events": 11,
+          "swaps": 3,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.75
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 165,
+          "unavailable": 4,
+          "events": 11,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.75
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              100.0
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 169,
+          "unavailable": 6,
+          "events": 13,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 170,
+          "unavailable": 6,
+          "events": 13,
+          "swaps": 4,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4771,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 24874,
+      "common": 24866,
+      "minute": 66,
+      "swaps": 30,
+      "tracts": 380,
+      "methods": {
+        "gap": {
+          "reviewed": 153,
+          "unavailable": 5,
+          "events": 5,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 24,
+            "tracts_down": 1,
+            "max_gain": 12,
+            "draws": 5000,
+            "ci_pp": [
+              37.2549,
+              79.1686
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 10,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              42.8571,
+              88.8889
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 145,
+          "unavailable": 4,
+          "events": 40,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 6,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              16.6667
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              18.9189
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 139,
+          "unavailable": 3,
+          "events": 41,
+          "swaps": 13,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              14.0625
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              30.7692
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 138,
+          "unavailable": 2,
+          "events": 41,
+          "swaps": 10,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              14.0351
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 5,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 5000,
+            "ci_pp": [
+              7.6923,
+              54.5455
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 158,
+          "unavailable": 4,
+          "events": 45,
+          "swaps": 19,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 158,
+          "unavailable": 4,
+          "events": 45,
+          "swaps": 19,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "disjoint": {
+    "all": {
+      "rows": 89335,
+      "common": 89325,
+      "minute": 72,
+      "swaps": 46,
+      "tracts": 337,
+      "methods": {
+        "gap": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 28,
+            "tracts_down": 0,
+            "max_gain": 8,
+            "draws": 5000,
+            "ci_pp": [
+              55.9514,
+              88.8889
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 9,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              51.6129,
+              86.4865
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 52,
+          "swaps": 30,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              1.6129,
+              14.7059
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.7931
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 56,
+          "swaps": 27,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -2.7027,
+              7.3529
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              20.6897
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 55,
+          "swaps": 24,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -3.9474,
+              12.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              3.5714,
+              33.3333
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 58,
+          "swaps": 33,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 58,
+          "swaps": 33,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 87555,
+      "common": 87553,
+      "minute": 55,
+      "swaps": 38,
+      "tracts": 336,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 26,
+            "tracts_down": 0,
+            "max_gain": 8,
+            "draws": 5000,
+            "ci_pp": [
+              77.5,
+              95.9459
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 9,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              63.6364,
+              90.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 240,
+          "unavailable": 1,
+          "events": 44,
+          "swaps": 29,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.4936
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 236,
+          "unavailable": 1,
+          "events": 47,
+          "swaps": 26,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -4.7619,
+              7.5012
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              22.2222
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 243,
+          "unavailable": 1,
+          "events": 46,
+          "swaps": 23,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -6.383,
+              13.6364
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              34.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 238,
+          "unavailable": 1,
+          "events": 48,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 238,
+          "unavailable": 1,
+          "events": 48,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 1780,
+      "common": 1772,
+      "minute": 17,
+      "swaps": 8,
+      "tracts": 96,
+      "methods": {
+        "gap": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              75.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 3160,
+            "ci_pp": [
+              25.0,
+              25.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 125,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              16.6667
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 129,
+          "unavailable": 4,
+          "events": 9,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              11.1111
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 122,
+          "unavailable": 4,
+          "events": 9,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              11.1111
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 127,
+          "unavailable": 5,
+          "events": 10,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 3160,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 127,
+          "unavailable": 5,
+          "events": 10,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 3160,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 14087,
+      "common": 14081,
+      "minute": 37,
+      "swaps": 24,
+      "tracts": 315,
+      "methods": {
+        "gap": {
+          "reviewed": 110,
+          "unavailable": 5,
+          "events": 3,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 15,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              38.8889,
+              78.7879
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 7,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 4996,
+            "ci_pp": [
+              42.8571,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 90,
+          "unavailable": 2,
+          "events": 22,
+          "swaps": 13,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -6.4516,
+              14.2857
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              25.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 89,
+          "unavailable": 2,
+          "events": 23,
+          "swaps": 11,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -8.3333,
+              9.6154
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              31.5789
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 88,
+          "unavailable": 2,
+          "events": 22,
+          "swaps": 8,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -6.6667,
+              14.2857
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 4996,
+            "ci_pp": [
+              7.1429,
+              66.6667
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 97,
+          "unavailable": 2,
+          "events": 24,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "destination": {
+          "reviewed": 97,
+          "unavailable": 2,
+          "events": 24,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "disjoint_destination": {
+    "all": {
+      "rows": 89335,
+      "common": 89325,
+      "minute": 72,
+      "swaps": 46,
+      "tracts": 337,
+      "methods": {
+        "gap": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 28,
+            "tracts_down": 0,
+            "max_gain": 8,
+            "draws": 5000,
+            "ci_pp": [
+              55.9514,
+              88.8889
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 9,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              51.6129,
+              86.4865
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 52,
+          "swaps": 30,
+          "minute_delta": {
+            "tracts_up": 7,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              1.6129,
+              14.7059
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              13.7931
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 56,
+          "swaps": 27,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -2.7027,
+              7.3529
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              20.6897
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 55,
+          "swaps": 24,
+          "minute_delta": {
+            "tracts_up": 4,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -3.9474,
+              12.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              3.5714,
+              33.3333
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 58,
+          "swaps": 33,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 365,
+          "unavailable": 6,
+          "events": 58,
+          "swaps": 33,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "rows": 87555,
+      "common": 87553,
+      "minute": 55,
+      "swaps": 38,
+      "tracts": 336,
+      "methods": {
+        "gap": {
+          "reviewed": 0,
+          "unavailable": 0,
+          "events": 0,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 26,
+            "tracts_down": 0,
+            "max_gain": 8,
+            "draws": 5000,
+            "ci_pp": [
+              77.5,
+              95.9459
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 9,
+            "tracts_down": 0,
+            "max_gain": 13,
+            "draws": 5000,
+            "ci_pp": [
+              63.6364,
+              90.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 240,
+          "unavailable": 1,
+          "events": 44,
+          "swaps": 29,
+          "minute_delta": {
+            "tracts_up": 5,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.4936
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              15.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 236,
+          "unavailable": 1,
+          "events": 47,
+          "swaps": 26,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -4.7619,
+              7.5012
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              22.2222
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 243,
+          "unavailable": 1,
+          "events": 46,
+          "swaps": 23,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 2,
+            "max_gain": 2,
+            "draws": 5000,
+            "ci_pp": [
+              -6.383,
+              13.6364
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              34.0
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 238,
+          "unavailable": 1,
+          "events": 48,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 238,
+          "unavailable": 1,
+          "events": 48,
+          "swaps": 31,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "rows": 1780,
+      "common": 1772,
+      "minute": 17,
+      "swaps": 8,
+      "tracts": 96,
+      "methods": {
+        "gap": {
+          "reviewed": 365,
+          "unavailable": 5,
+          "events": 6,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              75.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 3160,
+            "ci_pp": [
+              25.0,
+              25.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 125,
+          "unavailable": 5,
+          "events": 8,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              16.6667
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 129,
+          "unavailable": 4,
+          "events": 9,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              11.1111
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 122,
+          "unavailable": 4,
+          "events": 9,
+          "swaps": 1,
+          "minute_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              11.1111
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 1,
+            "tracts_down": 0,
+            "max_gain": 1,
+            "draws": 3160,
+            "ci_pp": [
+              12.5,
+              12.5
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 127,
+          "unavailable": 5,
+          "events": 10,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 3160,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 127,
+          "unavailable": 5,
+          "events": 10,
+          "swaps": 2,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4986,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 3160,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 14087,
+      "common": 14081,
+      "minute": 37,
+      "swaps": 24,
+      "tracts": 315,
+      "methods": {
+        "gap": {
+          "reviewed": 110,
+          "unavailable": 5,
+          "events": 3,
+          "swaps": 0,
+          "minute_delta": {
+            "tracts_up": 15,
+            "tracts_down": 0,
+            "max_gain": 4,
+            "draws": 5000,
+            "ci_pp": [
+              38.8889,
+              78.7879
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 7,
+            "tracts_down": 0,
+            "max_gain": 6,
+            "draws": 4996,
+            "ci_pp": [
+              42.8571,
+              100.0
+            ]
+          }
+        },
+        "previous": {
+          "reviewed": 90,
+          "unavailable": 2,
+          "events": 22,
+          "swaps": 13,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -6.4516,
+              14.2857
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 2,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              25.0
+            ]
+          }
+        },
+        "vote": {
+          "reviewed": 89,
+          "unavailable": 2,
+          "events": 23,
+          "swaps": 11,
+          "minute_delta": {
+            "tracts_up": 2,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -8.3333,
+              9.6154
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 2,
+            "tracts_down": 0,
+            "max_gain": 3,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              31.5789
+            ]
+          }
+        },
+        "independent": {
+          "reviewed": 88,
+          "unavailable": 2,
+          "events": 22,
+          "swaps": 8,
+          "minute_delta": {
+            "tracts_up": 3,
+            "tracts_down": 1,
+            "max_gain": 1,
+            "draws": 5000,
+            "ci_pp": [
+              -6.6667,
+              14.2857
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 4,
+            "tracts_down": 0,
+            "max_gain": 5,
+            "draws": 4996,
+            "ci_pp": [
+              7.1429,
+              66.6667
+            ]
+          }
+        },
+        "original": {
+          "reviewed": 97,
+          "unavailable": 2,
+          "events": 24,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "direction": {
+          "reviewed": 97,
+          "unavailable": 2,
+          "events": 24,
+          "swaps": 16,
+          "minute_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 5000,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "swaps_delta": {
+            "tracts_up": 0,
+            "tracts_down": 0,
+            "max_gain": 0,
+            "draws": 4996,
+            "ci_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

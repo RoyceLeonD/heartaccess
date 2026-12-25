@@ -1,0 +1,798 @@
+{
+  "inputs": {
+    "baseline_paired_blocks": 1105,
+    "training_origins": 53,
+    "training_blocks": 21,
+    "baseline_replayed": 284532,
+    "training_status": {
+      "0": 53
+    },
+    "assessor_rows": 11465,
+    "unique_keys_and_locations": 11430,
+    "matched_block_zip": 9910,
+    "controls": 9880
+  },
+  "eligible": 4,
+  "eligible_units": 22,
+  "control_status": {
+    "both": 9851,
+    "no_road_300m": 29
+  },
+  "on_support": {
+    "both": 10
+  },
+  "blocks": 4,
+  "tracts": 2,
+  "units": 22,
+  "fallback_n": 987,
+  "methods": {
+    "census": {
+      "means": {
+        "clinic_bias_s": 1.425,
+        "clinic_s": 8.425,
+        "clinic_mi": 0.063145,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 2.5,
+        "accredited_s": 9.25,
+        "accredited_mi": 0.064796,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.241667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 64.75,
+        "gap_difference_m": 30.375,
+        "within50_pct": 0.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -5.5,
+          -14.5,
+          3.5
+        ],
+        "clinic_s": [
+          -3.6,
+          -5.2,
+          -2.0
+        ],
+        "clinic_mi": [
+          0.0125,
+          -0.028,
+          0.053
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -7.75,
+          -18.0,
+          2.5
+        ],
+        "accredited_s": [
+          -2.9667,
+          -4.4333,
+          -1.5
+        ],
+        "accredited_mi": [
+          0.0183,
+          -0.0201,
+          0.0567
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.6333,
+          0.1,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -41.5,
+          -52.0,
+          -31.0
+        ],
+        "gap_difference_m": [
+          -19.25,
+          -20.1667,
+          -18.3333
+        ],
+        "within50_pct": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "tracts_lower_higher": [
+        2,
+        0
+      ],
+      "fallback_s": 22.6738,
+      "far": [
+        4,
+        9.25,
+        -2.9667,
+        -4.4333,
+        -1.5
+      ]
+    },
+    "geographic": {
+      "means": {
+        "clinic_bias_s": -0.325,
+        "clinic_s": 4.658333,
+        "clinic_mi": 0.042504,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.25,
+        "accredited_s": 5.666667,
+        "accredited_mi": 0.048366,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 27.75,
+        "gap_difference_m": 9.125,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -3.75,
+          -5.5,
+          -2.0
+        ],
+        "clinic_s": [
+          0.1667,
+          -0.4,
+          0.7333
+        ],
+        "clinic_mi": [
+          0.0331,
+          0.0057,
+          0.0606
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -5.5,
+          -5.5,
+          -5.5
+        ],
+        "accredited_s": [
+          0.6167,
+          0.0,
+          1.2333
+        ],
+        "accredited_mi": [
+          0.0347,
+          0.0068,
+          0.0626
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -4.5,
+          -12.5,
+          3.5
+        ],
+        "gap_difference_m": [
+          2.0,
+          -3.5,
+          7.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        1
+      ],
+      "fallback_s": 22.65928,
+      "far": [
+        4,
+        5.66667,
+        0.6167,
+        0.0,
+        1.2333
+      ]
+    },
+    "central": {
+      "means": {
+        "clinic_bias_s": -2.825,
+        "clinic_s": 4.208333,
+        "clinic_mi": 0.07155,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": -2.25,
+        "accredited_s": 5.416667,
+        "accredited_mi": 0.077644,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 26.5,
+        "gap_difference_m": 9.875,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -1.25,
+          -2.5,
+          0.0
+        ],
+        "clinic_s": [
+          0.6167,
+          0.0,
+          1.2333
+        ],
+        "clinic_mi": [
+          0.0041,
+          0.0,
+          0.0082
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -3.0,
+          -6.0,
+          0.0
+        ],
+        "accredited_s": [
+          0.8667,
+          0.0,
+          1.7333
+        ],
+        "accredited_mi": [
+          0.0054,
+          0.0,
+          0.0109
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -3.25,
+          -6.5,
+          0.0
+        ],
+        "gap_difference_m": [
+          1.25,
+          0.0,
+          2.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        1
+      ],
+      "fallback_s": 22.65826,
+      "far": [
+        4,
+        5.41667,
+        0.8667,
+        0.0,
+        1.7333
+      ]
+    },
+    "tie": {
+      "means": {
+        "clinic_bias_s": -2.825,
+        "clinic_s": 4.208333,
+        "clinic_mi": 0.07155,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": -2.25,
+        "accredited_s": 5.416667,
+        "accredited_mi": 0.077644,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 26.5,
+        "gap_difference_m": 9.875,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -1.25,
+          -2.5,
+          0.0
+        ],
+        "clinic_s": [
+          0.6167,
+          0.0,
+          1.2333
+        ],
+        "clinic_mi": [
+          0.0041,
+          0.0,
+          0.0082
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -3.0,
+          -6.0,
+          0.0
+        ],
+        "accredited_s": [
+          0.8667,
+          0.0,
+          1.7333
+        ],
+        "accredited_mi": [
+          0.0054,
+          0.0,
+          0.0109
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -3.25,
+          -6.5,
+          0.0
+        ],
+        "gap_difference_m": [
+          1.25,
+          0.0,
+          2.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        1
+      ],
+      "fallback_s": 22.65826,
+      "far": [
+        4,
+        5.41667,
+        0.8667,
+        0.0,
+        1.7333
+      ]
+    },
+    "medoid": {
+      "means": {
+        "clinic_bias_s": -2.825,
+        "clinic_s": 4.208333,
+        "clinic_mi": 0.07155,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": -2.25,
+        "accredited_s": 5.416667,
+        "accredited_mi": 0.077644,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 26.5,
+        "gap_difference_m": 9.875,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -1.25,
+          -2.5,
+          0.0
+        ],
+        "clinic_s": [
+          0.6167,
+          0.0,
+          1.2333
+        ],
+        "clinic_mi": [
+          0.0041,
+          0.0,
+          0.0082
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -3.0,
+          -6.0,
+          0.0
+        ],
+        "accredited_s": [
+          0.8667,
+          0.0,
+          1.7333
+        ],
+        "accredited_mi": [
+          0.0054,
+          0.0,
+          0.0109
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -3.25,
+          -6.5,
+          0.0
+        ],
+        "gap_difference_m": [
+          1.25,
+          0.0,
+          2.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        1
+      ],
+      "fallback_s": 22.65826,
+      "far": [
+        4,
+        5.41667,
+        0.8667,
+        0.0,
+        1.7333
+      ]
+    },
+    "joint": {
+      "means": {
+        "clinic_bias_s": 0.175,
+        "clinic_s": 4.658333,
+        "clinic_mi": 0.054928,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 0.75,
+        "accredited_s": 5.666667,
+        "accredited_mi": 0.060867,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 23.75,
+        "gap_difference_m": 12.625,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -4.25,
+          -6.0,
+          -2.5
+        ],
+        "clinic_s": [
+          0.1667,
+          -0.9,
+          1.2333
+        ],
+        "clinic_mi": [
+          0.0207,
+          0.0082,
+          0.0332
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -6.0,
+          -6.0,
+          -6.0
+        ],
+        "accredited_s": [
+          0.6167,
+          -0.5,
+          1.7333
+        ],
+        "accredited_mi": [
+          0.0222,
+          0.0109,
+          0.0336
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          -0.5,
+          -6.5,
+          5.5
+        ],
+        "gap_difference_m": [
+          -1.5,
+          -5.5,
+          2.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        1,
+        1
+      ],
+      "fallback_s": 22.65928,
+      "far": [
+        4,
+        5.66667,
+        0.6167,
+        -0.5,
+        1.7333
+      ]
+    },
+    "gap": {
+      "means": {
+        "clinic_bias_s": 0.675,
+        "clinic_s": 4.658333,
+        "clinic_mi": 0.042914,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": 1.25,
+        "accredited_s": 5.666667,
+        "accredited_mi": 0.047634,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.291667,
+        "hour_flip_pct": 0.0,
+        "gap_m": 21.75,
+        "gap_difference_m": 12.625,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          -4.75,
+          -5.5,
+          -4.0
+        ],
+        "clinic_s": [
+          0.1667,
+          -0.4,
+          0.7333
+        ],
+        "clinic_mi": [
+          0.0327,
+          0.0049,
+          0.0606
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          -6.5,
+          -7.5,
+          -5.5
+        ],
+        "accredited_s": [
+          0.6167,
+          0.0,
+          1.2333
+        ],
+        "accredited_mi": [
+          0.0354,
+          0.0083,
+          0.0626
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.5833,
+          0.0,
+          1.1667
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          1.5,
+          -0.5,
+          3.5
+        ],
+        "gap_difference_m": [
+          -1.5,
+          -3.5,
+          0.5
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        1
+      ],
+      "fallback_s": 22.65928,
+      "far": [
+        4,
+        5.66667,
+        0.6167,
+        0.0,
+        1.2333
+      ]
+    },
+    "balanced": {
+      "means": {
+        "clinic_bias_s": -4.075,
+        "clinic_s": 4.825,
+        "clinic_mi": 0.075638,
+        "clinic_wrong_pct": 0.0,
+        "accredited_bias_s": -5.25,
+        "accredited_s": 6.283333,
+        "accredited_mi": 0.083081,
+        "accredited_wrong_pct": 0.0,
+        "extra_s": 1.875,
+        "hour_flip_pct": 0.0,
+        "gap_m": 23.25,
+        "gap_difference_m": 11.125,
+        "within50_pct": 100.0
+      },
+      "balanced_minus": {
+        "clinic_bias_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clinic_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clinic_mi": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clinic_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_bias_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_mi": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "accredited_wrong_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "extra_s": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hour_flip_pct": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gap_difference_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "within50_pct": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "tracts_lower_higher": [
+        0,
+        0
+      ],
+      "fallback_s": 22.66178,
+      "far": [
+        4,
+        6.28333,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

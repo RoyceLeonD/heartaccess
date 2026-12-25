@@ -1,0 +1,108 @@
+{
+  "shared": 57218,
+  "shared_paired": 57112,
+  "numeric_only": 3413,
+  "dual_only": 64058,
+  "numeric": {
+    "both": {
+      "rows": 59774,
+      "blocks": 5505,
+      "paired": 59728,
+      "within50": 55554
+    },
+    "no_path": {
+      "rows": 60,
+      "blocks": 5,
+      "paired": 46,
+      "within50": 16
+    },
+    "no_road_300m": {
+      "rows": 797,
+      "blocks": 33,
+      "paired": 749,
+      "within50": 679
+    }
+  },
+  "dual": {
+    "both": {
+      "rows": 119308,
+      "blocks": 8000,
+      "paired": 119135,
+      "within50": 110722
+    },
+    "no_path": {
+      "rows": 344,
+      "blocks": 16,
+      "paired": 228,
+      "within50": 49
+    },
+    "no_road_300m": {
+      "rows": 1624,
+      "blocks": 58,
+      "paired": 1044,
+      "within50": 787
+    }
+  },
+  "jefferson": {
+    "both": {
+      "rows": 42070,
+      "blocks": 4387,
+      "paired": 42062,
+      "within50": 39472
+    },
+    "no_road_300m": {
+      "rows": 1061,
+      "blocks": 108,
+      "paired": 1042,
+      "within50": 469
+    }
+  },
+  "overlap": {
+    "p5/tcad": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p6/ep": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p7/travis_union": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p10/fortbend": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p13/nueces": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "Bell": {
+      "rows": 5626,
+      "coordinates": 0
+    },
+    "Caldwell": {
+      "rows": 63,
+      "coordinates": 0
+    },
+    "Cameron": {
+      "rows": 185062,
+      "coordinates": 0
+    },
+    "Galveston": {
+      "rows": 18229,
+      "coordinates": 0
+    }
+  },
+  "orphan_keys": 213,
+  "orphan_a1": 185,
+  "orphan_polygon": 188,
+  "zero_value_gis_a1": 27573,
+  "parcel_number_conflicts": 0
+}

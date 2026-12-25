@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 25, 2026 · Pass 13 complete · Research only**
+**December 25, 2026 · Pass 14 complete · Research only**
 
-[Pass 13 results, replay and next work](2026-12-25-pass13/README.md) supersede the earlier queues. Restore both new private archives. Nueces TX has 78,187 experimental paired parcel routes on hold. Jefferson KY address sites support a routing review experiment only. At 805 reviews the directional ranking caught 265 large differences versus 237 for voting in withheld tracts. Validate on independent buildings. Preserve all grid cells and the housing default. No active acquisition or published changes.
+[Pass 14 results, replay and next work](2026-12-25-pass14/README.md) supersede the earlier queues. Keep 163,511 experimental Texas parcel pairs on hold and preserve all 143 unmatched grid cells. Directional review found 49 of 65 destination changes versus 38 for voting in withheld Tarrant tracts. The new housing rule lost to the earlier joint estimator. Retain the Census default. No active acquisition or published changes.
+
+## Pass 13 archive
+
+[Pass 13 results, replay and next work](2026-12-25-pass13/README.md) superseded the earlier queues. Restore both new private archives. Nueces TX has 78,187 experimental paired parcel routes on hold. Jefferson KY address sites support a routing review experiment only. At 805 reviews the directional ranking caught 265 large differences versus 237 for voting in withheld tracts. Validate on independent buildings. Preserve all grid cells and the housing default. No active acquisition or published changes.
 
 ## Pass 12 archive
 

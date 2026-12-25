@@ -1,0 +1,92 @@
+{
+  "Parcels.zip": {
+    "size": 111242488,
+    "sha256": "8da0b468cf23a8038a55f50d3d5880cda0dde4ef2599e1f21952ae10813358a8",
+    "members": 8,
+    "records": 696473
+  },
+  "PropertyData(Delimited).ZIP": {
+    "size": 103934890,
+    "sha256": "bdd1e22703f7a0ad7f8297427e5bcd215f86fbff3c2ed8efcd3c607c68209a8b",
+    "members": 1,
+    "records": 2295426,
+    "bad": 1,
+    "types": {
+      "M": 1207793,
+      "R": 670591,
+      "": 286691,
+      "P": 68313,
+      "C": 62038
+    }
+  },
+  "PropertyData(Delimited)_R.ZIP": {
+    "size": 51564111,
+    "sha256": "a97c6e0751f132781eb977a5376a83548c80b319f5021f2f042a1d706b5216b9",
+    "members": 1,
+    "records": 670591,
+    "bad": 0,
+    "types": {
+      "R": 670591
+    }
+  },
+  "duplicate_accounts": 11855,
+  "duplicate_pidn": 12782,
+  "duplicate_links": 46842,
+  "residential": 331533,
+  "invalid": 33,
+  "missing_pin": 14,
+  "repeated_pin": 46,
+  "no_polygon": 23,
+  "strict_roll": 320485,
+  "unique": 320459,
+  "exclusive": 320429,
+  "old": 257466,
+  "controls": 257428,
+  "prior_coordinate": 0,
+  "failed_county_ok": 86,
+  "failed_zip_ok": 867,
+  "failed_block_ok": 2680,
+  "unassigned_zcta": 0,
+  "zero_housing": 2634,
+  "units": 808364,
+  "paired_units": 800292,
+  "new": 60631,
+  "old_valid": 256186,
+  "baseline_replayed": 454927,
+  "records": 60631,
+  "status": {
+    "0": 60523,
+    "12": 55,
+    "2": 53
+  },
+  "types": {
+    "Residential A improved": 60631
+  },
+  "blocks": 5543,
+  "areas": 69,
+  "new_paired_areas": 1,
+  "new_pairs": 34,
+  "near50": 56249,
+  "gap_p50_p95": [
+    27.0,
+    58.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 1,
+    "fewer_pairs": 0,
+    "fewer_cells": 1,
+    "hidden_loss": 1,
+    "missing_any": 1,
+    "hidden_inside": 2,
+    "hidden_outside": 17,
+    "grid_paired": 20,
+    "trial_pairs": 34,
+    "trial_cells": 2,
+    "shared": 1,
+    "unmatched_grid": 19,
+    "trial_only_cells": 1,
+    "unmatched_inside": 2,
+    "unmatched_outside": 17
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "numeric": {
+    "records": 256108,
+    "status": 0,
+    "road_gap_m": 0,
+    "clinic_id": 0,
+    "accredited_id": 0,
+    "clinic_minutes": 0,
+    "clinic_miles": 0,
+    "accredited_minutes": 0,
+    "accredited_miles": 0,
+    "extra_minutes": 0
+  },
+  "alpha": {
+    "records": 135426,
+    "status": 0,
+    "road_gap_m": 0,
+    "clinic_id": 0,
+    "accredited_id": 0,
+    "clinic_minutes": 0,
+    "clinic_miles": 0,
+    "accredited_minutes": 0,
+    "accredited_miles": 0,
+    "extra_minutes": 0
+  }
+}
