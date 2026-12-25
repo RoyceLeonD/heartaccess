@@ -1,0 +1,111 @@
+{
+  "shared": 47764,
+  "added_rows": 12536,
+  "added_pairs": 12514,
+  "expanded": {
+    "both": {
+      "rows": 57971,
+      "blocks": 3283,
+      "paired": 57508,
+      "within50": 53186
+    },
+    "no_path": {
+      "rows": 20,
+      "blocks": 3,
+      "paired": 9,
+      "within50": 5
+    },
+    "no_road_300m": {
+      "rows": 2309,
+      "blocks": 168,
+      "paired": 2207,
+      "within50": 1594
+    }
+  },
+  "added": {
+    "both": {
+      "rows": 11924,
+      "blocks": 2184,
+      "paired": 11913,
+      "within50": 10588
+    },
+    "no_path": {
+      "rows": 7,
+      "blocks": 1,
+      "paired": 5,
+      "within50": 1
+    },
+    "no_road_300m": {
+      "rows": 605,
+      "blocks": 133,
+      "paired": 596,
+      "within50": 348
+    }
+  },
+  "overlap": {
+    "p5/tcad": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p6/ep": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p7/travis_union": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p10/fortbend": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 5
+    },
+    "p13/nueces": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p14/dual/tarrant": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "p14/jc/jefferson_tx": {
+      "blocks": 0,
+      "coordinates": 0,
+      "areas": 0
+    },
+    "Bell": {
+      "rows": 5626,
+      "coordinates": 0
+    },
+    "Caldwell": {
+      "rows": 63,
+      "coordinates": 0
+    },
+    "Cameron": {
+      "rows": 185062,
+      "coordinates": 0
+    },
+    "Galveston": {
+      "rows": 18229,
+      "coordinates": 0
+    }
+  },
+  "orphan_keys": 867,
+  "orphan_a1": 1181,
+  "orphan_polygon": 109,
+  "active_a1_missing_polygon": 1616,
+  "repeated_imp_keys": 0,
+  "added_misc_rows": 16748,
+  "repeated_detail_keys": 0,
+  "trial_dates_missing": 25,
+  "trial_latest": "2026-01-16",
+  "non_lot": 20055,
+  "trial_dates_after_roll": 0,
+  "grid_recovered_on_common": 64,
+  "new_unmatched": 36
+}

@@ -1,0 +1,41 @@
+{
+  "start": 60300,
+  "september": 40242,
+  "dated_both": 40242,
+  "june_exclusive": 40242,
+  "diss_exclusive": 40242,
+  "baseline_replayed": 454927,
+  "rows": 40242,
+  "status": {
+    "0": 40198,
+    "12": 29,
+    "2": 15
+  },
+  "near": 37559,
+  "gap": [
+    27.0,
+    59.0
+  ],
+  "blocks": 2798,
+  "areas": 19,
+  "strict_pairs": 29665,
+  "added_pairs": 10533,
+  "grid": {
+    "areas": 17,
+    "fewer_pairs": 3,
+    "fewer_cells": 15,
+    "hidden_loss": 12,
+    "missing_any": 17,
+    "hidden_inside": 374,
+    "hidden_outside": 63,
+    "grid_paired": 1140,
+    "trial_pairs": 34023,
+    "trial_cells": 836,
+    "shared": 598,
+    "unmatched_grid": 542,
+    "trial_only_cells": 238,
+    "unmatched_inside": 398,
+    "unmatched_outside": 144
+  },
+  "ways": 592
+}

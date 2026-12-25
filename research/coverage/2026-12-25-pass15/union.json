@@ -1,0 +1,23 @@
+{
+  "areas": 17,
+  "fewer_pairs": 1,
+  "fewer_cells": 12,
+  "hidden_loss": 11,
+  "missing_any": 17,
+  "hidden_inside": 360,
+  "hidden_outside": 27,
+  "grid_paired": 1140,
+  "trial_pairs": 49124,
+  "trial_cells": 978,
+  "shared": 671,
+  "unmatched_grid": 469,
+  "trial_only_cells": 307,
+  "unmatched_inside": 406,
+  "unmatched_outside": 63,
+  "earlier_areas": 5,
+  "additional_areas": 12,
+  "distinct_area_pairs": 18527,
+  "shared_trial_cells": 6,
+  "earlier_pairs": 15101,
+  "current_pairs": 34023
+}

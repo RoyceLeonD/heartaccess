@@ -1,0 +1,107 @@
+{
+  "single_hit": 2220,
+  "matched_lots": 801,
+  "different_block": 0,
+  "baseline_replayed": 454927,
+  "tags": {
+    "house": 788,
+    "detached": 13
+  },
+  "reference_status": {
+    "0": 801
+  },
+  "centroid_status": {
+    "0": 801
+  },
+  "centroid_only": 0,
+  "way_only": 0,
+  "common": 801,
+  "common_blocks": 112,
+  "common_areas": 11,
+  "baseline_missing": 18,
+  "clinic_swaps": 0,
+  "clinic_meters": [
+    7.240948813982522,
+    3.0,
+    14.0,
+    68.0
+  ],
+  "clinic_seconds": [
+    0.7240948813982522,
+    0.0,
+    1.0,
+    9.0
+  ],
+  "accredited_swaps": 0,
+  "accredited_meters": [
+    7.389513108614232,
+    3.0,
+    15.0,
+    78.0
+  ],
+  "accredited_seconds": [
+    0.7602996254681648,
+    0.0,
+    1.0,
+    10.0
+  ],
+  "added": {
+    "n": 209,
+    "tracts": 23,
+    "blocks": 63
+  },
+  "original_validation": {
+    "rows": 592,
+    "common": 592,
+    "near": 586,
+    "clinic_swaps": 0,
+    "clinic_seconds": [
+      0.7246621621621622,
+      1.0,
+      39
+    ],
+    "clinic_meters": [
+      8.08277027027027,
+      13.449999999999932,
+      894
+    ],
+    "accredited_swaps": 0,
+    "accredited_seconds": [
+      0.7753378378378378,
+      1.0,
+      40
+    ],
+    "accredited_meters": [
+      8.29054054054054,
+      15.0,
+      894
+    ]
+  },
+  "added_validation": {
+    "rows": 209,
+    "common": 209,
+    "near": 205,
+    "clinic_swaps": 0,
+    "clinic_seconds": [
+      0.722488038277512,
+      1.0,
+      38
+    ],
+    "clinic_meters": [
+      4.856459330143541,
+      13.199999999999989,
+      77
+    ],
+    "accredited_swaps": 0,
+    "accredited_seconds": [
+      0.7177033492822966,
+      1.0,
+      37
+    ],
+    "accredited_meters": [
+      4.837320574162679,
+      13.199999999999989,
+      78
+    ]
+  }
+}
