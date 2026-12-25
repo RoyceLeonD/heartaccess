@@ -1,0 +1,63 @@
+{
+  "advertised": 189790,
+  "pages": 95,
+  "revision": 1772634064439,
+  "rows": 189790,
+  "internal_gaps": 0,
+  "invalid_geometry": 5,
+  "bad_identity": 723,
+  "repeat_rows": 711,
+  "improved": 144594,
+  "residential_filter": 126329,
+  "matched": 126323,
+  "unique_xy": 126323,
+  "single_lot": 126169,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 29,
+  "failed_zip_ok": 1816,
+  "failed_block_ok": 75,
+  "unassigned_zcta": 0,
+  "zero_housing": 74,
+  "units": 183087,
+  "paired_units": 164098,
+  "block_zcta_mismatch": 75,
+  "failed_property_zip": 2413,
+  "baseline_replayed": 201484,
+  "records": 122008,
+  "status": {
+    "0": 121280,
+    "2": 728
+  },
+  "types": {
+    "Lot": 94320,
+    "Tract": 27688
+  },
+  "blocks": 5676,
+  "areas": 34,
+  "new_paired_areas": 30,
+  "new_pairs": 103403,
+  "near50": 92022,
+  "gap_p50_p95": [
+    33.0,
+    131.0
+  ],
+  "state_cells": 51507,
+  "grid": {
+    "areas": 30,
+    "fewer_pairs": 2,
+    "fewer_cells": 10,
+    "hidden_loss": 8,
+    "missing_any": 24,
+    "hidden_inside": 9,
+    "hidden_outside": 207,
+    "grid_paired": 1314,
+    "trial_pairs": 103403,
+    "trial_cells": 1732,
+    "shared": 918,
+    "unmatched_grid": 396,
+    "trial_only_cells": 814,
+    "unmatched_inside": 34,
+    "unmatched_outside": 362
+  }
+}

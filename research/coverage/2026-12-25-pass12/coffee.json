@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "baseline_paired_blocks": 1056,
+    "training_origins": 21,
+    "training_blocks": 4,
+    "baseline_replayed": 166964,
+    "training_status": {
+      "0": 21
+    },
+    "assessor_rows": 15456,
+    "unique_keys_and_locations": 15442,
+    "matched_block_zip": 11844,
+    "controls": 11817
+  },
+  "eligible": 0,
+  "eligible_units": 0,
+  "control_status": {
+    "both": 11727,
+    "no_road_300m": 90
+  },
+  "on_support": {},
+  "blocks": 0
+}

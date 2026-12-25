@@ -1,0 +1,205 @@
+{
+  "genesee": {
+    "prior": [
+      "p3/macomb",
+      "p11/kent"
+    ],
+    "coordinate_collisions": 0,
+    "shared_blocks": 0,
+    "shared_zctas": 0
+  },
+  "ga/peachtree": {
+    "prior": [
+      "p6/dk_checked",
+      "p7/digest",
+      "p7/corroborated"
+    ],
+    "coordinate_collisions": 0,
+    "shared_blocks": 0,
+    "shared_zctas": 1
+  },
+  "genesee_prior": {
+    "earlier_way_or_block": 2337,
+    "withheld_overlap": 0
+  },
+  "genesee_fresh": {
+    "records": 21091,
+    "common": 21069,
+    "available_only_primary": 6,
+    "available_only_ref": 13,
+    "events": 58,
+    "wrong": 1,
+    "budget": 23,
+    "tracts": 84,
+    "gap": {
+      "n": 23,
+      "captured": 3,
+      "wrong": 0,
+      "precision": 0.13043478260869565,
+      "recall": 0.05172413793103448,
+      "near50": 0,
+      "previous_contrast": {
+        "better": 2,
+        "worse": 6,
+        "change": -8,
+        "tract_ci_pp": [
+          -31.2531,
+          0.0
+        ],
+        "valid_draws": 5000
+      },
+      "gap_contrast": {
+        "better": 0,
+        "worse": 0,
+        "change": 0,
+        "tract_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 5000
+      }
+    },
+    "previous": {
+      "n": 23,
+      "captured": 11,
+      "wrong": 0,
+      "precision": 0.4782608695652174,
+      "recall": 0.1896551724137931,
+      "near50": 12,
+      "previous_contrast": {
+        "better": 0,
+        "worse": 0,
+        "change": 0,
+        "tract_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 5000
+      },
+      "gap_contrast": {
+        "better": 6,
+        "worse": 2,
+        "change": 8,
+        "tract_ci_pp": [
+          0.0,
+          31.2531
+        ],
+        "valid_draws": 5000
+      }
+    },
+    "independent_unbudgeted": {
+      "n": 27,
+      "captured": 14,
+      "wrong": 0,
+      "precision": 0.5185185185185185,
+      "recall": 0.2413793103448276,
+      "near50": 14,
+      "previous_contrast": {
+        "better": 3,
+        "worse": 0,
+        "change": 3,
+        "tract_ci_pp": [
+          0.0,
+          11.1111
+        ],
+        "valid_draws": 5000
+      },
+      "gap_contrast": {
+        "better": 8,
+        "worse": 2,
+        "change": 11,
+        "tract_ci_pp": [
+          3.4468,
+          38.4615
+        ],
+        "valid_draws": 5000
+      }
+    },
+    "vote": {
+      "n": 23,
+      "captured": 11,
+      "wrong": 0,
+      "precision": 0.4782608695652174,
+      "recall": 0.1896551724137931,
+      "near50": 13,
+      "previous_contrast": {
+        "better": 0,
+        "worse": 0,
+        "change": 0,
+        "tract_ci_pp": [
+          0.0,
+          0.0
+        ],
+        "valid_draws": 5000
+      },
+      "gap_contrast": {
+        "better": 6,
+        "worse": 2,
+        "change": 8,
+        "tract_ci_pp": [
+          0.0,
+          31.2531
+        ],
+        "valid_draws": 5000
+      }
+    }
+  },
+  "peachtree_prior": {
+    "earlier_way_or_block": 0,
+    "withheld_overlap": 0
+  },
+  "genesee_events": {
+    "events": 80,
+    "missed": 59,
+    "missed_near50": 6,
+    "recovered": 3,
+    "absent": 12,
+    "far_conflict": 26,
+    "no_conflict": 18
+  },
+  "allegheny_events": {
+    "events": 720,
+    "missed": 364,
+    "missed_near50": 176,
+    "recovered": 18,
+    "absent": 8,
+    "far_conflict": 275,
+    "no_conflict": 63
+  },
+  "erie_events": {
+    "events": 25,
+    "missed": 7,
+    "missed_near50": 2,
+    "recovered": 3,
+    "absent": 1,
+    "far_conflict": 2,
+    "no_conflict": 1
+  },
+  "fortbend_events": {
+    "events": 31,
+    "missed": 9,
+    "missed_near50": 7,
+    "recovered": 7,
+    "absent": 0,
+    "far_conflict": 2,
+    "no_conflict": 0
+  },
+  "kent_events": {
+    "events": 37,
+    "missed": 21,
+    "missed_near50": 5,
+    "recovered": 2,
+    "absent": 1,
+    "far_conflict": 9,
+    "no_conflict": 9
+  },
+  "addresses_events": {
+    "events": 383,
+    "missed": 305,
+    "missed_near50": 32,
+    "recovered": 7,
+    "absent": 63,
+    "far_conflict": 165,
+    "no_conflict": 70
+  }
+}

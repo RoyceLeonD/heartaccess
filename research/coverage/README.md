@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 25, 2026 · Pass 11 complete · Research only**
+**December 25, 2026 · Pass 12 complete · Research only**
 
-[Pass 11 results, replay and next work](2026-12-25-pass11/README.md) supersede the earlier queues. Kent County MI has 173,694 experimental paired parcel routes, including 152,419 in 30 previously unrepresented parcel ZCTAs. Preserve the grid and the Census default. Keep the private records on hold for inventory, vintage, projection and reuse checks. In 317 Kent address reviews the competing-edge warning identified 78 minute-level differences versus 16 by road gap. No active acquisition or published changes.
+[Pass 12 results, replay and next work](2026-12-25-pass12/README.md) supersede the earlier queues. Two private trials added 129,622 experimental paired parcel routes across Genesee County MI and Peachtree Corners GA. Keep both on hold. Preserve all grid cells and the housing default. The two-search warning missed more destination changes in Allegheny. No active acquisition or published changes.
+
+## Pass 11 archive
+
+[Pass 11 results, replay and next work](2026-12-25-pass11/README.md) superseded the earlier queues. Kent County MI has 173,694 experimental paired parcel routes, including 152,419 in 30 previously unrepresented parcel ZCTAs. Preserve the grid and the Census default. Keep the private records on hold for inventory, vintage, projection and reuse checks. In 317 Kent address reviews the competing-edge warning identified 78 minute-level differences versus 16 by road gap. No active acquisition or published changes.
 
 ## Pass 10 archive
 
