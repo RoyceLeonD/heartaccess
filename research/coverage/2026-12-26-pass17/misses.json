@@ -1,0 +1,316 @@
+{
+  "regions": {
+    "screven": {
+      "screen": {
+        "assessor_rows": 6987,
+        "unique_keys_and_locations": 6987,
+        "matched_block_zip": 3713,
+        "controls": 3713
+      },
+      "blocks": 317,
+      "units": 3669,
+      "published": {
+        "no_road_300m": 317
+      },
+      "controls": {
+        "both": 3252,
+        "no_road_300m": 461
+      },
+      "ways": 0,
+      "offered": {}
+    },
+    "telfair": {
+      "screen": {
+        "assessor_rows": 5424,
+        "unique_keys_and_locations": 5422,
+        "matched_block_zip": 1656,
+        "controls": 1656
+      },
+      "blocks": 181,
+      "units": 1533,
+      "published": {
+        "no_road_300m": 181
+      },
+      "controls": {
+        "both": 1377,
+        "no_road_300m": 279
+      },
+      "ways": 1,
+      "offered": {
+        "any": {
+          "blocks": 1,
+          "units": 18,
+          "assessed": 1,
+          "status": {
+            "both": 15
+          },
+          "all_missing": 0,
+          "mixed": 0,
+          "block_mean_pct": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "geographic": {
+            "clinic_bias_s": -13.48,
+            "clinic_s": 80.84,
+            "clinic_mi": 0.883749,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": -139.52,
+            "accredited_s": 152.08,
+            "accredited_mi": 1.591034,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 151.986667,
+            "hour_flip_pct": 0.0,
+            "gap_m": 65.0,
+            "gap_difference_m": 33.733333,
+            "within50_pct": 0.0
+          },
+          "medoid": {
+            "clinic_bias_s": -13.48,
+            "clinic_s": 80.84,
+            "clinic_mi": 0.883749,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": -139.52,
+            "accredited_s": 152.08,
+            "accredited_mi": 1.591034,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 151.986667,
+            "hour_flip_pct": 0.0,
+            "gap_m": 65.0,
+            "gap_difference_m": 33.733333,
+            "within50_pct": 0.0
+          }
+        },
+        "complete": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        },
+        "strict": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        }
+      }
+    },
+    "douglas_il": {
+      "screen": {
+        "assessor_rows": 6915,
+        "unique_keys_and_locations": 6844,
+        "matched_block_zip": 911,
+        "controls": 910
+      },
+      "blocks": 404,
+      "units": 1421,
+      "published": {
+        "no_road_300m": 404
+      },
+      "controls": {
+        "both": 895,
+        "no_road_300m": 15
+      },
+      "ways": 10,
+      "offered": {
+        "any": {
+          "blocks": 9,
+          "units": 51,
+          "assessed": 8,
+          "status": {
+            "both": 24
+          },
+          "all_missing": 0,
+          "mixed": 0,
+          "block_mean_pct": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "geographic": {
+            "clinic_bias_s": -26.35,
+            "clinic_s": 30.745,
+            "clinic_mi": 1.68194,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": -65.05,
+            "accredited_s": 69.208333,
+            "accredited_mi": 0.429549,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 38.915,
+            "hour_flip_pct": 0.0,
+            "gap_m": 48.375,
+            "gap_difference_m": 18.283333,
+            "within50_pct": 87.5
+          },
+          "medoid": {
+            "clinic_bias_s": -26.35,
+            "clinic_s": 30.745,
+            "clinic_mi": 1.68194,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": -65.05,
+            "accredited_s": 69.208333,
+            "accredited_mi": 0.429549,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 38.915,
+            "hour_flip_pct": 0.0,
+            "gap_m": 48.375,
+            "gap_difference_m": 18.283333,
+            "within50_pct": 87.5
+          }
+        },
+        "complete": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        },
+        "strict": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        }
+      }
+    },
+    "edgar": {
+      "screen": {
+        "assessor_rows": 6300,
+        "unique_keys_and_locations": 6277,
+        "matched_block_zip": 1046,
+        "controls": 1045
+      },
+      "blocks": 520,
+      "units": 1884,
+      "published": {
+        "no_road_300m": 520
+      },
+      "controls": {
+        "both": 1012,
+        "no_road_300m": 33
+      },
+      "ways": 11,
+      "offered": {
+        "any": {
+          "blocks": 8,
+          "units": 20,
+          "assessed": 5,
+          "status": {
+            "both": 9
+          },
+          "all_missing": 0,
+          "mixed": 0,
+          "block_mean_pct": [
+            100.0,
+            100.0,
+            100.0
+          ],
+          "geographic": {
+            "clinic_bias_s": 119.97,
+            "clinic_s": 122.21,
+            "clinic_mi": 1.162445,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": 117.59,
+            "accredited_s": 140.75,
+            "accredited_mi": 1.031358,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 27.32,
+            "hour_flip_pct": 0.0,
+            "gap_m": 64.8,
+            "gap_difference_m": 25.8,
+            "within50_pct": 80.0
+          },
+          "medoid": {
+            "clinic_bias_s": 119.97,
+            "clinic_s": 122.21,
+            "clinic_mi": 1.162445,
+            "clinic_wrong_pct": 0.0,
+            "accredited_bias_s": 117.59,
+            "accredited_s": 140.75,
+            "accredited_mi": 1.031358,
+            "accredited_wrong_pct": 0.0,
+            "extra_s": 27.32,
+            "hour_flip_pct": 0.0,
+            "gap_m": 64.8,
+            "gap_difference_m": 25.8,
+            "within50_pct": 80.0
+          }
+        },
+        "complete": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        },
+        "strict": {
+          "blocks": 0,
+          "units": 0,
+          "assessed": 0,
+          "status": {},
+          "all_missing": 0,
+          "mixed": 0
+        }
+      }
+    }
+  },
+  "replay": {
+    "screven": {
+      "records": 3713,
+      "status_disagreement": 0,
+      "gap_disagreement": 0,
+      "clinic_disagreement": 0,
+      "clinic_meters_outside_rounding": 0,
+      "clinic_seconds_outside_rounding": 0,
+      "accredited_disagreement": 0,
+      "accredited_meters_outside_rounding": 0,
+      "accredited_seconds_outside_rounding": 0,
+      "extra_outside_rounding": 0
+    },
+    "telfair": {
+      "records": 1656,
+      "status_disagreement": 0,
+      "gap_disagreement": 0,
+      "clinic_disagreement": 0,
+      "clinic_meters_outside_rounding": 0,
+      "clinic_seconds_outside_rounding": 0,
+      "accredited_disagreement": 0,
+      "accredited_meters_outside_rounding": 0,
+      "accredited_seconds_outside_rounding": 0,
+      "extra_outside_rounding": 0
+    },
+    "douglas_il": {
+      "records": 910,
+      "status_disagreement": 0,
+      "gap_disagreement": 0,
+      "clinic_disagreement": 0,
+      "clinic_meters_outside_rounding": 0,
+      "clinic_seconds_outside_rounding": 0,
+      "accredited_disagreement": 0,
+      "accredited_meters_outside_rounding": 0,
+      "accredited_seconds_outside_rounding": 0,
+      "extra_outside_rounding": 0
+    },
+    "edgar": {
+      "records": 1045,
+      "status_disagreement": 0,
+      "gap_disagreement": 0,
+      "clinic_disagreement": 0,
+      "clinic_meters_outside_rounding": 0,
+      "clinic_seconds_outside_rounding": 0,
+      "accredited_disagreement": 0,
+      "accredited_meters_outside_rounding": 0,
+      "accredited_seconds_outside_rounding": 0,
+      "extra_outside_rounding": 0
+    }
+  }
+}

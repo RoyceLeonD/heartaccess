@@ -1,0 +1,543 @@
+{
+  "assessor": {
+    "census": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 168.57142857142858,
+        "width_m": 5463.9047619047615
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 168.57142857142858,
+        "width_m": 5463.9047619047615
+      },
+      "multiplier": 1.0
+    },
+    "geographic": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 133.8095238095238,
+        "width_m": 5678.571428571428
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 133.8095238095238,
+        "width_m": 5678.571428571428
+      },
+      "multiplier": 1.0
+    },
+    "learned": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 168.57142857142858,
+        "width_m": 5463.9047619047615
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 168.57142857142858,
+        "width_m": 5463.9047619047615
+      },
+      "multiplier": 1.0
+    },
+    "joint": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 123.9047619047619,
+        "width_m": 5463.9047619047615
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 123.9047619047619,
+        "width_m": 5463.9047619047615
+      },
+      "multiplier": 1.0
+    },
+    "rescue": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 123.9047619047619,
+        "width_m": 5463.9047619047615
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "douglas_il": 100.0,
+          "edgar": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 123.9047619047619,
+        "width_m": 5463.9047619047615
+      },
+      "multiplier": 1.0
+    }
+  },
+  "galveston": {
+    "census": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 258.5325443786982,
+        "width_m": 8398.852071005917
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 258.5325443786982,
+        "width_m": 8398.852071005917
+      },
+      "multiplier": 1.0
+    },
+    "geographic": {
+      "marginal": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 204.98224852071007,
+        "width_m": 8728.958579881657
+      },
+      "joint": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 204.98224852071007,
+        "width_m": 8728.958579881657
+      },
+      "multiplier": 1.0
+    },
+    "learned": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 258.5325443786982,
+        "width_m": 8398.852071005917
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 258.5325443786982,
+        "width_m": 8398.852071005917
+      },
+      "multiplier": 1.0
+    },
+    "joint": {
+      "marginal": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 190.18934911242604,
+        "width_m": 8398.852071005917
+      },
+      "joint": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 190.18934911242604,
+        "width_m": 8398.852071005917
+      },
+      "multiplier": 1.0
+    },
+    "rescue": {
+      "marginal": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 190.18934911242604,
+        "width_m": 8398.852071005917
+      },
+      "joint": {
+        "coverage": [
+          97.6331,
+          94.3262,
+          100.0
+        ],
+        "by_county": {
+          "galveston_other": 97.63313609467455
+        },
+        "by_gap": {
+          "far": 98.03921568627452,
+          "near": 97.45762711864407
+        },
+        "width_s": 190.18934911242604,
+        "width_m": 8398.852071005917
+      },
+      "multiplier": 1.0
+    }
+  },
+  "bell": {
+    "census": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 399.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 399.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "multiplier": 1.0
+    },
+    "geographic": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 316.9230769230769,
+        "width_m": 13516.307692307691
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 316.9230769230769,
+        "width_m": 13516.307692307691
+      },
+      "multiplier": 1.0
+    },
+    "learned": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 399.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 399.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "multiplier": 1.0
+    },
+    "joint": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 293.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 293.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "multiplier": 1.0
+    },
+    "rescue": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 293.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "bell_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 293.84615384615387,
+        "width_m": 13004.923076923076
+      },
+      "multiplier": 1.0
+    }
+  }
+}

@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 25, 2026 · Pass 16 complete · Research only**
+**December 26, 2026 · Pass 17 complete · Research only**
 
-[Pass 16 results, replay and next work](2026-12-25-pass16/README.md) supersede the earlier queues. Keep 71,383 incremental Texas pairs quarantined. The Lubbock trial adds 134 cells with parcel routes but replacing existing points would lose 35. Preserve 299 unmatched Cameron grid cells. The new housing rule tied joint and trailed the learned estimator in Lubbock. Retain Census, the primary road matches and all published layers. No active acquisition.
+[Pass 17 results, replay and next work](2026-12-26-pass17/README.md) supersede earlier queues. Quarantine 71,943 incremental paired routes in Galveston and Bell. Preserve all grid cells and the published Census and road assignments. The new rule regressed against Census on 169 Galveston blocks, including the sensitivity check excluding earlier control overlap. No active acquisition or production change.
+
+## Pass 16 archive
+
+[Pass 16 results, replay and next work](2026-12-25-pass16/README.md) superseded the earlier queues. Keep 71,383 incremental Texas pairs quarantined. The Lubbock trial adds 134 cells with parcel routes but replacing existing points would lose 35. Preserve 299 unmatched Cameron grid cells. The new housing rule tied joint and trailed the learned estimator in Lubbock. Retain Census, the primary road matches and all published layers. No active acquisition.
 
 ## Pass 15 archive
 

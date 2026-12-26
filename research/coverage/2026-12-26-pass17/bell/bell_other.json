@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "by_status": {
+      "both": {
+        "blocks": 1307,
+        "outcomes": {
+          "0": 17037,
+          "2": 6
+        },
+        "all_paired": 1306,
+        "mixed": 1,
+        "none": 0
+      },
+      "no_road_300m": {
+        "blocks": 100,
+        "outcomes": {
+          "0": 478,
+          "2": 6
+        },
+        "all_paired": 94,
+        "mixed": 4,
+        "none": 2
+      }
+    },
+    "parcel_count": 17527,
+    "training_origins": 405,
+    "training_blocks": 91,
+    "training_status": {
+      "0": 405
+    },
+    "controls": 16620
+  },
+  "eligible": 9,
+  "eligible_units": 78,
+  "control_status": {
+    "both": 16614,
+    "no_road_300m": 6
+  },
+  "on_support": {},
+  "blocks": 0
+}

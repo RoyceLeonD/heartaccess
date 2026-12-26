@@ -1,0 +1,131 @@
+{
+  "galveston": {
+    "incremental_status": {
+      "0": 52022,
+      "2": 55,
+      "12": 42
+    },
+    "pairs_in_grid_zctas": 47804,
+    "near50": 50444,
+    "gap_m": [
+      27.0,
+      41.0
+    ],
+    "increment": {
+      "areas": 17,
+      "fewer_pairs": 1,
+      "fewer_cells": 11,
+      "hidden_loss": 10,
+      "missing_any": 16,
+      "hidden_inside": 91,
+      "hidden_outside": 0,
+      "grid_paired": 792,
+      "trial_pairs": 47804,
+      "trial_cells": 609,
+      "shared": 501,
+      "unmatched_grid": 291,
+      "trial_only_cells": 108,
+      "unmatched_inside": 121,
+      "unmatched_outside": 170
+    },
+    "supplement": {
+      "areas": 17,
+      "fewer_pairs": 1,
+      "fewer_cells": 9,
+      "hidden_loss": 8,
+      "missing_any": 16,
+      "hidden_inside": 56,
+      "hidden_outside": 0,
+      "grid_paired": 792,
+      "trial_pairs": 63732,
+      "trial_cells": 651,
+      "shared": 525,
+      "unmatched_grid": 267,
+      "trial_only_cells": 126,
+      "unmatched_inside": 98,
+      "unmatched_outside": 169
+    },
+    "cross_county": {
+      "areas": 17,
+      "fewer_pairs": 0,
+      "fewer_cells": 9,
+      "hidden_loss": 9,
+      "missing_any": 16,
+      "hidden_inside": 65,
+      "hidden_outside": 76,
+      "grid_paired": 792,
+      "trial_pairs": 66535,
+      "trial_cells": 775,
+      "shared": 619,
+      "unmatched_grid": 173,
+      "trial_only_cells": 156,
+      "unmatched_inside": 97,
+      "unmatched_outside": 76
+    }
+  },
+  "bell": {
+    "incremental_status": {
+      "0": 19921,
+      "2": 20
+    },
+    "pairs_in_grid_zctas": 19901,
+    "near50": 18722,
+    "gap_m": [
+      27.0,
+      54.0
+    ],
+    "missing_geo_pairs": 16517,
+    "exact_area_with_geo_pairs": 473,
+    "increment": {
+      "areas": 19,
+      "fewer_pairs": 2,
+      "fewer_cells": 13,
+      "hidden_loss": 11,
+      "missing_any": 19,
+      "hidden_inside": 191,
+      "hidden_outside": 83,
+      "grid_paired": 1064,
+      "trial_pairs": 19901,
+      "trial_cells": 846,
+      "shared": 531,
+      "unmatched_grid": 533,
+      "trial_only_cells": 315,
+      "unmatched_inside": 303,
+      "unmatched_outside": 230
+    },
+    "supplement": {
+      "areas": 19,
+      "fewer_pairs": 2,
+      "fewer_cells": 12,
+      "hidden_loss": 10,
+      "missing_any": 19,
+      "hidden_inside": 143,
+      "hidden_outside": 83,
+      "grid_paired": 1064,
+      "trial_pairs": 25471,
+      "trial_cells": 890,
+      "shared": 562,
+      "unmatched_grid": 502,
+      "trial_only_cells": 328,
+      "unmatched_inside": 272,
+      "unmatched_outside": 230
+    },
+    "cross_county": {
+      "areas": 19,
+      "fewer_pairs": 2,
+      "fewer_cells": 12,
+      "hidden_loss": 10,
+      "missing_any": 19,
+      "hidden_inside": 143,
+      "hidden_outside": 83,
+      "grid_paired": 1064,
+      "trial_pairs": 25471,
+      "trial_cells": 890,
+      "shared": 562,
+      "unmatched_grid": 502,
+      "trial_only_cells": 328,
+      "unmatched_inside": 272,
+      "unmatched_outside": 230
+    }
+  }
+}
