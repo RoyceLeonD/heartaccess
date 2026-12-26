@@ -1,0 +1,86 @@
+{
+  "quarantine": true,
+  "current": {
+    "rows": 329989,
+    "years": {
+      "2026": 329043,
+      "-1": 946
+    },
+    "repeated": 1122,
+    "bad_id": 477,
+    "invalid": 66,
+    "a1": 212811
+  },
+  "historic": {
+    "rows": 322899,
+    "years": {
+      "2024": 322899
+    },
+    "repeated": 9260,
+    "bad_id": 447,
+    "invalid": 54,
+    "a1": 207362
+  },
+  "new": 12123,
+  "gone": 701,
+  "addresses": 282669,
+  "invalid_address": 0,
+  "missing_postcode": 0,
+  "early": 184670,
+  "current_eligible": 187838,
+  "both": 184362,
+  "stable_attributes": 182479,
+  "stable_polygon": 181663,
+  "one_address": 164432,
+  "reference_ok": 282636,
+  "postal_point": 164408,
+  "exclusive": 164342,
+  "prior_key_or_lot": 34,
+  "prior_coordinate": 0,
+  "failed_county_ok": 53,
+  "failed_zip_ok": 543,
+  "failed_block_ok": 644,
+  "unassigned_zcta": 0,
+  "zero_housing": 639,
+  "units": 238489,
+  "paired_units": 221523,
+  "postal_mismatch": 1886,
+  "study_prior": 33,
+  "baseline_replayed": 454927,
+  "records": 161920,
+  "status": {
+    "0": 158918,
+    "2": 2772,
+    "12": 230
+  },
+  "types": {
+    "A1": 161920
+  },
+  "blocks": 4770,
+  "areas": 27,
+  "new_paired_areas": 23,
+  "new_pairs": 141008,
+  "near50": 134281,
+  "gap_p50_p95": [
+    29.0,
+    91.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 23,
+    "fewer_pairs": 2,
+    "fewer_cells": 4,
+    "hidden_loss": 2,
+    "missing_any": 22,
+    "hidden_inside": 14,
+    "hidden_outside": 67,
+    "grid_paired": 1671,
+    "trial_pairs": 141008,
+    "trial_cells": 1956,
+    "shared": 1205,
+    "unmatched_grid": 466,
+    "trial_only_cells": 751,
+    "unmatched_inside": 107,
+    "unmatched_outside": 359
+  }
+}

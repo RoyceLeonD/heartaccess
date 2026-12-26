@@ -1,0 +1,367 @@
+{
+ "lots": 161920,
+ "same_block": 161765,
+ "baseline_replayed": 454927,
+ "postal_status": {
+  "0": 158797,
+  "2": 2728,
+  "12": 240
+ },
+ "centroid_only": 74,
+ "postal_only": 103,
+ "sample": 451,
+ "distinct": {
+  "blocks": 95,
+  "tracts": 48,
+  "methods": {
+   "centroid": {
+    "clinic_seconds": 2.094736842105263,
+    "clinic_meters": 56.90526315789474,
+    "accredited_seconds": 1.894736842105263,
+    "accredited_meters": 45.85263157894737,
+    "wrong_pct": 1.0526315789473684,
+    "near_pct": 75.78947368421052,
+    "loss": 5.42
+   },
+   "postal": {
+    "clinic_seconds": 1.9263157894736842,
+    "clinic_meters": 64.4421052631579,
+    "accredited_seconds": 1.7789473684210526,
+    "accredited_meters": 53.50526315789474,
+    "wrong_pct": 1.0526315789473684,
+    "near_pct": 81.05263157894737,
+    "loss": 5.784210526315791
+   },
+   "census": {
+    "clinic_seconds": 48.49473684210526,
+    "clinic_meters": 597.3789473684211,
+    "accredited_seconds": 52.76842105263158,
+    "accredited_meters": 622.7052631578947,
+    "wrong_pct": 0.0,
+    "near_pct": 37.89473684210526,
+    "loss": 91.30105263157893
+   }
+  },
+  "postal_minus_centroid": {
+   "clinic_seconds": [
+    -0.1684,
+    -0.6774,
+    0.2987
+   ],
+   "clinic_meters": [
+    7.5368,
+    -6.1871,
+    29.3894
+   ],
+   "accredited_seconds": [
+    -0.1158,
+    -0.6374,
+    0.3816
+   ],
+   "accredited_meters": [
+    7.6526,
+    -6.0381,
+    29.4685
+   ],
+   "wrong_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_pct": [
+    5.2632,
+    1.1905,
+    10.0
+   ],
+   "loss": [
+    0.3642,
+    -0.946,
+    2.06
+   ]
+  }
+ },
+ "paired": 432,
+ "centroid_pairs": 447,
+ "postal_pairs": 447,
+ "reference_pairs": 446,
+ "common": {
+  "blocks": 432,
+  "tracts": 76,
+  "methods": {
+   "centroid": {
+    "clinic_seconds": 1.3680555555555556,
+    "clinic_meters": 20.59027777777778,
+    "accredited_seconds": 1.349537037037037,
+    "accredited_meters": 18.69212962962963,
+    "wrong_pct": 0.23148148148148148,
+    "near_pct": 90.04629629629629,
+    "loss": 2.6682098765432096
+   },
+   "postal": {
+    "clinic_seconds": 0.9004629629629629,
+    "clinic_meters": 18.32175925925926,
+    "accredited_seconds": 0.9097222222222222,
+    "accredited_meters": 16.50462962962963,
+    "wrong_pct": 0.23148148148148148,
+    "near_pct": 93.28703703703704,
+    "loss": 2.0659722222222223
+   },
+   "census": {
+    "clinic_seconds": 25.194444444444443,
+    "clinic_meters": 377.48148148148147,
+    "accredited_seconds": 26.113425925925927,
+    "accredited_meters": 330.5115740740741,
+    "wrong_pct": 0.46296296296296297,
+    "near_pct": 65.50925925925925,
+    "loss": 49.2537037037037
+   }
+  },
+  "postal_minus_centroid": {
+   "clinic_seconds": [
+    -0.4676,
+    -1.0102,
+    -0.0279
+   ],
+   "clinic_meters": [
+    -2.2685,
+    -9.1638,
+    4.1616
+   ],
+   "accredited_seconds": [
+    -0.4398,
+    -0.9797,
+    -0.0264
+   ],
+   "accredited_meters": [
+    -2.1875,
+    -9.0397,
+    4.3274
+   ],
+   "wrong_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_pct": [
+    3.2407,
+    1.3133,
+    5.3914
+   ],
+   "loss": [
+    -0.6022,
+    -1.5606,
+    0.1728
+   ]
+  }
+ },
+ "fresh": {
+  "blocks": 77,
+  "tracts": 40,
+  "methods": {
+   "centroid": {
+    "clinic_seconds": 2.324675324675325,
+    "clinic_meters": 67.68831168831169,
+    "accredited_seconds": 2.0779220779220777,
+    "accredited_meters": 54.03896103896104,
+    "wrong_pct": 1.2987012987012987,
+    "near_pct": 81.81818181818181,
+    "loss": 6.25887445887446
+   },
+   "postal": {
+    "clinic_seconds": 2.142857142857143,
+    "clinic_meters": 77.3896103896104,
+    "accredited_seconds": 1.948051948051948,
+    "accredited_meters": 63.857142857142854,
+    "wrong_pct": 1.2987012987012987,
+    "near_pct": 85.71428571428571,
+    "loss": 6.753679653679654
+   },
+   "census": {
+    "clinic_seconds": 51.18181818181818,
+    "clinic_meters": 643.2337662337662,
+    "accredited_seconds": 55.57142857142857,
+    "accredited_meters": 671.4675324675325,
+    "wrong_pct": 0.0,
+    "near_pct": 44.15584415584416,
+    "loss": 97.20000000000002
+   }
+  },
+  "postal_minus_centroid": {
+   "clinic_seconds": [
+    -0.1818,
+    -0.7583,
+    0.3768
+   ],
+   "clinic_meters": [
+    9.7013,
+    -6.5187,
+    36.9268
+   ],
+   "accredited_seconds": [
+    -0.1299,
+    -0.7246,
+    0.4714
+   ],
+   "accredited_meters": [
+    9.8182,
+    -6.3524,
+    36.9874
+   ],
+   "wrong_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_pct": [
+    3.8961,
+    0.0,
+    7.8947
+   ],
+   "loss": [
+    0.4948,
+    -1.002,
+    2.5393
+   ]
+  }
+ },
+ "far": {
+  "blocks": 14,
+  "tracts": 11,
+  "methods": {
+   "centroid": {
+    "clinic_seconds": 5.357142857142857,
+    "clinic_meters": 299.0,
+    "accredited_seconds": 4.357142857142857,
+    "accredited_meters": 224.21428571428572,
+    "wrong_pct": 7.142857142857143,
+    "near_pct": 0.0,
+    "loss": 22.297619047619047
+   },
+   "postal": {
+    "clinic_seconds": 4.5,
+    "clinic_meters": 285.14285714285717,
+    "accredited_seconds": 3.5,
+    "accredited_meters": 210.5,
+    "wrong_pct": 7.142857142857143,
+    "near_pct": 21.428571428571427,
+    "loss": 20.521428571428576
+   },
+   "census": {
+    "clinic_seconds": 108.0,
+    "clinic_meters": 1467.357142857143,
+    "accredited_seconds": 113.35714285714286,
+    "accredited_meters": 1527.0714285714287,
+    "wrong_pct": 0.0,
+    "near_pct": 28.571428571428573,
+    "loss": 210.49285714285716
+   }
+  },
+  "postal_minus_centroid": {
+   "clinic_seconds": [
+    -0.8571,
+    -2.5,
+    0.2941
+   ],
+   "clinic_meters": [
+    -13.8571,
+    -40.7858,
+    1.7143
+   ],
+   "accredited_seconds": [
+    -0.8571,
+    -2.5,
+    0.2308
+   ],
+   "accredited_meters": [
+    -13.7143,
+    -40.7857,
+    1.895
+   ],
+   "wrong_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_pct": [
+    21.4286,
+    0.0,
+    50.0
+   ],
+   "loss": [
+    -1.7762,
+    -5.2167,
+    0.3667
+   ]
+  }
+ },
+ "near": {
+  "blocks": 63,
+  "tracts": 36,
+  "methods": {
+   "centroid": {
+    "clinic_seconds": 1.6507936507936507,
+    "clinic_meters": 16.285714285714285,
+    "accredited_seconds": 1.5714285714285714,
+    "accredited_meters": 16.22222222222222,
+    "wrong_pct": 0.0,
+    "near_pct": 100.0,
+    "loss": 2.694708994708995
+   },
+   "postal": {
+    "clinic_seconds": 1.619047619047619,
+    "clinic_meters": 31.22222222222222,
+    "accredited_seconds": 1.6031746031746033,
+    "accredited_meters": 31.26984126984127,
+    "wrong_pct": 0.0,
+    "near_pct": 100.0,
+    "loss": 3.6941798941798942
+   },
+   "census": {
+    "clinic_seconds": 38.55555555555556,
+    "clinic_meters": 460.0952380952381,
+    "accredited_seconds": 42.73015873015873,
+    "accredited_meters": 481.3333333333333,
+    "wrong_pct": 0.0,
+    "near_pct": 47.61904761904762,
+    "loss": 72.02380952380953
+   }
+  },
+  "postal_minus_centroid": {
+   "clinic_seconds": [
+    -0.0317,
+    -0.6163,
+    0.5615
+   ],
+   "clinic_meters": [
+    14.9365,
+    -1.9446,
+    46.7466
+   ],
+   "accredited_seconds": [
+    0.0317,
+    -0.5714,
+    0.6825
+   ],
+   "accredited_meters": [
+    15.0476,
+    -1.8001,
+    46.8794
+   ],
+   "wrong_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "loss": [
+    0.9995,
+    -0.6217,
+    3.3211
+   ]
+  }
+ }
+}

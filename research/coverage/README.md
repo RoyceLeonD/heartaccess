@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 26, 2026 · Pass 20 complete · Research only**
+**December 26, 2026 · Pass 21 complete · Research only**
+
+[Pass 21 results, replay and next work](2026-12-26-pass21/README.md) supersede earlier queues. Keep published housing, parcel and grid results unchanged. Montgomery County TX has 158,918 quarantined pairs and would lose 466 paired grid cells under replacement. Separate intervals saved 205 m of mean distance width with unchanged observed coverage on 893 competing blocks. Stronger limits lost coverage. No active acquisition or production change.
+
+## Pass 20 archive
 
 [Pass 20 results, replay and next work](2026-12-26-pass20/README.md) supersede earlier queues. Keep all published routes and the full grid. On Dallas and Denton competition blocks, directional intervals around unchanged Census predictions raised simultaneous proxy coverage from 90.31% to 97.67% at equal width. Smith County's 57,500 paired parcel candidates remain quarantined. Substitution would lose 517 grid cells. No active acquisition or production change.
 
