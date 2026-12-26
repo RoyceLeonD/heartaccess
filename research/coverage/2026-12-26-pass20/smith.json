@@ -1,0 +1,80 @@
+{
+  "quarantine": true,
+  "roll": 144373,
+  "roll_duplicates": {
+    "PIN": 122,
+    "ACCOUNT": 120
+  },
+  "roll_disagree": 85,
+  "exemption_rows": 161997,
+  "residential": 64618,
+  "gis": 142400,
+  "invalid": 6,
+  "gis_duplicates": {
+    "PIN": 23201,
+    "ACCOUNT": 23173
+  },
+  "parcelid_repeated": 12,
+  "globalid_repeated": 0,
+  "no_zip": 1399,
+  "roll_no_pin": 17974,
+  "gis_no_pin": 2979,
+  "improvements": 17391,
+  "point_duplicates": {
+    "PIN": 50,
+    "ACCOUNT": 48
+  },
+  "invalid_points": 0,
+  "points_also_in_polygons": 30,
+  "point_residence_matches": 1644,
+  "joined": 59454,
+  "no_split": 58815,
+  "exclusive": 58777,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 41,
+  "failed_zip_ok": 284,
+  "failed_block_ok": 254,
+  "unassigned_zcta": 0,
+  "zero_housing": 229,
+  "units": 97539,
+  "paired_units": 85475,
+  "postal_mismatch": 645,
+  "baseline_replayed": 454927,
+  "records": 57838,
+  "status": {
+    "0": 57500,
+    "2": 274,
+    "12": 64
+  },
+  "types": {
+    "A00 RESIDENCE": 57838
+  },
+  "blocks": 3676,
+  "areas": 22,
+  "new_paired_areas": 20,
+  "new_pairs": 57392,
+  "near50": 48964,
+  "gap_p50_p95": [
+    30.0,
+    85.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 20,
+    "fewer_pairs": 3,
+    "fewer_cells": 6,
+    "hidden_loss": 3,
+    "missing_any": 19,
+    "hidden_inside": 23,
+    "hidden_outside": 185,
+    "grid_paired": 1330,
+    "trial_pairs": 57392,
+    "trial_cells": 1698,
+    "shared": 813,
+    "unmatched_grid": 517,
+    "trial_only_cells": 885,
+    "unmatched_inside": 125,
+    "unmatched_outside": 392
+  }
+}

@@ -1,0 +1,264 @@
+{
+ "updated_range": [
+  "2024-04-19 21:28:46+00:00",
+  "2026-12-22 21:01:11+00:00"
+ ],
+ "change_date_missing": 51240,
+ "cross_pass_overlap": 0,
+ "all": {
+  "records": 57838,
+  "paired": 57500,
+  "unpaired": 338,
+  "census_missing_lots": 5239,
+  "paired_in_missing": 5051,
+  "missing_blocks_with_pair": 388,
+  "grid": {
+   "areas": 20,
+   "fewer_pairs": 3,
+   "fewer_cells": 6,
+   "hidden_loss": 3,
+   "missing_any": 19,
+   "hidden_inside": 23,
+   "hidden_outside": 185,
+   "grid_paired": 1330,
+   "trial_pairs": 57392,
+   "trial_cells": 1698,
+   "shared": 813,
+   "unmatched_grid": 517,
+   "trial_only_cells": 885,
+   "unmatched_inside": 125,
+   "unmatched_outside": 392
+  },
+  "union_support": 2215
+ },
+ "updated_after_export": {
+  "records": 570,
+  "paired": 563,
+  "unpaired": 7,
+  "census_missing_lots": 78,
+  "paired_in_missing": 73,
+  "missing_blocks_with_pair": 41,
+  "grid": {
+   "areas": 20,
+   "fewer_pairs": 17,
+   "fewer_cells": 20,
+   "hidden_loss": 3,
+   "missing_any": 20,
+   "hidden_inside": 114,
+   "hidden_outside": 0,
+   "grid_paired": 1330,
+   "trial_pairs": 562,
+   "trial_cells": 162,
+   "shared": 113,
+   "unmatched_grid": 1217,
+   "trial_only_cells": 49,
+   "unmatched_inside": 822,
+   "unmatched_outside": 395
+  },
+  "union_support": 1379
+ },
+ "changed_after_export": {
+  "records": 112,
+  "paired": 107,
+  "unpaired": 5,
+  "census_missing_lots": 25,
+  "paired_in_missing": 22,
+  "missing_blocks_with_pair": 17,
+  "grid": {
+   "areas": 20,
+   "fewer_pairs": 20,
+   "fewer_cells": 20,
+   "hidden_loss": 0,
+   "missing_any": 20,
+   "hidden_inside": 0,
+   "hidden_outside": 0,
+   "grid_paired": 1330,
+   "trial_pairs": 106,
+   "trial_cells": 56,
+   "shared": 36,
+   "unmatched_grid": 1294,
+   "trial_only_cells": 20,
+   "unmatched_inside": 899,
+   "unmatched_outside": 395
+  },
+  "union_support": 1350
+ },
+ "dated_by_export": {
+  "records": 6211,
+  "paired": 6111,
+  "unpaired": 100,
+  "census_missing_lots": 1360,
+  "paired_in_missing": 1284,
+  "missing_blocks_with_pair": 229,
+  "grid": {
+   "areas": 20,
+   "fewer_pairs": 4,
+   "fewer_cells": 14,
+   "hidden_loss": 10,
+   "missing_any": 20,
+   "hidden_inside": 242,
+   "hidden_outside": 103,
+   "grid_paired": 1330,
+   "trial_pairs": 6080,
+   "trial_cells": 918,
+   "shared": 508,
+   "unmatched_grid": 822,
+   "trial_only_cells": 410,
+   "unmatched_inside": 427,
+   "unmatched_outside": 395
+  },
+  "union_support": 1740
+ },
+ "no_later_date_seen": {
+  "records": 57268,
+  "paired": 56937,
+  "unpaired": 331,
+  "census_missing_lots": 5161,
+  "paired_in_missing": 4978,
+  "missing_blocks_with_pair": 387,
+  "grid": {
+   "areas": 20,
+   "fewer_pairs": 3,
+   "fewer_cells": 6,
+   "hidden_loss": 3,
+   "missing_any": 19,
+   "hidden_inside": 23,
+   "hidden_outside": 185,
+   "grid_paired": 1330,
+   "trial_pairs": 56830,
+   "trial_cells": 1693,
+   "shared": 812,
+   "unmatched_grid": 518,
+   "trial_only_cells": 881,
+   "unmatched_inside": 126,
+   "unmatched_outside": 392
+  },
+  "union_support": 2211
+ },
+ "edges": {
+  "dallas": {
+   "meta": {
+    "baseline_paired_blocks": 1360,
+    "training_origins": 29398,
+    "training_blocks": 1169,
+    "baseline_replayed": 454927,
+    "training_status": {
+     "0": 29332,
+     "12": 66
+    },
+    "assessor_rows": 637050,
+    "unique_keys_and_locations": 590499,
+    "matched_block_zip": 32610,
+    "controls": 14459
+   },
+   "control_status": {
+    "0": 14445,
+    "12": 14
+   },
+   "train_status": {
+    "0": 29332,
+    "12": 66
+   }
+  },
+  "denton": {
+   "meta": {
+    "baseline_paired_blocks": 384,
+    "training_origins": 5545,
+    "training_blocks": 216,
+    "baseline_replayed": 454927,
+    "training_status": {
+     "0": 5545
+    },
+    "assessor_rows": 306487,
+    "unique_keys_and_locations": 306473,
+    "matched_block_zip": 10462,
+    "controls": 6475
+   },
+   "control_status": {
+    "0": 6463,
+    "2": 12
+   },
+   "train_status": {
+    "0": 5545
+   }
+  }
+ },
+ "contest": {
+  "collin": {
+   "meta": {
+    "baseline_paired_blocks": 8858,
+    "training_origins": 181186,
+    "training_blocks": 6396,
+    "baseline_replayed": 454927,
+    "training_status": {
+     "0": 181030,
+     "12": 122,
+     "2": 34
+    },
+    "assessor_rows": 371169,
+    "unique_keys_and_locations": 369848,
+    "matched_block_zip": 268997,
+    "controls": 111413
+   },
+   "control_status": {
+    "0": 111034,
+    "2": 234,
+    "12": 145
+   },
+   "train_status": {
+    "0": 181030,
+    "12": 122,
+    "2": 34
+   }
+  },
+  "kalamazoo": {
+   "meta": {
+    "baseline_paired_blocks": 2021,
+    "training_origins": 21168,
+    "training_blocks": 1297,
+    "baseline_replayed": 201484,
+    "training_status": {
+     "0": 21167,
+     "2": 1
+    },
+    "assessor_rows": 80353,
+    "unique_keys_and_locations": 79131,
+    "matched_block_zip": 41454,
+    "controls": 33204
+   },
+   "control_status": {
+    "0": 33183,
+    "2": 21
+   },
+   "train_status": {
+    "0": 21167,
+    "2": 1
+   }
+  },
+  "ottawa": {
+   "meta": {
+    "baseline_paired_blocks": 2561,
+    "training_origins": 7873,
+    "training_blocks": 498,
+    "baseline_replayed": 201484,
+    "training_status": {
+     "0": 7872,
+     "12": 1
+    },
+    "assessor_rows": 94001,
+    "unique_keys_and_locations": 81617,
+    "matched_block_zip": 60127,
+    "controls": 56726
+   },
+   "control_status": {
+    "0": 56630,
+    "2": 93,
+    "12": 3
+   },
+   "train_status": {
+    "0": 7872,
+    "12": 1
+   }
+  }
+ }
+}

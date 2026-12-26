@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 26, 2026 · Pass 19 complete · Research only**
+**December 26, 2026 · Pass 20 complete · Research only**
+
+[Pass 20 results, replay and next work](2026-12-26-pass20/README.md) supersede earlier queues. Keep all published routes and the full grid. On Dallas and Denton competition blocks, directional intervals around unchanged Census predictions raised simultaneous proxy coverage from 90.31% to 97.67% at equal width. Smith County's 57,500 paired parcel candidates remain quarantined. Substitution would lose 517 grid cells. No active acquisition or production change.
+
+## Pass 19 archive
 
 [Pass 19 results, replay and next work](2026-12-26-pass19/README.md) supersede earlier queues. Preserve published Census routes, parcel points, road matches and grid. In Lake and Ingham the vote reduced either-destination error from 13.14% to 11.26% but geographic selection reached 10.03%. Gregg's A1 totals differ by 170 IDs. Keep both trials quarantined and preserve 290 unmatched grid cells. No active acquisition or production change.
 

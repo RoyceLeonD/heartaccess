@@ -1,0 +1,3103 @@
+{
+  "all": {
+    "blocks": 5679,
+    "tracts": 267,
+    "changed": 1,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 14.96740438293213,
+          "clinic_meters": 212.52400231230817,
+          "clinic_wrong_pct": 0.28415180130772916,
+          "accredited_seconds": 15.031489218860024,
+          "accredited_meters": 211.74232712460326,
+          "accredited_wrong_pct": 0.0,
+          "loss": 29.141657782126458,
+          "any_wrong_pct": 0.28415180130772916,
+          "gap50_pct": 83.53583377355169
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -1.1199,
+            -1.3393,
+            -0.908
+          ],
+          "clinic_meters": [
+            -9.6722,
+            -13.1594,
+            -6.0575
+          ],
+          "clinic_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "accredited_seconds": [
+            -1.113,
+            -1.3275,
+            -0.9093
+          ],
+          "accredited_meters": [
+            -11.0759,
+            -15.2129,
+            -7.4011
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.808,
+            -2.1795,
+            -1.4337
+          ],
+          "any_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "gap50_pct": [
+            4.7367,
+            3.9782,
+            5.5536
+          ]
+        },
+        "worse": 404,
+        "better": 804,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 14.489016254189734,
+          "clinic_meters": 206.3012745612039,
+          "clinic_wrong_pct": 0.27649672233727773,
+          "accredited_seconds": 14.644564238899626,
+          "accredited_meters": 209.9553979904079,
+          "accredited_wrong_pct": 0.0,
+          "loss": 28.442012664931735,
+          "any_wrong_pct": 0.27649672233727773,
+          "gap50_pct": 97.20021130480718
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.6415,
+            -0.8964,
+            -0.3912
+          ],
+          "clinic_meters": [
+            -3.4495,
+            -8.6534,
+            1.599
+          ],
+          "clinic_wrong_pct": [
+            -0.01,
+            -0.1075,
+            0.069
+          ],
+          "accredited_seconds": [
+            -0.726,
+            -0.9693,
+            -0.4926
+          ],
+          "accredited_meters": [
+            -9.289,
+            -16.3214,
+            -3.305
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.1084,
+            -1.594,
+            -0.6693
+          ],
+          "any_wrong_pct": [
+            -0.01,
+            -0.1075,
+            0.069
+          ],
+          "gap50_pct": [
+            -8.9276,
+            -10.6361,
+            -7.2274
+          ]
+        },
+        "worse": 2289,
+        "better": 2935,
+        "wrong_higher": 3,
+        "wrong_lower": 3
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 12.710207241262253,
+          "clinic_meters": 200.78837642187898,
+          "clinic_wrong_pct": 0.23792520991473526,
+          "accredited_seconds": 12.696250473909926,
+          "accredited_meters": 199.8553453098768,
+          "accredited_wrong_pct": 0.0,
+          "loss": 26.058019581977945,
+          "any_wrong_pct": 0.23792520991473526,
+          "gap50_pct": 97.65803838703997
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            1.1373,
+            0.8971,
+            1.3787
+          ],
+          "clinic_meters": [
+            2.0634,
+            -3.554,
+            7.5464
+          ],
+          "clinic_wrong_pct": [
+            0.0286,
+            -0.0103,
+            0.0783
+          ],
+          "accredited_seconds": [
+            1.2223,
+            0.9915,
+            1.4577
+          ],
+          "accredited_meters": [
+            0.811,
+            -3.7215,
+            5.3009
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            1.2756,
+            0.8564,
+            1.6825
+          ],
+          "any_wrong_pct": [
+            0.0286,
+            -0.0103,
+            0.0783
+          ],
+          "gap50_pct": [
+            -9.3855,
+            -11.0923,
+            -7.6894
+          ]
+        },
+        "worse": 2455,
+        "better": 1816,
+        "wrong_higher": 4,
+        "wrong_lower": 2
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 13.866846604311903,
+          "clinic_meters": 203.13090972915256,
+          "clinic_wrong_pct": 0.28415180130772916,
+          "accredited_seconds": 13.924045309450111,
+          "accredited_meters": 200.88643138628274,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.362690660728852,
+          "any_wrong_pct": 0.28415180130772916,
+          "gap50_pct": 88.27258320126784
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0193,
+            -0.0605,
+            0.0
+          ],
+          "clinic_meters": [
+            -0.2791,
+            -0.8733,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0055,
+            -0.0173,
+            0.0
+          ],
+          "accredited_meters": [
+            -0.22,
+            -0.6885,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.0291,
+            -0.091,
+            0.0
+          ],
+          "any_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 13.847512214454532,
+          "clinic_meters": 202.85181129632988,
+          "clinic_wrong_pct": 0.2665430673756989,
+          "accredited_seconds": 13.918516166995452,
+          "accredited_meters": 200.6663926470681,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.33362098883826,
+          "any_wrong_pct": 0.2665430673756989,
+          "gap50_pct": 88.27258320126784
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 13.888082949827618,
+          "clinic_meters": 204.535298535516,
+          "clinic_wrong_pct": 0.28415180130772916,
+          "accredited_seconds": 13.97971535875316,
+          "accredited_meters": 202.20706056821032,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.49197779108126,
+          "any_wrong_pct": 0.28415180130772916,
+          "gap50_pct": 91.30128543757704
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0406,
+            -0.108,
+            0.0281
+          ],
+          "clinic_meters": [
+            -1.6835,
+            -3.5149,
+            -0.1265
+          ],
+          "clinic_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0612,
+            -0.146,
+            0.0147
+          ],
+          "accredited_meters": [
+            -1.5407,
+            -3.198,
+            0.0515
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.1584,
+            -0.3233,
+            -0.0099
+          ],
+          "any_wrong_pct": [
+            -0.0176,
+            -0.0551,
+            0.0
+          ],
+          "gap50_pct": [
+            -3.0287,
+            -3.8287,
+            -2.2625
+          ]
+        },
+        "worse": 136,
+        "better": 99,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      }
+    }
+  },
+  "changed": {
+    "blocks": 1,
+    "tracts": 1,
+    "changed": 1,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 135.5,
+          "clinic_meters": 1841.9,
+          "clinic_wrong_pct": 100.0,
+          "accredited_seconds": 56.9,
+          "accredited_meters": 1506.4,
+          "accredited_wrong_pct": 0.0,
+          "loss": 207.81,
+          "any_wrong_pct": 100.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -109.8,
+            -109.8,
+            -109.8
+          ],
+          "clinic_meters": [
+            -1585.0,
+            -1585.0,
+            -1585.0
+          ],
+          "clinic_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "accredited_seconds": [
+            -31.4,
+            -31.4,
+            -31.4
+          ],
+          "accredited_meters": [
+            -1249.6,
+            -1249.6,
+            -1249.6
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -165.0867,
+            -165.0867,
+            -165.0867
+          ],
+          "any_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 25.3,
+          "clinic_meters": 272.9,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 25.3,
+          "accredited_meters": 272.8,
+          "accredited_wrong_pct": 0.0,
+          "loss": 43.49,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.4,
+            0.4,
+            0.4
+          ],
+          "clinic_meters": [
+            -16.0,
+            -16.0,
+            -16.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.2,
+            0.2,
+            0.2
+          ],
+          "accredited_meters": [
+            -16.0,
+            -16.0,
+            -16.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.7667,
+            -0.7667,
+            -0.7667
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 25.7,
+          "clinic_meters": 256.9,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 25.5,
+          "accredited_meters": 256.8,
+          "accredited_wrong_pct": 0.0,
+          "loss": 42.723333333333336,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 135.5,
+          "clinic_meters": 1841.9,
+          "clinic_wrong_pct": 100.0,
+          "accredited_seconds": 56.9,
+          "accredited_meters": 1506.4,
+          "accredited_wrong_pct": 0.0,
+          "loss": 207.81,
+          "any_wrong_pct": 100.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            -109.8,
+            -109.8,
+            -109.8
+          ],
+          "clinic_meters": [
+            -1585.0,
+            -1585.0,
+            -1585.0
+          ],
+          "clinic_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "accredited_seconds": [
+            -31.4,
+            -31.4,
+            -31.4
+          ],
+          "accredited_meters": [
+            -1249.6,
+            -1249.6,
+            -1249.6
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -165.0867,
+            -165.0867,
+            -165.0867
+          ],
+          "any_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 25.7,
+          "clinic_meters": 256.9,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 25.5,
+          "accredited_meters": 256.8,
+          "accredited_wrong_pct": 0.0,
+          "loss": 42.723333333333336,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 135.5,
+          "clinic_meters": 1841.9,
+          "clinic_wrong_pct": 100.0,
+          "accredited_seconds": 56.9,
+          "accredited_meters": 1506.4,
+          "accredited_wrong_pct": 0.0,
+          "loss": 207.81,
+          "any_wrong_pct": 100.0,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -109.8,
+            -109.8,
+            -109.8
+          ],
+          "clinic_meters": [
+            -1585.0,
+            -1585.0,
+            -1585.0
+          ],
+          "clinic_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "accredited_seconds": [
+            -31.4,
+            -31.4,
+            -31.4
+          ],
+          "accredited_meters": [
+            -1249.6,
+            -1249.6,
+            -1249.6
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -165.0867,
+            -165.0867,
+            -165.0867
+          ],
+          "any_wrong_pct": [
+            -100.0,
+            -100.0,
+            -100.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      }
+    }
+  },
+  "near": {
+    "blocks": 4744,
+    "tracts": 254,
+    "changed": 1,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 14.057394711178794,
+          "clinic_meters": 200.96891980279648,
+          "clinic_wrong_pct": 0.29029652493949004,
+          "accredited_seconds": 14.152079426322896,
+          "accredited_meters": 195.12386784367123,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.30782999029977,
+          "any_wrong_pct": 0.29029652493949004,
+          "gap50_pct": 100.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.8357,
+            -1.0308,
+            -0.6578
+          ],
+          "clinic_meters": [
+            -6.923,
+            -10.7714,
+            -3.2906
+          ],
+          "clinic_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.849,
+            -1.036,
+            -0.6671
+          ],
+          "accredited_meters": [
+            -6.6179,
+            -10.1405,
+            -3.4082
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.2937,
+            -1.6367,
+            -0.9689
+          ],
+          "any_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "gap50_pct": [
+            -0.1897,
+            -0.3238,
+            -0.0792
+          ]
+        },
+        "worse": 314,
+        "better": 604,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 13.92271638966312,
+          "clinic_meters": 196.70427805108596,
+          "clinic_wrong_pct": 0.30221195633215586,
+          "accredited_seconds": 14.09275352128258,
+          "accredited_meters": 199.12000069192183,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.201877580239778,
+          "any_wrong_pct": 0.30221195633215586,
+          "gap50_pct": 99.47301854974705
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.7011,
+            -0.961,
+            -0.4404
+          ],
+          "clinic_meters": [
+            -2.6583,
+            -7.942,
+            2.7307
+          ],
+          "clinic_wrong_pct": [
+            -0.033,
+            -0.1406,
+            0.0429
+          ],
+          "accredited_seconds": [
+            -0.7897,
+            -1.041,
+            -0.5386
+          ],
+          "accredited_meters": [
+            -10.614,
+            -18.6941,
+            -3.8826
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.1878,
+            -1.6722,
+            -0.7219
+          ],
+          "any_wrong_pct": [
+            -0.033,
+            -0.1406,
+            0.0429
+          ],
+          "gap50_pct": [
+            0.3373,
+            0.1533,
+            0.5386
+          ]
+        },
+        "worse": 1916,
+        "better": 2480,
+        "wrong_higher": 2,
+        "wrong_lower": 3
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 12.125735484556078,
+          "clinic_meters": 191.61038216349442,
+          "clinic_wrong_pct": 0.25603834354808774,
+          "accredited_seconds": 12.104570747564269,
+          "accredited_meters": 188.93031100223672,
+          "accredited_wrong_pct": 0.0,
+          "loss": 24.79984288825121,
+          "any_wrong_pct": 0.25603834354808774,
+          "gap50_pct": 99.51517706576729
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            1.0959,
+            0.8431,
+            1.3394
+          ],
+          "clinic_meters": [
+            2.4356,
+            -3.8469,
+            8.5229
+          ],
+          "clinic_wrong_pct": [
+            0.0132,
+            -0.0181,
+            0.0494
+          ],
+          "accredited_seconds": [
+            1.1985,
+            0.9397,
+            1.4593
+          ],
+          "accredited_meters": [
+            -0.4243,
+            -5.8153,
+            4.7341
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            1.2143,
+            0.7706,
+            1.6469
+          ],
+          "any_wrong_pct": [
+            0.0132,
+            -0.0181,
+            0.0494
+          ],
+          "gap50_pct": [
+            0.2951,
+            0.1482,
+            0.4672
+          ]
+        },
+        "worse": 2079,
+        "better": 1592,
+        "wrong_higher": 3,
+        "wrong_lower": 2
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 13.244805907556406,
+          "clinic_meters": 194.38005881077106,
+          "clinic_wrong_pct": 0.29029652493949004,
+          "accredited_seconds": 13.309687537855186,
+          "accredited_meters": 188.76940821266484,
+          "accredited_wrong_pct": 0.0,
+          "loss": 26.048895623486995,
+          "any_wrong_pct": 0.29029652493949004,
+          "gap50_pct": 99.81028667790893
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0231,
+            -0.0747,
+            0.0
+          ],
+          "clinic_meters": [
+            -0.3341,
+            -1.0778,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0066,
+            -0.0214,
+            0.0
+          ],
+          "accredited_meters": [
+            -0.2634,
+            -0.8497,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.0348,
+            -0.1123,
+            0.0
+          ],
+          "any_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 13.221660882261297,
+          "clinic_meters": 194.0459525713107,
+          "clinic_wrong_pct": 0.269217266929372,
+          "accredited_seconds": 13.30306865084001,
+          "accredited_meters": 188.50600180457042,
+          "accredited_wrong_pct": 0.0,
+          "loss": 26.014096579080025,
+          "any_wrong_pct": 0.269217266929372,
+          "gap50_pct": 99.81028667790893
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 13.334662500396277,
+          "clinic_meters": 196.3512871167933,
+          "clinic_wrong_pct": 0.29029652493949004,
+          "accredited_seconds": 13.443009500262308,
+          "accredited_meters": 191.1465448189181,
+          "accredited_wrong_pct": 0.0,
+          "loss": 26.30543039818634,
+          "any_wrong_pct": 0.29029652493949004,
+          "gap50_pct": 99.81028667790893
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.113,
+            -0.1848,
+            -0.0543
+          ],
+          "clinic_meters": [
+            -2.3053,
+            -4.3285,
+            -0.7534
+          ],
+          "clinic_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.1399,
+            -0.2356,
+            -0.0679
+          ],
+          "accredited_meters": [
+            -2.6405,
+            -4.481,
+            -1.1676
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.2913,
+            -0.4773,
+            -0.1448
+          ],
+          "any_wrong_pct": [
+            -0.0211,
+            -0.068,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 14,
+        "better": 45,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      }
+    }
+  },
+  "far": {
+    "blocks": 935,
+    "tracts": 205,
+    "changed": 0,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 19.584608535657082,
+          "clinic_meters": 271.1521428739376,
+          "clinic_wrong_pct": 0.2529747222605916,
+          "accredited_seconds": 19.49343580259921,
+          "accredited_meters": 296.06101250293636,
+          "accredited_wrong_pct": 0.0,
+          "loss": 38.44612734835727,
+          "any_wrong_pct": 0.2529747222605916,
+          "gap50_pct": 0.0
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -2.5617,
+            -3.4331,
+            -1.7609
+          ],
+          "clinic_meters": [
+            -23.6212,
+            -32.9696,
+            -14.6153
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            -2.4523,
+            -3.2571,
+            -1.7489
+          ],
+          "accredited_meters": [
+            -33.6953,
+            -48.2764,
+            -21.1102
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -4.4175,
+            -5.6995,
+            -3.2259
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            29.7326,
+            25.8163,
+            33.7197
+          ]
+        },
+        "worse": 90,
+        "better": 200,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 17.362306689819956,
+          "clinic_meters": 254.99448466173808,
+          "clinic_wrong_pct": 0.1460228506028376,
+          "accredited_seconds": 17.444339687429313,
+          "accredited_meters": 264.93200203748586,
+          "accredited_wrong_pct": 0.0,
+          "loss": 34.73420607859876,
+          "any_wrong_pct": 0.1460228506028376,
+          "gap50_pct": 85.66844919786097
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.3394,
+            -1.1,
+            0.4391
+          ],
+          "clinic_meters": [
+            -7.4635,
+            -20.5746,
+            5.1672
+          ],
+          "clinic_wrong_pct": [
+            0.107,
+            0.0,
+            0.3445
+          ],
+          "accredited_seconds": [
+            -0.4032,
+            -1.1738,
+            0.3979
+          ],
+          "accredited_meters": [
+            -2.5663,
+            -15.7648,
+            10.5087
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.7056,
+            -2.0926,
+            0.5989
+          ],
+          "any_wrong_pct": [
+            0.107,
+            0.0,
+            0.3445
+          ],
+          "gap50_pct": [
+            -55.9358,
+            -60.8617,
+            -50.636
+          ]
+        },
+        "worse": 373,
+        "better": 455,
+        "wrong_higher": 1,
+        "wrong_lower": 0
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 15.675698165127601,
+          "clinic_meters": 247.35565424196068,
+          "clinic_wrong_pct": 0.1460228506028376,
+          "accredited_seconds": 15.698313171004909,
+          "accredited_meters": 255.28674932639484,
+          "accredited_wrong_pct": 0.0,
+          "loss": 32.441752453678106,
+          "any_wrong_pct": 0.1460228506028376,
+          "gap50_pct": 88.23529411764706
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            1.3473,
+            0.7313,
+            2.0
+          ],
+          "clinic_meters": [
+            0.1753,
+            -13.0239,
+            12.3555
+          ],
+          "clinic_wrong_pct": [
+            0.107,
+            0.0,
+            0.3445
+          ],
+          "accredited_seconds": [
+            1.3429,
+            0.7256,
+            2.0158
+          ],
+          "accredited_meters": [
+            7.079,
+            -7.4652,
+            20.9428
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            1.5869,
+            0.3515,
+            2.7072
+          ],
+          "any_wrong_pct": [
+            0.107,
+            0.0,
+            0.3445
+          ],
+          "gap50_pct": [
+            -58.5027,
+            -63.2412,
+            -53.3569
+          ]
+        },
+        "worse": 376,
+        "better": 224,
+        "wrong_higher": 1,
+        "wrong_lower": 0
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 17.022954695657432,
+          "clinic_meters": 247.5309490412401,
+          "clinic_wrong_pct": 0.2529747222605916,
+          "accredited_seconds": 17.04117179976703,
+          "accredited_meters": 262.36574468643596,
+          "accredited_wrong_pct": 0.0,
+          "loss": 34.02861970530143,
+          "any_wrong_pct": 0.2529747222605916,
+          "gap50_pct": 29.732620320855617
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 17.022954695657432,
+          "clinic_meters": 247.5309490412401,
+          "clinic_wrong_pct": 0.2529747222605916,
+          "accredited_seconds": 17.04117179976703,
+          "accredited_meters": 262.36574468643596,
+          "accredited_wrong_pct": 0.0,
+          "loss": 34.02861970530143,
+          "any_wrong_pct": 0.2529747222605916,
+          "gap50_pct": 29.732620320855617
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 16.696025850471756,
+          "clinic_meters": 246.05930941297106,
+          "clinic_wrong_pct": 0.2529747222605916,
+          "accredited_seconds": 16.702851821513157,
+          "accredited_meters": 258.32586988868326,
+          "accredited_wrong_pct": 0.0,
+          "loss": 33.5122781460476,
+          "any_wrong_pct": 0.2529747222605916,
+          "gap50_pct": 48.1283422459893
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.3269,
+            0.1317,
+            0.6126
+          ],
+          "clinic_meters": [
+            1.4716,
+            -3.9946,
+            5.2017
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.3383,
+            0.1543,
+            0.6212
+          ],
+          "accredited_meters": [
+            4.0399,
+            -0.1669,
+            9.466
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.5163,
+            0.1457,
+            0.9666
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -18.3957,
+            -21.9881,
+            -14.9358
+          ]
+        },
+        "worse": 122,
+        "better": 54,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      }
+    }
+  },
+  "collin": {
+    "blocks": 4214,
+    "tracts": 187,
+    "changed": 1,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 15.391611009215412,
+          "clinic_meters": 226.245432854781,
+          "clinic_wrong_pct": 0.3829373705805871,
+          "accredited_seconds": 15.34963989209862,
+          "accredited_meters": 212.43631162671318,
+          "accredited_wrong_pct": 0.0,
+          "loss": 29.99335026670682,
+          "any_wrong_pct": 0.3829373705805871,
+          "gap50_pct": 89.06027527289986
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.9677,
+            -1.1917,
+            -0.7599
+          ],
+          "clinic_meters": [
+            -9.3008,
+            -13.7964,
+            -4.8138
+          ],
+          "clinic_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.967,
+            -1.1765,
+            -0.7644
+          ],
+          "accredited_meters": [
+            -9.3674,
+            -13.5895,
+            -5.4774
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.5896,
+            -1.9981,
+            -1.1924
+          ],
+          "any_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "gap50_pct": [
+            3.5596,
+            2.871,
+            4.2793
+          ]
+        },
+        "worse": 345,
+        "better": 626,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 15.26613586057862,
+          "clinic_meters": 219.26893134023118,
+          "clinic_wrong_pct": 0.3726209981379688,
+          "accredited_seconds": 15.360456120938359,
+          "accredited_meters": 212.9545706371174,
+          "accredited_wrong_pct": 0.0,
+          "loss": 29.720746056670105,
+          "any_wrong_pct": 0.3726209981379688,
+          "gap50_pct": 96.93877551020408
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.8422,
+            -1.1424,
+            -0.5356
+          ],
+          "clinic_meters": [
+            -2.3243,
+            -8.9038,
+            4.3148
+          ],
+          "clinic_wrong_pct": [
+            -0.0134,
+            -0.1404,
+            0.0914
+          ],
+          "accredited_seconds": [
+            -0.9778,
+            -1.2501,
+            -0.7095
+          ],
+          "accredited_meters": [
+            -9.8857,
+            -18.8485,
+            -2.6261
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.317,
+            -1.9041,
+            -0.7449
+          ],
+          "any_wrong_pct": [
+            -0.0134,
+            -0.1404,
+            0.0914
+          ],
+          "gap50_pct": [
+            -4.3189,
+            -5.6585,
+            -3.1176
+          ]
+        },
+        "worse": 1636,
+        "better": 2219,
+        "wrong_higher": 3,
+        "wrong_lower": 3
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 13.239406253481157,
+          "clinic_meters": 213.68535876336063,
+          "clinic_wrong_pct": 0.3206400728774992,
+          "accredited_seconds": 13.123950638443187,
+          "accredited_meters": 202.2660977445257,
+          "accredited_wrong_pct": 0.0,
+          "loss": 27.046726996225047,
+          "any_wrong_pct": 0.3206400728774992,
+          "gap50_pct": 97.46084480303749
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            1.1845,
+            0.9032,
+            1.4709
+          ],
+          "clinic_meters": [
+            3.2593,
+            -3.6477,
+            10.3523
+          ],
+          "clinic_wrong_pct": [
+            0.0386,
+            -0.013,
+            0.1074
+          ],
+          "accredited_seconds": [
+            1.2587,
+            0.9924,
+            1.5402
+          ],
+          "accredited_meters": [
+            0.8028,
+            -4.1119,
+            5.8816
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            1.357,
+            0.8736,
+            1.8707
+          ],
+          "any_wrong_pct": [
+            0.0386,
+            -0.013,
+            0.1074
+          ],
+          "gap50_pct": [
+            -4.841,
+            -6.2157,
+            -3.6288
+          ]
+        },
+        "worse": 1724,
+        "better": 1354,
+        "wrong_higher": 4,
+        "wrong_lower": 2
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 14.4499668259477,
+          "clinic_meters": 217.3207613898422,
+          "clinic_wrong_pct": 0.3829373705805871,
+          "accredited_seconds": 14.390085631618378,
+          "accredited_meters": 203.3654118273079,
+          "accredited_wrong_pct": 0.0,
+          "loss": 28.442898669354708,
+          "any_wrong_pct": 0.3829373705805871,
+          "gap50_pct": 92.61983863312767
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0261,
+            -0.0834,
+            0.0
+          ],
+          "clinic_meters": [
+            -0.3761,
+            -1.2044,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0075,
+            -0.0239,
+            0.0
+          ],
+          "accredited_meters": [
+            -0.2965,
+            -0.9496,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.0392,
+            -0.1254,
+            0.0
+          ],
+          "any_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 1,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 14.423910822150834,
+          "clinic_meters": 216.94463419477813,
+          "clinic_wrong_pct": 0.35920694817906834,
+          "accredited_seconds": 14.382634278984302,
+          "accredited_meters": 203.06887646897852,
+          "accredited_wrong_pct": 0.0,
+          "loss": 28.403722906026122,
+          "any_wrong_pct": 0.35920694817906834,
+          "gap50_pct": 92.61983863312767
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 14.49328428081931,
+          "clinic_meters": 219.08173003647693,
+          "clinic_wrong_pct": 0.3829373705805871,
+          "accredited_seconds": 14.470869805455257,
+          "accredited_meters": 205.42864864525038,
+          "accredited_wrong_pct": 0.0,
+          "loss": 28.632422999194862,
+          "any_wrong_pct": 0.3829373705805871,
+          "gap50_pct": 94.09112482202183
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0694,
+            -0.1586,
+            0.0181
+          ],
+          "clinic_meters": [
+            -2.1371,
+            -4.4704,
+            -0.388
+          ],
+          "clinic_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0882,
+            -0.2025,
+            0.007
+          ],
+          "accredited_meters": [
+            -2.3598,
+            -4.2392,
+            -0.7981
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.2287,
+            -0.4408,
+            -0.0548
+          ],
+          "any_wrong_pct": [
+            -0.0237,
+            -0.076,
+            0.0
+          ],
+          "gap50_pct": [
+            -1.4713,
+            -2.0324,
+            -0.9579
+          ]
+        },
+        "worse": 49,
+        "better": 62,
+        "wrong_higher": 0,
+        "wrong_lower": 1
+      }
+    }
+  },
+  "kalamazoo": {
+    "blocks": 1109,
+    "tracts": 42,
+    "changed": 0,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 12.67703759851057,
+          "clinic_meters": 150.04959428484216,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 13.164687797577011,
+          "accredited_meters": 198.51893915779212,
+          "accredited_wrong_pct": 0.0,
+          "loss": 24.53981381279827,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 69.43192064923355
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -1.2728,
+            -1.9106,
+            -0.8033
+          ],
+          "clinic_meters": [
+            -10.5878,
+            -15.8136,
+            -6.5523
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            -1.24,
+            -1.856,
+            -0.7832
+          ],
+          "accredited_meters": [
+            -17.5229,
+            -32.6894,
+            -7.2655
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -2.1934,
+            -3.2674,
+            -1.4074
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            7.394,
+            5.2877,
+            10.2124
+          ]
+        },
+        "worse": 42,
+        "better": 127,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 11.446508508029435,
+          "clinic_meters": 141.62162468105856,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 11.884643249248134,
+          "accredited_meters": 184.3271999356759,
+          "accredited_wrong_pct": 0.0,
+          "loss": 22.530536699196595,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 98.82777276825969
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.0423,
+            -0.4761,
+            0.3863
+          ],
+          "clinic_meters": [
+            -2.1598,
+            -8.7219,
+            3.8008
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.04,
+            -0.4768,
+            0.6091
+          ],
+          "accredited_meters": [
+            -3.3312,
+            -15.0637,
+            6.6773
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.1842,
+            -0.8714,
+            0.4684
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -22.0018,
+            -25.8003,
+            -18.4864
+          ]
+        },
+        "worse": 496,
+        "better": 542,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 10.445304328756103,
+          "clinic_meters": 136.09637610615349,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 10.812544617282827,
+          "accredited_meters": 174.7096152840704,
+          "accredited_wrong_pct": 0.0,
+          "loss": 20.989124186026928,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 98.73760144274121
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.9589,
+            0.5316,
+            1.3954
+          ],
+          "clinic_meters": [
+            3.3654,
+            -3.4678,
+            9.0836
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            1.1121,
+            0.6483,
+            1.6491
+          ],
+          "accredited_meters": [
+            6.2864,
+            -5.7075,
+            16.511
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            1.3573,
+            0.7367,
+            1.9797
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -21.9116,
+            -25.6163,
+            -18.4595
+          ]
+        },
+        "worse": 565,
+        "better": 351,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 11.404225839269953,
+          "clinic_meters": 139.46181113956422,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 11.92466839957983,
+          "accredited_meters": 180.99603165116199,
+          "accredited_wrong_pct": 0.0,
+          "loss": 22.346375212449097,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 76.82596934174933
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 11.404225839269953,
+          "clinic_meters": 139.46181113956422,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 11.92466839957983,
+          "accredited_meters": 180.99603165116199,
+          "accredited_wrong_pct": 0.0,
+          "loss": 22.346375212449097,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 76.82596934174933
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 11.37093382973208,
+          "clinic_meters": 140.56806139508583,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 11.925338743593457,
+          "accredited_meters": 180.52479860545523,
+          "accredited_wrong_pct": 0.0,
+          "loss": 22.35123162001414,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 84.03967538322813
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0333,
+            -0.0525,
+            0.0992
+          ],
+          "clinic_meters": [
+            -1.1063,
+            -5.6506,
+            1.4786
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.0007,
+            -0.0831,
+            0.0779
+          ],
+          "accredited_meters": [
+            0.4712,
+            -4.0976,
+            5.581
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -0.0049,
+            -0.2569,
+            0.2479
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -7.2137,
+            -9.514,
+            -5.1948
+          ]
+        },
+        "worse": 62,
+        "better": 28,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      }
+    }
+  },
+  "ottawa": {
+    "blocks": 356,
+    "tracts": 38,
+    "changed": 0,
+    "methods": {
+      "census": {
+        "means": {
+          "clinic_seconds": 17.080915733397728,
+          "clinic_meters": 244.72066016758728,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 17.080915733397728,
+          "accredited_meters": 244.72066016758728,
+          "accredited_wrong_pct": 0.0,
+          "loss": 33.395626411236876,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 62.07865168539326
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -2.445,
+            -4.3214,
+            -1.2194
+          ],
+          "clinic_meters": [
+            -11.2162,
+            -21.9622,
+            -2.4349
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            -2.445,
+            -4.3214,
+            -1.2194
+          ],
+          "accredited_meters": [
+            -11.2162,
+            -21.9622,
+            -2.4349
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -3.1928,
+            -5.4919,
+            -1.5571
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            10.3933,
+            6.7934,
+            13.6256
+          ]
+        },
+        "worse": 17,
+        "better": 51,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "geographic": {
+        "means": {
+          "clinic_seconds": 14.768114763091424,
+          "clinic_meters": 254.2901117810365,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 14.768114763091424,
+          "accredited_meters": 254.2901117810365,
+          "accredited_wrong_pct": 0.0,
+          "loss": 31.72078888182719,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 95.2247191011236
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            -0.1322,
+            -1.0121,
+            0.7547
+          ],
+          "clinic_meters": [
+            -20.7856,
+            -42.8857,
+            -8.3733
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            -0.1322,
+            -1.0121,
+            0.7547
+          ],
+          "accredited_meters": [
+            -20.7856,
+            -42.8857,
+            -8.3733
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            -1.5179,
+            -3.4004,
+            -0.3542
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -22.7528,
+            -28.3855,
+            -16.756
+          ]
+        },
+        "worse": 157,
+        "better": 174,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "medoid": {
+        "means": {
+          "clinic_seconds": 13.50159120889952,
+          "clinic_meters": 249.65226620596857,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 13.50159120889952,
+          "accredited_meters": 249.65226620596857,
+          "accredited_wrong_pct": 0.0,
+          "loss": 30.14507562263076,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 96.62921348314607
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            1.1343,
+            0.1803,
+            1.9876
+          ],
+          "clinic_meters": [
+            -16.1478,
+            -53.3115,
+            2.7723
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            1.1343,
+            0.1803,
+            1.9876
+          ],
+          "accredited_meters": [
+            -16.1478,
+            -53.3115,
+            2.7723
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0578,
+            -3.066,
+            1.7917
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -24.1573,
+            -29.6138,
+            -17.7081
+          ]
+        },
+        "worse": 166,
+        "better": 111,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "learned": {
+        "means": {
+          "clinic_seconds": 14.635885408969939,
+          "clinic_meters": 233.50449241934174,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 14.635885408969939,
+          "accredited_meters": 233.50449241934174,
+          "accredited_wrong_pct": 0.0,
+          "loss": 30.20285157025939,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 72.47191011235955
+        },
+        "far_vote_minus_learned": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "vote": {
+        "means": {
+          "clinic_seconds": 14.635885408969939,
+          "clinic_meters": 233.50449241934174,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 14.635885408969939,
+          "accredited_meters": 233.50449241934174,
+          "accredited_wrong_pct": 0.0,
+          "loss": 30.20285157025939,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 72.47191011235955
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_meters": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "worse": 0,
+        "better": 0,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      },
+      "rescue": {
+        "means": {
+          "clinic_seconds": 14.56561094248761,
+          "clinic_meters": 231.6167694447508,
+          "clinic_wrong_pct": 0.0,
+          "accredited_seconds": 14.56561094248761,
+          "accredited_meters": 231.6167694447508,
+          "accredited_wrong_pct": 0.0,
+          "loss": 30.006728905470993,
+          "any_wrong_pct": 0.0,
+          "gap50_pct": 80.89887640449439
+        },
+        "far_vote_minus_learned": {},
+        "vote_minus": {
+          "clinic_seconds": [
+            0.0703,
+            -0.1498,
+            0.2282
+          ],
+          "clinic_meters": [
+            1.8877,
+            -0.8317,
+            3.9321
+          ],
+          "clinic_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "accredited_seconds": [
+            0.0703,
+            -0.1498,
+            0.2282
+          ],
+          "accredited_meters": [
+            1.8877,
+            -0.8317,
+            3.9321
+          ],
+          "accredited_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "loss": [
+            0.1961,
+            -0.2004,
+            0.4842
+          ],
+          "any_wrong_pct": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gap50_pct": [
+            -8.427,
+            -11.754,
+            -4.1138
+          ]
+        },
+        "worse": 25,
+        "better": 9,
+        "wrong_higher": 0,
+        "wrong_lower": 0
+      }
+    }
+  }
+}

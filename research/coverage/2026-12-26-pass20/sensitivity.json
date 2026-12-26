@@ -1,0 +1,930 @@
+{
+ "transfer": {
+  "medoid": {
+   "blocks": 1115,
+   "means": {
+    "base_seconds": 99.1067264573991,
+    "wide_seconds": 124.72645739910314,
+    "envelope_seconds": 117.0542600896861,
+    "centered_seconds": 117.0542600896861,
+    "base_meters": 4500.444843049328,
+    "wide_meters": 5670.251121076233,
+    "envelope_meters": 6021.4286995515695,
+    "centered_meters": 6021.4286995515695,
+    "base": 82.152466367713,
+    "wide": 85.2914798206278,
+    "envelope": 97.21973094170404,
+    "centered": 90.67264573991031
+   },
+   "versus_centered": [
+    6.5471,
+    4.4737,
+    8.8183
+   ],
+   "versus_wide": [
+    11.9283,
+    9.0452,
+    14.7931
+   ],
+   "gain": 74,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "dallas": 81.83738120380148,
+     "denton": 83.92857142857143
+    },
+    "wide": {
+     "dallas": 84.68848996832101,
+     "denton": 88.69047619047619
+    },
+    "centered": {
+     "dallas": 90.70749736008447,
+     "denton": 90.47619047619048
+    },
+    "envelope": {
+     "dallas": 97.2544878563886,
+     "denton": 97.02380952380952
+    }
+   }
+  },
+  "joint": {
+   "blocks": 1115,
+   "means": {
+    "base_seconds": 99.1067264573991,
+    "wide_seconds": 124.72645739910314,
+    "envelope_seconds": 117.15336322869955,
+    "centered_seconds": 117.15336322869955,
+    "base_meters": 4360.468161434977,
+    "wide_meters": 5493.915695067265,
+    "envelope_meters": 5876.575784753363,
+    "centered_meters": 5876.575784753363,
+    "base": 80.62780269058295,
+    "wide": 84.39461883408072,
+    "envelope": 96.14349775784753,
+    "centered": 89.5067264573991
+   },
+   "versus_centered": [
+    6.6368,
+    4.4708,
+    8.9404
+   ],
+   "versus_wide": [
+    11.7489,
+    8.6442,
+    14.9031
+   ],
+   "gain": 78,
+   "loss": 4,
+   "by_county": {
+    "base": {
+     "dallas": 80.04223864836325,
+     "denton": 83.92857142857143
+    },
+    "wide": {
+     "dallas": 83.52692713833157,
+     "denton": 89.28571428571429
+    },
+    "centered": {
+     "dallas": 89.33474128827878,
+     "denton": 90.47619047619048
+    },
+    "envelope": {
+     "dallas": 96.09292502639916,
+     "denton": 96.42857142857143
+    }
+   }
+  },
+  "census": {
+   "blocks": 1115,
+   "means": {
+    "base_seconds": 134.6744394618834,
+    "wide_seconds": 169.40089686098653,
+    "envelope_seconds": 152.42780269058295,
+    "centered_seconds": 152.42780269058295,
+    "base_meters": 4360.468161434977,
+    "wide_meters": 5493.915695067265,
+    "envelope_meters": 5885.339910313902,
+    "centered_meters": 5885.339910313902,
+    "base": 81.43497757847534,
+    "wide": 84.03587443946188,
+    "envelope": 97.66816143497758,
+    "centered": 90.31390134529148
+   },
+   "versus_centered": [
+    7.3543,
+    5.0788,
+    9.7448
+   ],
+   "versus_wide": [
+    13.6323,
+    10.4593,
+    16.7748
+   ],
+   "gain": 83,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "dallas": 80.46462513199577,
+     "denton": 86.9047619047619
+    },
+    "wide": {
+     "dallas": 83.10454065469905,
+     "denton": 89.28571428571429
+    },
+    "centered": {
+     "dallas": 89.96832101372756,
+     "denton": 92.26190476190476
+    },
+    "envelope": {
+     "dallas": 97.36008447729672,
+     "denton": 99.4047619047619
+    }
+   }
+  },
+  "learned": {
+   "blocks": 1115,
+   "means": {
+    "base_seconds": 134.6744394618834,
+    "wide_seconds": 169.40089686098653,
+    "envelope_seconds": 152.5542600896861,
+    "centered_seconds": 152.5542600896861,
+    "base_meters": 4360.468161434977,
+    "wide_meters": 5493.915695067265,
+    "envelope_meters": 5887.174439461884,
+    "centered_meters": 5887.174439461884,
+    "base": 81.43497757847534,
+    "wide": 84.03587443946188,
+    "envelope": 97.66816143497758,
+    "centered": 90.4035874439462
+   },
+   "versus_centered": [
+    7.2646,
+    4.9859,
+    9.6776
+   ],
+   "versus_wide": [
+    13.6323,
+    10.4593,
+    16.7748
+   ],
+   "gain": 82,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "dallas": 80.46462513199577,
+     "denton": 86.9047619047619
+    },
+    "wide": {
+     "dallas": 83.10454065469905,
+     "denton": 89.28571428571429
+    },
+    "centered": {
+     "dallas": 90.07391763463569,
+     "denton": 92.26190476190476
+    },
+    "envelope": {
+     "dallas": 97.36008447729672,
+     "denton": 99.4047619047619
+    }
+   }
+  },
+  "geographic": {
+   "blocks": 1115,
+   "means": {
+    "base_seconds": 106.85739910313902,
+    "wide_seconds": 134.3964125560538,
+    "envelope_seconds": 125.02780269058296,
+    "centered_seconds": 125.02780269058296,
+    "base_meters": 4531.8798206278025,
+    "wide_meters": 5709.8905829596415,
+    "envelope_meters": 6054.104932735426,
+    "centered_meters": 6054.104932735426,
+    "base": 80.80717488789237,
+    "wide": 85.02242152466367,
+    "envelope": 96.59192825112108,
+    "centered": 90.22421524663677
+   },
+   "versus_centered": [
+    6.3677,
+    4.1836,
+    8.7454
+   ],
+   "versus_wide": [
+    11.5695,
+    8.4181,
+    14.6068
+   ],
+   "gain": 73,
+   "loss": 2,
+   "by_county": {
+    "base": {
+     "dallas": 80.14783526927138,
+     "denton": 84.52380952380952
+    },
+    "wide": {
+     "dallas": 84.47729672650475,
+     "denton": 88.0952380952381
+    },
+    "centered": {
+     "dallas": 90.17951425554382,
+     "denton": 90.47619047619048
+    },
+    "envelope": {
+     "dallas": 96.40971488912355,
+     "denton": 97.61904761904762
+    }
+   }
+  }
+ },
+ "development": {
+  "medoid": {
+   "blocks": 99,
+   "means": {
+    "base_seconds": 102.16161616161617,
+    "wide_seconds": 128.54545454545453,
+    "envelope_seconds": 122.81818181818181,
+    "centered_seconds": 122.81818181818181,
+    "base_meters": 4640.666666666667,
+    "wide_meters": 5846.989898989899,
+    "envelope_meters": 6772.89898989899,
+    "centered_meters": 6772.89898989899,
+    "base": 72.72727272727273,
+    "wide": 78.78787878787878,
+    "envelope": 94.94949494949495,
+    "centered": 83.83838383838383
+   },
+   "versus_centered": [
+    11.1111,
+    4.878,
+    18.8679
+   ],
+   "versus_wide": [
+    16.1616,
+    7.2289,
+    27.2749
+   ],
+   "gain": 11,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "collin": 72.72727272727273
+    },
+    "wide": {
+     "collin": 78.78787878787878
+    },
+    "centered": {
+     "collin": 83.83838383838383
+    },
+    "envelope": {
+     "collin": 94.94949494949495
+    }
+   }
+  },
+  "joint": {
+   "blocks": 99,
+   "means": {
+    "base_seconds": 102.16161616161617,
+    "wide_seconds": 128.54545454545453,
+    "envelope_seconds": 122.15151515151516,
+    "centered_seconds": 122.15151515151516,
+    "base_meters": 4496.30303030303,
+    "wide_meters": 5665.131313131313,
+    "envelope_meters": 6625.939393939394,
+    "centered_meters": 6625.939393939394,
+    "base": 70.70707070707071,
+    "wide": 78.78787878787878,
+    "envelope": 92.92929292929293,
+    "centered": 80.8080808080808
+   },
+   "versus_centered": [
+    12.1212,
+    6.3156,
+    19.2771
+   ],
+   "versus_wide": [
+    14.1414,
+    5.6073,
+    23.4568
+   ],
+   "gain": 12,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "collin": 70.70707070707071
+    },
+    "wide": {
+     "collin": 78.78787878787878
+    },
+    "centered": {
+     "collin": 80.8080808080808
+    },
+    "envelope": {
+     "collin": 92.92929292929293
+    }
+   }
+  },
+  "census": {
+   "blocks": 99,
+   "means": {
+    "base_seconds": 138.78787878787878,
+    "wide_seconds": 174.64646464646464,
+    "envelope_seconds": 159.45454545454547,
+    "centered_seconds": 159.45454545454547,
+    "base_meters": 4496.30303030303,
+    "wide_meters": 5665.131313131313,
+    "envelope_meters": 6633.707070707071,
+    "centered_meters": 6633.707070707071,
+    "base": 74.74747474747475,
+    "wide": 80.8080808080808,
+    "envelope": 95.95959595959596,
+    "centered": 84.84848484848484
+   },
+   "versus_centered": [
+    11.1111,
+    5.7471,
+    17.8571
+   ],
+   "versus_wide": [
+    15.1515,
+    8.9427,
+    22.6667
+   ],
+   "gain": 11,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "collin": 74.74747474747475
+    },
+    "wide": {
+     "collin": 80.8080808080808
+    },
+    "centered": {
+     "collin": 84.84848484848484
+    },
+    "envelope": {
+     "collin": 95.95959595959596
+    }
+   }
+  },
+  "learned": {
+   "blocks": 99,
+   "means": {
+    "base_seconds": 138.78787878787878,
+    "wide_seconds": 174.64646464646464,
+    "envelope_seconds": 159.12121212121212,
+    "centered_seconds": 159.12121212121212,
+    "base_meters": 4496.30303030303,
+    "wide_meters": 5665.131313131313,
+    "envelope_meters": 6631.868686868687,
+    "centered_meters": 6631.868686868687,
+    "base": 74.74747474747475,
+    "wide": 80.8080808080808,
+    "envelope": 95.95959595959596,
+    "centered": 84.84848484848484
+   },
+   "versus_centered": [
+    11.1111,
+    5.7471,
+    17.8571
+   ],
+   "versus_wide": [
+    15.1515,
+    8.9427,
+    22.6667
+   ],
+   "gain": 11,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "collin": 74.74747474747475
+    },
+    "wide": {
+     "collin": 80.8080808080808
+    },
+    "centered": {
+     "collin": 84.84848484848484
+    },
+    "envelope": {
+     "collin": 95.95959595959596
+    }
+   }
+  },
+  "geographic": {
+   "blocks": 99,
+   "means": {
+    "base_seconds": 110.14141414141415,
+    "wide_seconds": 138.62626262626262,
+    "envelope_seconds": 130.8989898989899,
+    "centered_seconds": 130.8989898989899,
+    "base_meters": 4673.111111111111,
+    "wide_meters": 5887.858585858586,
+    "envelope_meters": 6790.404040404041,
+    "centered_meters": 6790.404040404041,
+    "base": 68.68686868686869,
+    "wide": 78.78787878787878,
+    "envelope": 89.8989898989899,
+    "centered": 79.79797979797979
+   },
+   "versus_centered": [
+    10.101,
+    4.7619,
+    16.4392
+   ],
+   "versus_wide": [
+    11.1111,
+    4.6154,
+    19.7805
+   ],
+   "gain": 10,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "collin": 68.68686868686869
+    },
+    "wide": {
+     "collin": 78.78787878787878
+    },
+    "centered": {
+     "collin": 79.79797979797979
+    },
+    "envelope": {
+     "collin": 89.8989898989899
+    }
+   }
+  }
+ },
+ "first": {
+  "medoid": {
+   "blocks": 1698,
+   "means": {
+    "base_seconds": 107.87279151943463,
+    "wide_seconds": 135.75736160188458,
+    "envelope_seconds": 125.11454652532392,
+    "centered_seconds": 125.11454652532392,
+    "base_meters": 4903.083627797409,
+    "wide_meters": 6177.5912838633685,
+    "envelope_meters": 5848.16578327444,
+    "centered_meters": 5848.16578327444,
+    "base": 83.80447585394582,
+    "wide": 90.10600706713781,
+    "envelope": 94.40518256772674,
+    "centered": 92.34393404004712
+   },
+   "versus_centered": [
+    2.0612,
+    1.284,
+    2.9394
+   ],
+   "versus_wide": [
+    4.2992,
+    2.0725,
+    6.6629
+   ],
+   "gain": 35,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "cook_il": 81.203007518797,
+     "harris": 93.20652173913044
+    },
+    "wide": {
+     "cook_il": 88.796992481203,
+     "harris": 94.83695652173913
+    },
+    "centered": {
+     "cook_il": 91.12781954887218,
+     "harris": 96.73913043478261
+    },
+    "envelope": {
+     "cook_il": 93.15789473684211,
+     "harris": 98.91304347826087
+    }
+   }
+  },
+  "joint": {
+   "blocks": 1698,
+   "means": {
+    "base_seconds": 107.87279151943463,
+    "wide_seconds": 135.75736160188458,
+    "envelope_seconds": 124.81772673733805,
+    "centered_seconds": 124.81772673733805,
+    "base_meters": 4750.571260306243,
+    "wide_meters": 5985.441696113075,
+    "envelope_meters": 5691.082744405183,
+    "centered_meters": 5691.082744405183,
+    "base": 82.97997644287398,
+    "wide": 89.75265017667844,
+    "envelope": 93.99293286219081,
+    "centered": 91.93168433451119
+   },
+   "versus_centered": [
+    2.0612,
+    1.2069,
+    3.0618
+   ],
+   "versus_wide": [
+    4.2403,
+    1.9376,
+    6.6747
+   ],
+   "gain": 36,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "cook_il": 80.52631578947368,
+     "harris": 91.84782608695652
+    },
+    "wide": {
+     "cook_il": 88.34586466165413,
+     "harris": 94.83695652173913
+    },
+    "centered": {
+     "cook_il": 90.75187969924812,
+     "harris": 96.19565217391305
+    },
+    "envelope": {
+     "cook_il": 92.78195488721805,
+     "harris": 98.3695652173913
+    }
+   }
+  },
+  "census": {
+   "blocks": 1698,
+   "means": {
+    "base_seconds": 146.64428739693759,
+    "wide_seconds": 184.49587750294464,
+    "envelope_seconds": 163.25618374558303,
+    "centered_seconds": 163.25618374558303,
+    "base_meters": 4750.571260306243,
+    "wide_meters": 5985.441696113075,
+    "envelope_meters": 5690.826855123675,
+    "centered_meters": 5690.826855123675,
+    "base": 86.10129564193169,
+    "wide": 90.93050647820967,
+    "envelope": 97.05535924617196,
+    "centered": 94.7585394581861
+   },
+   "versus_centered": [
+    2.2968,
+    1.3566,
+    3.3741
+   ],
+   "versus_wide": [
+    6.1249,
+    4.0118,
+    8.368
+   ],
+   "gain": 40,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "cook_il": 84.13533834586467,
+     "harris": 93.20652173913044
+    },
+    "wide": {
+     "cook_il": 89.77443609022556,
+     "harris": 95.1086956521739
+    },
+    "centered": {
+     "cook_il": 94.13533834586467,
+     "harris": 97.01086956521739
+    },
+    "envelope": {
+     "cook_il": 96.46616541353383,
+     "harris": 99.18478260869566
+    }
+   }
+  },
+  "learned": {
+   "blocks": 1698,
+   "means": {
+    "base_seconds": 146.64428739693759,
+    "wide_seconds": 184.49587750294464,
+    "envelope_seconds": 163.3934040047114,
+    "centered_seconds": 163.3934040047114,
+    "base_meters": 4750.571260306243,
+    "wide_meters": 5985.441696113075,
+    "envelope_meters": 5692.188457008245,
+    "centered_meters": 5692.188457008245,
+    "base": 86.10129564193169,
+    "wide": 90.8716136631331,
+    "envelope": 97.05535924617196,
+    "centered": 94.7585394581861
+   },
+   "versus_centered": [
+    2.2968,
+    1.3566,
+    3.3741
+   ],
+   "versus_wide": [
+    6.1837,
+    4.054,
+    8.4276
+   ],
+   "gain": 40,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "cook_il": 84.13533834586467,
+     "harris": 93.20652173913044
+    },
+    "wide": {
+     "cook_il": 89.69924812030075,
+     "harris": 95.1086956521739
+    },
+    "centered": {
+     "cook_il": 94.13533834586467,
+     "harris": 97.01086956521739
+    },
+    "envelope": {
+     "cook_il": 96.46616541353383,
+     "harris": 99.18478260869566
+    }
+   }
+  },
+  "geographic": {
+   "blocks": 1698,
+   "means": {
+    "base_seconds": 116.33804475853945,
+    "wide_seconds": 146.33804475853947,
+    "envelope_seconds": 133.8303886925795,
+    "centered_seconds": 133.8303886925795,
+    "base_meters": 4937.352179034157,
+    "wide_meters": 6220.775029446408,
+    "envelope_meters": 5883.752650176679,
+    "centered_meters": 5883.752650176679,
+    "base": 84.33451118963487,
+    "wide": 90.51825677267374,
+    "envelope": 95.17078916372202,
+    "centered": 93.05064782096584
+   },
+   "versus_centered": [
+    2.1201,
+    1.3376,
+    2.9872
+   ],
+   "versus_wide": [
+    4.6525,
+    2.5305,
+    6.9422
+   ],
+   "gain": 36,
+   "loss": 0,
+   "by_county": {
+    "base": {
+     "cook_il": 81.80451127819549,
+     "harris": 93.47826086956522
+    },
+    "wide": {
+     "cook_il": 89.32330827067669,
+     "harris": 94.83695652173913
+    },
+    "centered": {
+     "cook_il": 92.03007518796993,
+     "harris": 96.73913043478261
+    },
+    "envelope": {
+     "cook_il": 94.06015037593986,
+     "harris": 99.18478260869566
+    }
+   }
+  }
+ },
+ "second": {
+  "medoid": {
+   "blocks": 272,
+   "means": {
+    "base_seconds": 131.35294117647058,
+    "wide_seconds": 165.39705882352942,
+    "envelope_seconds": 156.67830882352942,
+    "centered_seconds": 156.67830882352942,
+    "base_meters": 5978.933823529412,
+    "wide_meters": 7533.183823529412,
+    "envelope_meters": 6787.00919117647,
+    "centered_meters": 6787.00919117647,
+    "base": 87.5,
+    "wide": 93.01470588235294,
+    "envelope": 93.01470588235294,
+    "centered": 91.54411764705883
+   },
+   "versus_centered": [
+    1.4706,
+    -0.75,
+    5.1503
+   ],
+   "versus_wide": [
+    0.0,
+    -3.9711,
+    4.6596
+   ],
+   "gain": 6,
+   "loss": 2,
+   "by_county": {
+    "base": {
+     "ingham": 89.05472636815921,
+     "lake_il": 83.09859154929578
+    },
+    "wide": {
+     "ingham": 94.02985074626865,
+     "lake_il": 90.14084507042253
+    },
+    "centered": {
+     "ingham": 93.03482587064677,
+     "lake_il": 87.32394366197182
+    },
+    "envelope": {
+     "ingham": 94.5273631840796,
+     "lake_il": 88.73239436619718
+    }
+   }
+  },
+  "joint": {
+   "blocks": 272,
+   "means": {
+    "base_seconds": 131.35294117647058,
+    "wide_seconds": 165.39705882352942,
+    "envelope_seconds": 156.22610294117646,
+    "centered_seconds": 156.22610294117646,
+    "base_meters": 5792.955882352941,
+    "wide_meters": 7298.860294117647,
+    "envelope_meters": 6590.420955882353,
+    "centered_meters": 6590.420955882353,
+    "base": 87.13235294117646,
+    "wide": 91.91176470588235,
+    "envelope": 92.6470588235294,
+    "centered": 91.54411764705883
+   },
+   "versus_centered": [
+    1.1029,
+    -0.7519,
+    3.9216
+   ],
+   "versus_wide": [
+    0.7353,
+    -2.2124,
+    4.3017
+   ],
+   "gain": 5,
+   "loss": 2,
+   "by_county": {
+    "base": {
+     "ingham": 88.55721393034825,
+     "lake_il": 83.09859154929578
+    },
+    "wide": {
+     "ingham": 93.53233830845771,
+     "lake_il": 87.32394366197182
+    },
+    "centered": {
+     "ingham": 93.03482587064677,
+     "lake_il": 87.32394366197182
+    },
+    "envelope": {
+     "ingham": 94.02985074626865,
+     "lake_il": 88.73239436619718
+    }
+   }
+  },
+  "census": {
+   "blocks": 272,
+   "means": {
+    "base_seconds": 178.63970588235293,
+    "wide_seconds": 224.8014705882353,
+    "envelope_seconds": 203.85294117647058,
+    "centered_seconds": 203.85294117647058,
+    "base_meters": 5792.955882352941,
+    "wide_meters": 7298.860294117647,
+    "envelope_meters": 6600.323529411765,
+    "centered_meters": 6600.323529411765,
+    "base": 88.6029411764706,
+    "wide": 92.27941176470588,
+    "envelope": 93.75,
+    "centered": 92.27941176470588
+   },
+   "versus_centered": [
+    1.4706,
+    0.0,
+    4.1475
+   ],
+   "versus_wide": [
+    1.4706,
+    -1.1365,
+    5.021
+   ],
+   "gain": 5,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "ingham": 89.05472636815921,
+     "lake_il": 87.32394366197182
+    },
+    "wide": {
+     "ingham": 94.02985074626865,
+     "lake_il": 87.32394366197182
+    },
+    "centered": {
+     "ingham": 93.03482587064677,
+     "lake_il": 90.14084507042253
+    },
+    "envelope": {
+     "ingham": 94.5273631840796,
+     "lake_il": 91.54929577464789
+    }
+   }
+  },
+  "learned": {
+   "blocks": 272,
+   "means": {
+    "base_seconds": 178.63970588235293,
+    "wide_seconds": 224.8014705882353,
+    "envelope_seconds": 203.75551470588235,
+    "centered_seconds": 203.75551470588235,
+    "base_meters": 5792.955882352941,
+    "wide_meters": 7298.860294117647,
+    "envelope_meters": 6596.494485294118,
+    "centered_meters": 6596.494485294118,
+    "base": 88.6029411764706,
+    "wide": 92.6470588235294,
+    "envelope": 93.75,
+    "centered": 92.27941176470588
+   },
+   "versus_centered": [
+    1.4706,
+    0.0,
+    4.1475
+   ],
+   "versus_wide": [
+    1.1029,
+    -1.6614,
+    4.6431
+   ],
+   "gain": 5,
+   "loss": 1,
+   "by_county": {
+    "base": {
+     "ingham": 89.05472636815921,
+     "lake_il": 87.32394366197182
+    },
+    "wide": {
+     "ingham": 94.02985074626865,
+     "lake_il": 88.73239436619718
+    },
+    "centered": {
+     "ingham": 93.03482587064677,
+     "lake_il": 90.14084507042253
+    },
+    "envelope": {
+     "ingham": 94.5273631840796,
+     "lake_il": 91.54929577464789
+    }
+   }
+  },
+  "geographic": {
+   "blocks": 272,
+   "means": {
+    "base_seconds": 141.6985294117647,
+    "wide_seconds": 178.2941176470588,
+    "envelope_seconds": 167.38051470588235,
+    "centered_seconds": 167.38051470588235,
+    "base_meters": 6020.720588235294,
+    "wide_meters": 7585.75,
+    "envelope_meters": 6825.961397058823,
+    "centered_meters": 6825.961397058823,
+    "base": 86.02941176470588,
+    "wide": 93.75,
+    "envelope": 92.6470588235294,
+    "centered": 91.17647058823529
+   },
+   "versus_centered": [
+    1.4706,
+    -0.4465,
+    4.3138
+   ],
+   "versus_wide": [
+    -1.1029,
+    -4.7771,
+    3.2847
+   ],
+   "gain": 6,
+   "loss": 2,
+   "by_county": {
+    "base": {
+     "ingham": 88.55721393034825,
+     "lake_il": 78.87323943661971
+    },
+    "wide": {
+     "ingham": 94.5273631840796,
+     "lake_il": 91.54929577464789
+    },
+    "centered": {
+     "ingham": 93.03482587064677,
+     "lake_il": 85.91549295774648
+    },
+    "envelope": {
+     "ingham": 94.02985074626865,
+     "lake_il": 88.73239436619718
+    }
+   }
+  }
+ }
+}
