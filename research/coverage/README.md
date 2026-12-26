@@ -1,8 +1,12 @@
 # HeartAccess coverage research
 
-**December 25, 2026 · Pass 15 complete · Research only**
+**December 25, 2026 · Pass 16 complete · Research only**
 
-[Pass 15 results, replay and next work](2026-12-25-pass15/README.md) supersede the earlier queues. Hold all 40,198 paired Brazoria LOT candidates. The ancillary improvement rule added 10,533 under identical lot restrictions. Preserve 542 unmatched grid cells. The new housing estimators trailed prior models on fresh geography. Keep Census and primary routing unchanged. No active acquisition or published changes.
+[Pass 16 results, replay and next work](2026-12-25-pass16/README.md) supersede the earlier queues. Keep 71,383 incremental Texas pairs quarantined. The Lubbock trial adds 134 cells with parcel routes but replacing existing points would lose 35. Preserve 299 unmatched Cameron grid cells. The new housing rule tied joint and trailed the learned estimator in Lubbock. Retain Census, the primary road matches and all published layers. No active acquisition.
+
+## Pass 15 archive
+
+[Pass 15 results, replay and next work](2026-12-25-pass15/README.md) superseded the earlier queues. Hold all 40,198 paired Brazoria LOT candidates. The ancillary improvement rule added 10,533 under identical lot restrictions. Preserve 542 unmatched grid cells. The new housing estimators trailed prior models on fresh geography. Keep Census and primary routing unchanged. No active acquisition or published changes.
 
 ## Pass 14 archive
 

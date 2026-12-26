@@ -1,0 +1,50 @@
+{
+  "benhill": {
+    "records": 6524,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "cook_ga": {
+    "records": 5362,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "hancock": {
+    "records": 5756,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  },
+  "shelby": {
+    "records": 5595,
+    "status_disagreement": 0,
+    "gap_disagreement": 0,
+    "clinic_disagreement": 0,
+    "clinic_meters_outside_rounding": 0,
+    "clinic_seconds_outside_rounding": 0,
+    "accredited_disagreement": 0,
+    "accredited_meters_outside_rounding": 0,
+    "accredited_seconds_outside_rounding": 0,
+    "extra_outside_rounding": 0
+  }
+}

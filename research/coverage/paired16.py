@@ -1,0 +1,100 @@
+"""One withheld building per block before observing outcomes. No transfer across lots."""
+
+import json
+import sys
+from pathlib import Path
+from unittest.mock import patch
+
+import numpy as np
+import pandas as pd
+from blocks import require
+from cross10 import bands
+from destination04 import eligibility
+from geography import spatial
+from interval05 import medoid
+from lubbock16 import summarize
+from macomb03 import XY
+from model02 import errors
+from paired10 import grid_check, sample, stats
+from validate import DRIVES, MILES
+
+
+def run(folder, work, dest, place):
+    root = folder / "p16" if place == "cameron" else folder / "p16/lub"
+    state, region, fips, parcels = (
+        "TX",
+        "west-south-central",
+        ("48061" if place == "cameron" else "48303"),
+        place,
+    )
+    b = pd.read_parquet(work / f"block/results/{state}.parquet").set_index("block_id")
+    a = pd.read_parquet(root / "ways.parquet")
+    s = pd.read_parquet(
+        root / ("validation.parquet" if place == "lubbock" else "cameron.parquet")
+    )
+    with patch("paired10.total", summarize):
+        z = {"grid": grid_check(a, work, dest, state, region, fips, parcels)}
+    r = sample(a.assign(key=a.key.astype(str)))
+
+    p = s.set_index("key").loc[r.key].reset_index().set_index("block_id")
+    require(r.index.equals(p.index), "Support")
+    t = s[s.block_id.isin(r.index) & ~s.key.isin(r.key)].copy()
+    t["way"] = t.key
+    n = t.groupby("block_id").status
+    f = t[n.transform("max").eq(0) & n.transform("size").ge(3)].copy()
+    for col in DRIVES[:2] + MILES:
+        f[col] = f[col].astype("int64")
+    q = eligibility(f)
+    orig = b.loc[r.index]
+    both = r.status.eq(0) & p.status.eq(0) & orig.route_status.eq("both")
+    separate = (
+        np.linalg.norm(r[XY].to_numpy(dtype=float) - p[XY].to_numpy(), axis=1) > 63
+    )
+    z.update(
+        sample=len(r),
+        reference_pairs=int(r.status.eq(0).sum()),
+        centroid_pairs=int(p.status.eq(0).sum()),
+        base_pairs=int(orig.route_status.eq("both").sum()),
+        base_missing=int(orig.route_status.ne("both").sum()),
+        missing_reference_paired=int(
+            (orig.route_status.ne("both") & r.status.eq(0)).sum()
+        ),
+        missing_both_proxies=int(
+            (orig.route_status.ne("both") & r.status.eq(0) & p.status.eq(0)).sum()
+        ),
+    )
+    idx = q.index.intersection(r.index[both & separate])
+    require(len(idx) > 0, "Empty comparison")
+    strict = idx.intersection(q.index[q.size_ok & q.spread_ok & q.unanimous])
+    test = r.loc[idx].reset_index()
+    for k in ["clinic", "accredited"]:
+        test[k] = test[k + "_seconds"].astype(float) / 60
+        test[k + "_miles"] = test[k + "_meters"].astype(float) / 1609.344
+    test["extra"] = test.accredited - test.clinic
+    methods = dict(
+        census=b.loc[idx],
+        geographic=spatial(f, idx),
+        medoid=medoid(f[f.block_id.isin(idx)]),
+        same_lot=p.loc[idx],
+    )
+    e = {k: errors(m, test) for k, m in methods.items()}
+    pd.concat(e, axis=1).to_parquet(root / "lot_errors.parquet", compression="zstd")
+    z["all"] = stats(e)
+    z["transfer"] = bands(
+        pd.read_parquet(folder / "p9/lot_errors.parquet"),
+        pd.concat(e, axis=1),
+    )
+    for tag, ix in [
+        ("strict", strict),
+        ("near", idx[b.loc[idx].road_gap_m.le(50)]),
+        ("far", idx[b.loc[idx].road_gap_m.gt(50)]),
+    ]:
+        if len(ix):
+            z[tag] = stats({k: m.loc[ix] for k, m in e.items()})
+    (dest / f"{parcels}_withheld.json").write_text(
+        json.dumps(z, indent=2, allow_nan=False) + "\n"
+    )
+
+
+if __name__ == "__main__":
+    run(*map(Path, sys.argv[1:4]), sys.argv[4])

@@ -1,0 +1,52 @@
+{
+  "n": 108608,
+  "invalid": 34,
+  "missing_date": 168,
+  "last": "2026-12-23 17:38:24+00:00",
+  "pin_changes": 0,
+  "class_count": 84357,
+  "repeated": {
+    "PIN": 2,
+    "APN": 46,
+    "LCADID": 320,
+    "GlobalID": 0
+  },
+  "qualified": 83949,
+  "exclusive": 83918,
+  "prior_key_or_lot": 12082,
+  "prior_coordinate": 6,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 55,
+  "failed_block_ok": 794,
+  "unassigned_zcta": 0,
+  "zero_housing": 794,
+  "units": 132209,
+  "paired_units": 127566,
+  "block_zcta_mismatch": 794,
+  "study_prior": 12027,
+  "baseline_replayed": 454927,
+  "records": 71042,
+  "status": {
+    "0": 71023,
+    "12": 10,
+    "2": 9
+  },
+  "types": {
+    "A1 with positive improvement": 71042
+  },
+  "blocks": 3074,
+  "areas": 13,
+  "new_paired_areas": 0,
+  "new_pairs": 0,
+  "near50": 70583,
+  "gap_p50_p95": [
+    21.0,
+    28.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 0,
+    "grid_paired": 0,
+    "unmatched_grid": 0
+  }
+}

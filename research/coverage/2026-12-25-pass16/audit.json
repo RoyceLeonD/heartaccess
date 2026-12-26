@@ -1,0 +1,35 @@
+{
+  "published": 13385,
+  "repeated_release_xy": 42,
+  "replayed": 11923,
+  "old_cells": 252,
+  "added_cells": 134,
+  "union_cells": 386,
+  "overlap_cells": 217,
+  "old_would_lose": 35,
+  "lubbock": {
+    "both": {
+      "rows": 70897,
+      "pairs": 70878,
+      "blocks": 3067
+    },
+    "no_road_300m": {
+      "rows": 145,
+      "pairs": 145,
+      "blocks": 7
+    }
+  },
+  "cameron_new": {
+    "both": {
+      "rows": 349,
+      "pairs": 347,
+      "blocks": 175
+    },
+    "no_road_300m": {
+      "rows": 15,
+      "pairs": 13,
+      "blocks": 12
+    }
+  },
+  "added_pairs": 71383
+}
