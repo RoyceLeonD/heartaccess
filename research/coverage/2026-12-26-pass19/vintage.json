@@ -1,0 +1,98 @@
+{
+  "quarantine": true,
+  "year": 2026,
+  "gis": 76340,
+  "earlier": 77840,
+  "invalid": [
+    67,
+    67
+  ],
+  "pid_repeat": [
+    31651,
+    29811
+  ],
+  "identifier_conflict": [
+    713,
+    972
+  ],
+  "geo_repeat": [
+    31066,
+    28968
+  ],
+  "no_zip": [
+    1461,
+    1613
+  ],
+  "roll": 63870,
+  "roll_repeat": 221,
+  "all_categories_report": 130149,
+  "category_report_A1": 32712,
+  "roll_A1": 32914,
+  "distinct_A1": 32882,
+  "areas_detail": 252777,
+  "orphan_area": 0,
+  "no_roll": 1018,
+  "no_geometry_key": 6333,
+  "new": 411,
+  "gone": 220,
+  "residential": 32117,
+  "exact_area": 24128,
+  "identified": 19523,
+  "stable_geo_situs": 19522,
+  "stable_area": 18866,
+  "certified_value": 111,
+  "prior_cama": 63067,
+  "prior_repeat": 1428,
+  "prior_value_zip": 7723,
+  "both_year_values": 98,
+  "value_screen": 7625,
+  "stable_footprint": 7393,
+  "exclusive": 7393,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 3,
+  "failed_zip_ok": 22,
+  "failed_block_ok": 31,
+  "unassigned_zcta": 0,
+  "zero_housing": 31,
+  "units": 53212,
+  "paired_units": 49239,
+  "postal_mismatch": 100,
+  "baseline_replayed": 454927,
+  "records": 7270,
+  "status": {
+    "0": 7258,
+    "2": 7,
+    "12": 5
+  },
+  "types": {
+    "A1 RES MA": 7270
+  },
+  "blocks": 1570,
+  "areas": 9,
+  "new_paired_areas": 7,
+  "new_pairs": 6205,
+  "near50": 6756,
+  "gap_p50_p95": [
+    30.0,
+    60.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 7,
+    "fewer_pairs": 1,
+    "fewer_cells": 7,
+    "hidden_loss": 6,
+    "missing_any": 7,
+    "hidden_inside": 63,
+    "hidden_outside": 115,
+    "grid_paired": 510,
+    "trial_pairs": 6205,
+    "trial_cells": 269,
+    "shared": 220,
+    "unmatched_grid": 290,
+    "trial_only_cells": 49,
+    "unmatched_inside": 66,
+    "unmatched_outside": 224
+  }
+}

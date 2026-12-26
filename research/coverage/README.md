@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 26, 2026 · Pass 18 complete · Research only**
+**December 26, 2026 · Pass 19 complete · Research only**
+
+[Pass 19 results, replay and next work](2026-12-26-pass19/README.md) supersede earlier queues. Preserve published Census routes, parcel points, road matches and grid. In Lake and Ingham the vote reduced either-destination error from 13.14% to 11.26% but geographic selection reached 10.03%. Gregg's A1 totals differ by 170 IDs. Keep both trials quarantined and preserve 290 unmatched grid cells. No active acquisition or production change.
+
+## Pass 18 archive
 
 [Pass 18 results, replay and next work](2026-12-26-pass18/README.md) supersede earlier queues. Keep the 5,564 corroborated Brazos pairs quarantined. Supplementation would add 197 cells, while substitution would lose 64. Preserve every published point and grid row. The new housing rule trailed the learned estimator on separate Texas lots. Keep Census and the primary road matches. No active acquisition or production change.
 

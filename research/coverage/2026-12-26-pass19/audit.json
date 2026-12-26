@@ -1,0 +1,45 @@
+{
+  "grid": {
+    "areas": 7,
+    "fewer_pairs": 1,
+    "fewer_cells": 7,
+    "hidden_loss": 6,
+    "missing_any": 7,
+    "hidden_inside": 63,
+    "hidden_outside": 115,
+    "grid_paired": 510,
+    "trial_pairs": 6291,
+    "trial_cells": 269,
+    "shared": 220,
+    "unmatched_grid": 290,
+    "trial_only_cells": 49,
+    "unmatched_inside": 66,
+    "unmatched_outside": 224
+  },
+  "groups": {
+    "current": {
+      "both": {
+        "records": 97,
+        "pairs": 97,
+        "blocks": 92
+      },
+      "no_road_300m": {
+        "records": 6,
+        "pairs": 6,
+        "blocks": 5
+      }
+    },
+    "prior": {
+      "both": {
+        "records": 6947,
+        "pairs": 6941,
+        "blocks": 1502
+      },
+      "no_road_300m": {
+        "records": 323,
+        "pairs": 317,
+        "blocks": 68
+      }
+    }
+  }
+}
