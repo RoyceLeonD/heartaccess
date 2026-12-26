@@ -1,0 +1,462 @@
+{
+  "assessor": {
+    "census": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 537.1111111111111,
+        "width_m": 17483.333333333332
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 537.1111111111111,
+        "width_m": 17483.333333333332
+      },
+      "multiplier": 1.0
+    },
+    "geographic": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 425.7037037037037,
+        "width_m": 18170.74074074074
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 425.7037037037037,
+        "width_m": 18170.74074074074
+      },
+      "multiplier": 1.0
+    },
+    "learned": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 537.1111111111111,
+        "width_m": 17483.333333333332
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 537.1111111111111,
+        "width_m": 17483.333333333332
+      },
+      "multiplier": 1.0
+    },
+    "joint": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 394.8888888888889,
+        "width_m": 17483.333333333332
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 394.8888888888889,
+        "width_m": 17483.333333333332
+      },
+      "multiplier": 1.0
+    },
+    "prior": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 394.8888888888889,
+        "width_m": 17483.333333333332
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 394.8888888888889,
+        "width_m": 17483.333333333332
+      },
+      "multiplier": 1.0
+    },
+    "rescue": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 467.85185185185185,
+        "width_m": 17483.333333333332
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "fayette": 100.0,
+          "ford": 100.0,
+          "warren": 100.0,
+          "wayne_il": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 470.0,
+        "width_m": 17551.85185185185
+      },
+      "multiplier": 1.0039199714911164
+    }
+  },
+  "brazos": {
+    "census": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 432.962962962963,
+        "width_m": 14086.074074074075
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 432.962962962963,
+        "width_m": 14086.074074074075
+      },
+      "multiplier": 1.0
+    },
+    "geographic": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 342.962962962963,
+        "width_m": 14639.62962962963
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 342.962962962963,
+        "width_m": 14639.62962962963
+      },
+      "multiplier": 1.0
+    },
+    "learned": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 432.962962962963,
+        "width_m": 14086.074074074075
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 432.962962962963,
+        "width_m": 14086.074074074075
+      },
+      "multiplier": 1.0
+    },
+    "joint": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 318.22222222222223,
+        "width_m": 14086.074074074075
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 318.22222222222223,
+        "width_m": 14086.074074074075
+      },
+      "multiplier": 1.0
+    },
+    "prior": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 318.22222222222223,
+        "width_m": 14086.074074074075
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 318.22222222222223,
+        "width_m": 14086.074074074075
+      },
+      "multiplier": 1.0
+    },
+    "rescue": {
+      "marginal": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 377.037037037037,
+        "width_m": 14086.074074074075
+      },
+      "joint": {
+        "coverage": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "by_county": {
+          "brazos_other": 100.0
+        },
+        "by_gap": {
+          "far": 100.0,
+          "near": 100.0
+        },
+        "width_s": 378.81481481481484,
+        "width_m": 14141.25925925926
+      },
+      "multiplier": 1.0039199714911164
+    }
+  }
+}

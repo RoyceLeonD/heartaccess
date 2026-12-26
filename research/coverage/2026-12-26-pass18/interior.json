@@ -1,0 +1,287 @@
+{
+  "primary_all": {
+    "references": 978,
+    "methods": {
+      "centroid": {
+        "geometry": 978,
+        "paired": 978,
+        "blocks": 141,
+        "tracts": 31,
+        "means": {
+          "clinic_seconds": 0.9591002044989775,
+          "clinic_meters": 14.71165644171779,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.9621676891615542,
+          "accredited_meters": 12.830265848670757,
+          "accredited_wrong": 0.0,
+          "loss": 1.8786980231765509,
+          "within50": 97.13701431492842,
+          "gap_error": 3.8977505112474438,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "block_equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worse": 0
+      },
+      "rectangle": {
+        "geometry": 978,
+        "paired": 978,
+        "blocks": 141,
+        "tracts": 31,
+        "means": {
+          "clinic_seconds": 1.0112474437627812,
+          "clinic_meters": 15.495910020449898,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 1.0245398773006136,
+          "accredited_meters": 13.637014314928425,
+          "accredited_wrong": 0.0,
+          "loss": 1.9889911383776413,
+          "within50": 96.7280163599182,
+          "gap_error": 4.063394683026585,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          0.1103,
+          -0.0345,
+          0.2484
+        ],
+        "block_equal": [
+          0.1264,
+          -0.0486,
+          0.3327
+        ],
+        "improved": 134,
+        "worse": 179
+      },
+      "core": {
+        "geometry": 978,
+        "paired": 978,
+        "blocks": 141,
+        "tracts": 31,
+        "means": {
+          "clinic_seconds": 0.9611451942740287,
+          "clinic_meters": 14.809815950920246,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.9570552147239264,
+          "accredited_meters": 12.941717791411042,
+          "accredited_wrong": 0.0,
+          "loss": 1.8841513292433538,
+          "within50": 97.13701431492842,
+          "gap_error": 3.831288343558282,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          0.0055,
+          -0.0278,
+          0.0771
+        ],
+        "block_equal": [
+          -0.0266,
+          -0.1138,
+          0.0308
+        ],
+        "improved": 77,
+        "worse": 62
+      }
+    }
+  },
+  "secondary_all": {
+    "references": 1894,
+    "methods": {
+      "centroid": {
+        "geometry": 1894,
+        "paired": 1894,
+        "blocks": 153,
+        "tracts": 28,
+        "means": {
+          "clinic_seconds": 0.7734952481520592,
+          "clinic_meters": 9.062302006335797,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.7639915522703273,
+          "accredited_meters": 9.228616684266104,
+          "accredited_wrong": 0.0,
+          "loss": 1.3784406898979233,
+          "within50": 98.1520591341077,
+          "gap_error": 3.4076029567053854,
+          "minute": 0.05279831045406547
+        },
+        "versus_centroid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "block_equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worse": 0
+      },
+      "rectangle": {
+        "geometry": 1894,
+        "paired": 1894,
+        "blocks": 153,
+        "tracts": 28,
+        "means": {
+          "clinic_seconds": 0.8041182682154171,
+          "clinic_meters": 8.930306230200634,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.7967265047518479,
+          "accredited_meters": 9.089229144667371,
+          "accredited_wrong": 0.0,
+          "loss": 1.4010735656458992,
+          "within50": 98.04646251319957,
+          "gap_error": 3.5712777191129885,
+          "minute": 0.05279831045406547
+        },
+        "versus_centroid": [
+          0.0226,
+          -0.1456,
+          0.2366
+        ],
+        "block_equal": [
+          0.1308,
+          0.0268,
+          0.2821
+        ],
+        "improved": 261,
+        "worse": 337
+      },
+      "core": {
+        "geometry": 1894,
+        "paired": 1894,
+        "blocks": 153,
+        "tracts": 28,
+        "means": {
+          "clinic_seconds": 0.7434002111932418,
+          "clinic_meters": 8.665258711721226,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.7307286166842661,
+          "accredited_meters": 8.83843717001056,
+          "accredited_wrong": 0.0,
+          "loss": 1.3205209433298135,
+          "within50": 98.20485744456177,
+          "gap_error": 3.3447729672650475,
+          "minute": 0.05279831045406547
+        },
+        "versus_centroid": [
+          -0.0579,
+          -0.1136,
+          -0.0061
+        ],
+        "block_equal": [
+          -0.0235,
+          -0.0397,
+          -0.0081
+        ],
+        "improved": 172,
+        "worse": 110
+      }
+    }
+  },
+  "secondary_unseen_blocks": {
+    "references": 112,
+    "methods": {
+      "centroid": {
+        "geometry": 112,
+        "paired": 112,
+        "blocks": 31,
+        "tracts": 10,
+        "means": {
+          "clinic_seconds": 0.5089285714285714,
+          "clinic_meters": 6.705357142857143,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.5267857142857143,
+          "accredited_meters": 6.785714285714286,
+          "accredited_wrong": 0.0,
+          "loss": 0.9675595238095236,
+          "within50": 95.53571428571429,
+          "gap_error": 5.008928571428571,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "block_equal": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "worse": 0
+      },
+      "rectangle": {
+        "geometry": 112,
+        "paired": 112,
+        "blocks": 31,
+        "tracts": 10,
+        "means": {
+          "clinic_seconds": 0.5178571428571429,
+          "clinic_meters": 6.732142857142857,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.5,
+          "accredited_meters": 6.794642857142857,
+          "accredited_wrong": 0.0,
+          "loss": 0.9598214285714286,
+          "within50": 96.42857142857143,
+          "gap_error": 5.098214285714286,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          -0.0077,
+          -0.0824,
+          0.0577
+        ],
+        "block_equal": [
+          -0.0048,
+          -0.1034,
+          0.1319
+        ],
+        "improved": 21,
+        "worse": 15
+      },
+      "core": {
+        "geometry": 112,
+        "paired": 112,
+        "blocks": 31,
+        "tracts": 10,
+        "means": {
+          "clinic_seconds": 0.5089285714285714,
+          "clinic_meters": 6.660714285714286,
+          "clinic_wrong": 0.0,
+          "accredited_seconds": 0.5267857142857143,
+          "accredited_meters": 6.758928571428571,
+          "accredited_wrong": 0.0,
+          "loss": 0.9651785714285713,
+          "within50": 96.42857142857143,
+          "gap_error": 4.9375,
+          "minute": 0.0
+        },
+        "versus_centroid": [
+          -0.0024,
+          -0.005,
+          -0.0002
+        ],
+        "block_equal": [
+          -0.0051,
+          -0.0108,
+          -0.0003
+        ],
+        "improved": 12,
+        "worse": 3
+      }
+    }
+  }
+}

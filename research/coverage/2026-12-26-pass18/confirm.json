@@ -1,0 +1,67 @@
+{
+  "august": {
+    "strong": {
+      "pairs": 5604,
+      "cells": 293,
+      "new_cells": 200,
+      "would_lose": 63,
+      "near50": 5362,
+      "overlap_grid": {}
+    },
+    "both_dates": {
+      "pairs": 5564,
+      "cells": 289,
+      "new_cells": 197,
+      "would_lose": 64,
+      "near50": 5325,
+      "overlap_grid": {}
+    },
+    "both_dates_status": {
+      "0": 5564,
+      "2": 2,
+      "12": 1
+    },
+    "records": 12587,
+    "main_area_agrees": 9401,
+    "improvement_agrees": 6966,
+    "both_maps_value": 7121,
+    "earlier_intersection": 0,
+    "strict_rows": 5607,
+    "strict_pairs": 5604,
+    "strict_cells": 293,
+    "strict_near": 5362,
+    "missing_edit": 12409
+  },
+  "april": {
+    "strong": {
+      "pairs": 15689,
+      "cells": 502,
+      "new_cells": 393,
+      "would_lose": 47,
+      "near50": 14723,
+      "overlap_grid": {
+        "77859": 2,
+        "77866": 1
+      }
+    },
+    "both_dates": {
+      "pairs": 0,
+      "cells": 0,
+      "new_cells": 0,
+      "would_lose": 156,
+      "near50": 0,
+      "overlap_grid": {}
+    },
+    "both_dates_status": {},
+    "records": 15695,
+    "main_area_agrees": 15695,
+    "improvement_agrees": 15695,
+    "both_maps_value": 0,
+    "earlier_intersection": 0,
+    "strict_rows": 15695,
+    "strict_pairs": 15689,
+    "strict_cells": 502,
+    "strict_near": 14723,
+    "missing_edit": 15066
+  }
+}

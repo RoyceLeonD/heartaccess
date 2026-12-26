@@ -1,0 +1,96 @@
+{
+  "accepted_width": 132377,
+  "internal_break": 0,
+  "pid_repeat": 0,
+  "distinct": 132377,
+  "entity_records": 670818,
+  "entity_repeat": 0,
+  "county_rows": 132342,
+  "county_keys": 132342,
+  "unmatched_keys": 0,
+  "improvements": 96488,
+  "details": 298479,
+  "orphan_improvements": 273,
+  "orphan_details": 0,
+  "gis": 78017,
+  "invalid": 10,
+  "earlier": 77433,
+  "invalid_earlier": 10,
+  "pid_repeat_gis": [
+    157,
+    162
+  ],
+  "geo_repeat_gis": [
+    65,
+    72
+  ],
+  "disagreement": [
+    162,
+    73
+  ],
+  "gis_without_roll": 598,
+  "roll_without_gis": 54992,
+  "no_situs": 36889,
+  "missing_edit": 71232,
+  "gis_screen": [
+    40160,
+    40049
+  ],
+  "gone": 209,
+  "added": 796,
+  "roll": 39383,
+  "three_ids": 39247,
+  "consistent_year_area": 39204,
+  "consistent_value": 14764,
+  "situs": 14413,
+  "stable": 14364,
+  "exclusive": 14364,
+  "prior_key_or_lot": 1226,
+  "prior_coordinate": 0,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 18,
+  "failed_block_ok": 223,
+  "unassigned_zcta": 0,
+  "zero_housing": 223,
+  "units": 96710,
+  "paired_units": 92512,
+  "postal_mismatch": 778,
+  "study_prior": 981,
+  "baseline_replayed": 454927,
+  "records": 12587,
+  "status": {
+    "0": 12579,
+    "2": 7,
+    "12": 1
+  },
+  "types": {
+    "A1 RES MAIN AREA": 12587
+  },
+  "blocks": 1434,
+  "areas": 9,
+  "new_paired_areas": 1,
+  "new_pairs": 1,
+  "near50": 11824,
+  "gap_p50_p95": [
+    28.0,
+    54.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 1,
+    "fewer_pairs": 1,
+    "fewer_cells": 1,
+    "hidden_loss": 0,
+    "missing_any": 1,
+    "hidden_inside": 0,
+    "hidden_outside": 0,
+    "grid_paired": 40,
+    "trial_pairs": 1,
+    "trial_cells": 1,
+    "shared": 0,
+    "unmatched_grid": 40,
+    "trial_only_cells": 1,
+    "unmatched_inside": 2,
+    "unmatched_outside": 38
+  }
+}

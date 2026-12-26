@@ -1,0 +1,135 @@
+{
+  "published": 4803,
+  "missing_key": 39,
+  "key_conflict": 0,
+  "zcta_conflict": 0,
+  "repeated_release_xy": 2,
+  "replayed": 2872,
+  "old_cells": 156,
+  "added_cells": 312,
+  "union_cells": 468,
+  "overlap_cells": 108,
+  "old_would_lose": 48,
+  "august": {
+    "old_would_lose": 48,
+    "overlap_cells": 108,
+    "added_cells": 312,
+    "union_cells": 468,
+    "pairs": 12579,
+    "grid": {
+      "77859": {
+        "grid_paired": 40,
+        "trial_pairs": 1,
+        "trial_cells": 1,
+        "shared": 0,
+        "unmatched_grid": 40,
+        "trial_only_cells": 1,
+        "unmatched_inside": 2,
+        "unmatched_outside": 38
+      }
+    },
+    "both": {
+      "rows": 12250,
+      "pairs": 12249,
+      "blocks": 1391
+    },
+    "no_path": {
+      "rows": 57,
+      "pairs": 56,
+      "blocks": 2
+    },
+    "no_road_300m": {
+      "rows": 280,
+      "pairs": 274,
+      "blocks": 41
+    }
+  },
+  "april_only": {
+    "old_would_lose": 47,
+    "overlap_cells": 109,
+    "added_cells": 393,
+    "union_cells": 549,
+    "pairs": 15689,
+    "grid": {
+      "77859": {
+        "grid_paired": 40,
+        "trial_pairs": 2,
+        "trial_cells": 2,
+        "shared": 0,
+        "unmatched_grid": 40,
+        "trial_only_cells": 2,
+        "unmatched_inside": 2,
+        "unmatched_outside": 38
+      },
+      "77866": {
+        "grid_paired": 1,
+        "trial_pairs": 1,
+        "trial_cells": 1,
+        "shared": 0,
+        "unmatched_grid": 1,
+        "trial_only_cells": 1,
+        "unmatched_inside": 1,
+        "unmatched_outside": 0
+      }
+    },
+    "both": {
+      "rows": 15113,
+      "pairs": 15113,
+      "blocks": 1463
+    },
+    "no_path": {
+      "rows": 36,
+      "pairs": 36,
+      "blocks": 2
+    },
+    "no_road_300m": {
+      "rows": 546,
+      "pairs": 540,
+      "blocks": 67
+    }
+  },
+  "combined_sensitivity": {
+    "old_would_lose": 39,
+    "overlap_cells": 117,
+    "added_cells": 447,
+    "union_cells": 603,
+    "pairs": 28268,
+    "grid": {
+      "77859": {
+        "grid_paired": 40,
+        "trial_pairs": 3,
+        "trial_cells": 2,
+        "shared": 0,
+        "unmatched_grid": 40,
+        "trial_only_cells": 2,
+        "unmatched_inside": 2,
+        "unmatched_outside": 38
+      },
+      "77866": {
+        "grid_paired": 1,
+        "trial_pairs": 1,
+        "trial_cells": 1,
+        "shared": 0,
+        "unmatched_grid": 1,
+        "trial_only_cells": 1,
+        "unmatched_inside": 1,
+        "unmatched_outside": 0
+      }
+    },
+    "both": {
+      "rows": 27363,
+      "pairs": 27362,
+      "blocks": 1696
+    },
+    "no_path": {
+      "rows": 93,
+      "pairs": 92,
+      "blocks": 2
+    },
+    "no_road_300m": {
+      "rows": 826,
+      "pairs": 814,
+      "blocks": 72
+    }
+  }
+}

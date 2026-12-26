@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 26, 2026 · Pass 17 complete · Research only**
+**December 26, 2026 · Pass 18 complete · Research only**
+
+[Pass 18 results, replay and next work](2026-12-26-pass18/README.md) supersede earlier queues. Keep the 5,564 corroborated Brazos pairs quarantined. Supplementation would add 197 cells, while substitution would lose 64. Preserve every published point and grid row. The new housing rule trailed the learned estimator on separate Texas lots. Keep Census and the primary road matches. No active acquisition or production change.
+
+## Pass 17 archive
 
 [Pass 17 results, replay and next work](2026-12-26-pass17/README.md) supersede earlier queues. Quarantine 71,943 incremental paired routes in Galveston and Bell. Preserve all grid cells and the published Census and road assignments. The new rule regressed against Census on 169 Galveston blocks, including the sensitivity check excluding earlier control overlap. No active acquisition or production change.
 
