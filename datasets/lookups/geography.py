@@ -9,7 +9,7 @@ from itertools import groupby
 import json
 import re
 
-from datasets.lookups.navigation import STYLESHEET, header
+from datasets.lookups.navigation import INLINE, header
 
 ORIGIN = 'https://heartaccess.org'
 STUDY = 'HeartAccess: U.S. driving access to adult congenital heart care'
@@ -60,7 +60,7 @@ def document(meta, path, title, description, body):
 <title>{escape(title)} · Adult congenital heart care · HeartAccess</title>
 <meta name="description" content="{escape(description)}">
 <link rel="canonical" href="{url}">
-<script type="application/ld+json">{structured}</script><style>{CSS}</style>{STYLESHEET}</head>
+<script type="application/ld+json">{structured}</script><style>{CSS}</style>{INLINE}</head>
 <body>{header('states')}
 <main>{body}
 <footer id="citation"><h2>Cite this page</h2><p>{escape(citation)} {url}</p>

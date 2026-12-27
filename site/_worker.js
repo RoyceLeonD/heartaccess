@@ -75,7 +75,8 @@ async function region(request, assets, url) {
     if(typeof html!=='string')return missing()
     return new Response(request.method==='HEAD'?null:html,{headers:{
       'content-type':'text/html; charset=utf-8',
-      'cache-control':'public, max-age=900, stale-while-revalidate=3600',
+      // ZIP profiles are script-free. Avoid edge injection of an analytics script blocked by CSP.
+      'cache-control':'public, no-transform, max-age=900, stale-while-revalidate=3600',
       'x-content-type-options':'nosniff',
       'content-security-policy':"default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
     }})
