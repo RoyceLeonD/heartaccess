@@ -107,4 +107,22 @@ try {
   assert.equal(new Set([...assets].map(path=>path.split('/')[2])).size,1)
   assert.deepEqual(errors,[])
   console.log('PASS real aggregate lookups and available layers')
+  for(const width of [390,1280]){
+    const article=await browser.newPage({viewport:{width,height:860}})
+    article.on('pageerror',e=>errors.push(e.message))
+    await article.goto(new URL('blog/virginia-heart-care.html',base).href)
+    const limits=article.locator('#limits')
+    for(const [value,median] of [['optimistic','89.4 min'],['pessimistic','112.3 min'],['routed','99.3 min']]){
+      await limits.locator('button[value="'+value+'"]').click()
+      assert.ok((await limits.locator('[data-view]:visible').innerText()).includes(median))
+    }
+    const printable=article.locator('#va-travel details')
+    await printable.locator('summary').click()
+    await printable.locator('img').scrollIntoViewIfNeeded()
+    await printable.locator('img').evaluate(img=>img.decode())
+    assert.ok(await article.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+    await article.close()
+    console.log('PASS Virginia article, median bounds and image',width)
+  }
+  assert.deepEqual(errors,[])
 } finally {await browser.close()}

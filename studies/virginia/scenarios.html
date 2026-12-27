@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who lives outside a modeled route? | HeartAccess</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#FCFCF9;color:#132F3E;font:16px/1.48 system-ui,sans-serif}main{max-width:830px;margin:auto;padding:32px 5vw}header{display:flex;justify-content:space-between;border-bottom:1px solid;padding-bottom:15px;font:bold 13px/1.5 system-ui;color:#006B64}small{color:#475F6E}h1{font:normal clamp(30px,4.2vw,45px)/1.13 Georgia,serif;margin:26px 0 0}h2{font-size:18px}a{color:#006B64}section{padding:18px 0;border-top:1px solid #CBD7D9}input,select,button{font:inherit;color:inherit;border:1px solid #798B8E;border-radius:4px;padding:6px;background:white;max-width:100%}label{display:block;font-size:14px;font-weight:bold;margin-bottom:6px}input[type=range]{display:block;width:100%;accent-color:#006B64;padding:0} .controls{display:grid;grid-template-columns:1fr 1fr;gap:14px} .full{grid-column:span 2} .num{font:normal 42px Georgia,serif;color:#AB3B1E} .split{display:flex;justify-content:space-between;gap:12px;align-items:flex-end}.r{text-align:right}.bar{display:flex;height:26px;margin:12px 0 8px;background:#006B64}.missing{background:repeating-linear-gradient(-45deg,#AB3B1E,#AB3B1E 6px,#943519 6px,#943519 10px)}.call{font-size:14px;background:#E6F1EE;padding:14px}code{font-size:14px} button{cursor:pointer} button:hover{background:#E6F1EE}#n{width:100%}#klabel{color:#006B64} #error{color:#AB3B1E}#error:empty{display:none} @media(max-width:540px){.controls{display:block}.controls>div{margin:14px 0}.num{font-size:29px} .split{font-size:14px}}
+</style><main>
+<header><span>HeartAccess</span><span>VIRGINIA &nbsp; / &nbsp; HYPOTHETICAL SCENARIO</span></header>
+<h1>Who lives outside a modeled route?</h1>
+<p>Pick a sample, assume a total number of distinct searchers, and change how often people search in blocks with missing drives. <strong>Every searcher count here is hypothetical.</strong></p>
+<section class="controls">
+<div><label for="g">Sample</label><select id="g"><option value="Rural">Six rural areas</option><option value="Urban">Four urban areas</option></select></div>
+<div><label for="n">Assumed total searchers</label><input type="number" id="n" min="1" max="1000000" step="1" value="1000"></div>
+<div class="full"><label for="k">Searchers per housing unit in missing blocks vs. routed blocks &nbsp; <output id="klabel">1.00×</output></label><input type="range" id="k" min="0" max="3" step=".05" value="1">
+<div class="split"><small>0× &nbsp; None</small><small>1× &nbsp; Equal rates</small><small>3× &nbsp; Triple</small></div>
+</div></section>
+<div id="error" role="alert"></div><section id="answer" aria-live="polite">
+<div class="split"><div>Living in blocks with <b>missing routes</b><div class="num" id="loss"></div></div><div class="r">Living in blocks with <b>both routes</b><div class="num" style="color:#006B64" id="ok"></div></div></div>
+<div class="bar" aria-hidden="true"><div id="fill" class="missing"></div></div>
+<p id="what"></p><div class="call"><strong>Observed housing counts</strong><div id="observed"></div><br><strong>Calculation using those counts and your assumptions</strong><br><code id="formula"></code></div>
+</section><button type="button" id="reset">Reset assumptions</button>
+<h2>Why the result is only a scenario</h2><p>The model uses a single point per Census block with housing. A missing route does not establish that someone cannot use the website or find care. Vacancies, household size and internet use may vary. Searchers are each assigned to one home block over one fixed period. The model has no observations of individual searches. Google Trends supplies indexed interest only.</p>
+<small>HeartAccess 2026.12.23 &nbsp; · &nbsp; Census housing, including vacant units &nbsp; · &nbsp; © OpenStreetMap contributors<br>
+<a href="HeartAccess-Virginia-Research.pdf">Read the brief</a> &nbsp; · &nbsp;
+<a href="data/groups.csv">See sample totals</a> &nbsp; · &nbsp; <a href="https://support.google.com/trends/answer/4365533?hl=en">Reading Google Trends</a></small>
+</main>
+<script>
+const by=id=>document.getElementById(id);
+const groups={Rural:[3664,5495],Urban:[196,67057]};
+const format=n=>n.toLocaleString('en-US');
+function update(){
+ const n=Number(by('n').value), k=Number(by('k').value), [m,r]=groups[by('g').value];
+ by('klabel').textContent=k.toFixed(2)+'×';
+ const valid=Number.isInteger(n)&&n>0&&n<=1000000;
+ by('answer').hidden=!valid;
+ by('error').textContent=valid?'':'Enter a whole number between 1 and 1,000,000.';
+ if(!valid)return;
+ const ratio=m*k/(r+m*k),lost=Math.round(n*ratio);
+ by('loss').textContent=format(lost);by('ok').textContent=format(n-lost);by('fill').style.width=ratio*100+'%';
+ by('what').textContent='Under those assumptions, '+(ratio*100).toFixed(2)+'% of searchers would live in blocks without a modeled drive. The counts are rounded.';
+ by('observed').textContent=format(m)+' units without a route and '+format(r)+' with both routes, out of '+format(m+r)+' units.';
+ by('formula').textContent=format(n)+' × ('+format(m)+' × '+k.toFixed(2)+') ÷ ('+format(r)+' + '+format(m)+' × '+k.toFixed(2)+') ≈ '+format(lost);
+}
+for(const id of ['k','n','g'])by(id).addEventListener('input',update);
+by('reset').addEventListener('click',()=>{by('g').value='Rural';by('n').value=1000;by('k').value=1;update()}); update();
+</script></html>

@@ -13,17 +13,23 @@ TOOLS = (
 )
 
 
-def sitemap(root, name, paths, index=False):
+def sitemap(root, name, paths, index=False, article=None):
     doc = ET.Element("sitemapindex" if index else "urlset", xmlns=SITEMAP)
+    if article:
+        doc.set("xmlns:image", "http://www.google.com/schemas/sitemap-image/1.1")
     for path in paths:
         row = ET.SubElement(doc, "sitemap" if index else "url")
         ET.SubElement(row, "loc").text = ORIGIN + path
+        if article and ORIGIN + path == article["url"]:
+            ET.SubElement(row, "lastmod").text = article["published"]
+            for url in article["images"]:
+                ET.SubElement(ET.SubElement(row, "image:image"), "image:loc").text = url
     if not 0 < len(doc) <= 50000:
         raise ValueError(name)
     ET.ElementTree(doc).write(root/name, encoding="utf-8", xml_declaration=True)
 
 
-def discover(root, meta, locations):
+def discover(root, meta, locations, article):
     groups = defaultdict(list)
     for state, code in sorted(locations):
         if not re.fullmatch('[A-Z]{2}', state) or not re.fullmatch('[0-9]{5}', code):
@@ -39,14 +45,15 @@ def discover(root, meta, locations):
 </main></body></html>""")
     # Root-level sitemap files can cover all paths, including sibling directories.
     maps = ["sitemap-pages.xml"]
-    sitemap(root, maps[0], ["", "methodology", "states", *("states/"+s for s in groups)])
+    sitemap(root, maps[0], ["", "methodology", "blog", article["url"].removeprefix(ORIGIN),
+                            "privacy", "states", *("states/"+s for s in groups)], article=article)
     for st, paths in groups.items():
         name = f"sitemap-{st}.xml"
         sitemap(root, name, paths)
         maps.append(name)
     sitemap(root, "sitemap.xml", maps, index=True)
     (root/"robots.txt").write_text(
-        f"User-agent: *\nDisallow: /admin\nDisallow: /regions/\n\nSitemap: {ORIGIN}sitemap.xml\n")
+        f"User-agent: *\nAllow: /blog\nDisallow: /admin\nDisallow: /regions/\n\nSitemap: {ORIGIN}sitemap.xml\n")
     resources = {
         "manifest": "data/manifest.json", "methods": "methodology",
         "credits": "data/credits.csv", "coverage": "data/coverage.json",
@@ -70,6 +77,7 @@ def discover(root, meta, locations):
     catalog = {
         "name": "HeartAccess", "snapshot": meta["snapshot"], "version": meta["version"],
         "url": ORIGIN, "citation": citation, "limitations": limits,
+        "articles": [article], "blog": ORIGIN+"blog", "privacy": ORIGIN+"privacy",
         "geography": {"directory": ORIGIN+"states", "state": ORIGIN+"states/{ST}",
                       "zcta": ORIGIN+"states/{ST}/{ZCTA}", "map": ORIGIN+"?basis=housing#{ST}/{ZCTA}",
                       "key": "Uppercase two-letter state and five-digit ZCTA, preserving leading zeros",
@@ -87,6 +95,16 @@ def discover(root, meta, locations):
 
 {limits} Cite the geographic URL, snapshot, population basis, destination type and measure.
 
+## Articles
+
+- [Research blog]({ORIGIN}blog)
+- [{article['title']}]({article['url']}) — {article['published']}, using atlas snapshot {article['atlas_snapshot']}. Ten selected ZIP areas. Estimates describe potential travel. The study did not track patients.
+- [Full text in Markdown]({article['markdown']})
+- [Figure captions, images, interactive views and CSVs]({article['figures']})
+- [Study and aggregate notebooks]({article['download']})
+- [Publication source and methods]({article['repository']})
+- [Privacy policy]({ORIGIN}privacy)
+
 ## Research
 
 - [Browse states and ZIP areas]({ORIGIN}states)
@@ -102,3 +120,5 @@ def discover(root, meta, locations):
 Use the state and the five-digit Census ZIP area together. Keep leading zeros.
 For example, [Virginia 22003]({ORIGIN}states/VA/22003) links to its [interactive view]({ORIGIN}?basis=housing#VA/22003).
 """)
+    (root/".well-known").mkdir(exist_ok=True)
+    (root/".well-known/llms.txt").write_bytes((root/"llms.txt").read_bytes())

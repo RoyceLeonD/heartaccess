@@ -25,7 +25,40 @@ const expected=['sitemap-pages.xml']
 const states=Object.fromEntries(json('data/housing/states.json').map(s=>[s.state,s]))
 const directory=read('states.html')
 const inventory=locs('sitemap-pages.xml')
-assert.deepEqual(inventory,['','methodology','states',...Object.keys(states).sort().map(st=>'states/'+st)].map(p=>origin+p))
+assert.deepEqual(inventory,['','methodology','blog','blog/virginia-heart-care','privacy','states',...Object.keys(states).sort().map(st=>'states/'+st)].map(p=>origin+p))
+const story=catalog.articles[0]
+const local=url=>{assert.ok(url.startsWith(origin));return url.slice(origin.length)}
+const article=read(local(story.url)+'.html')
+assert.equal(story.atlas_snapshot,'2026-12-23')
+assert.equal(read('.well-known/llms.txt'), read('llms.txt'))
+for(const path of ['blog','privacy',local(story.url)]){
+  assert.ok(read(path+'.html').includes('rel="canonical" href="'+origin+path+'"'))
+  assert.ok(read('index.html').includes('href="/'+path+'"'))
+  assert.ok(read('llms.txt').includes(origin+path))
+}
+const schema=JSON.parse(article.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1])
+assert.equal(schema['@type'],'Article')
+assert.equal(schema.hasPart['@type'],'Dataset')
+assert.equal(schema.image.length,4)
+const markdown=read(local(story.markdown))
+assert.ok(markdown.startsWith('# '+schema.headline))
+assert.ok(!markdown.includes('[figure:'))
+assert.ok(!article.includes('data:text/csv'))
+assert.ok(article.includes('value="routed" aria-pressed="true"'))
+assert.ok(article.includes('89.4 min') && article.includes('112.3 min'))
+assert.equal(json(local(story.figures)).length,5)
+for(const figure of json(local(story.figures))){
+  assert.ok(article.includes('id="'+new URL(figure.url).hash.slice(1)+'"'))
+  assert.ok(story.tables.includes(figure.data))
+}
+for(const url of story.images){
+  assert.ok(read('sitemap-pages.xml').includes('<image:loc>'+url+'</image:loc>'))
+  assert.ok(article.includes(url) && markdown.includes(url))
+  assert.ok(readFileSync(join(root,local(url))).length>500)
+}
+for(const url of story.tables)assert.ok(read(local(url)).includes(','))
+assert.ok(article.includes(story.download) && markdown.includes(story.download))
+assert.equal(readFileSync(join(root,local(story.download))).subarray(0,2).toString(),'PK')
 function profile(html,id){
   assert.ok(html.includes('rel="canonical" href="'+origin+'states/'+id+'"'),id)
   assert.ok(html.includes('#'+id+'"')&&html.includes('Cite this page')&&html.includes(meta.snapshot),id)
