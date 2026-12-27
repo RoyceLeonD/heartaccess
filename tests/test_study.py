@@ -46,12 +46,16 @@ class StudyTests(unittest.TestCase):
         version = (ROOT/'releases/active').read_text().strip()
         previous = max((p.parent.name for p in (ROOT/'releases').glob('*/manifest.json')
                         if p.parent.name < version and json.loads(p.read_text())['has_grid']), default=None)
-        if previous is None:
-            return  # The first grid has no predecessor.
         def samples(snapshot):
             return {(r['state'], r['zcta']): (r['source_blocks'], r['sample_cells'])
                     for path in zip_files(snapshot, 'grid') for r in table(path)}
-        before, after = samples(previous), samples(version)
+        after = samples(version)
+        if previous is None:
+            # The original grid is the baseline for subsequent releases.
+            self.assertEqual(len(after), 12686)
+            self.assertEqual(sum(int(cells) for _, cells in after.values()), 714778)
+            return
+        before = samples(previous)
         self.assertTrue(before)
         for key, counts in before.items():
             self.assertEqual(after.get(key), counts, f'Lost or altered grid sample at {key}')
