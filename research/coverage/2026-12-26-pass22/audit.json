@@ -1,0 +1,78 @@
+{
+ "prior_intersections": 0,
+ "paired_in_missing": 689,
+ "missing_blocks": 44,
+ "grid": {
+  "areas": 9,
+  "fewer_pairs": 3,
+  "fewer_cells": 7,
+  "hidden_loss": 4,
+  "missing_any": 9,
+  "hidden_inside": 219,
+  "hidden_outside": 0,
+  "grid_paired": 654,
+  "trial_pairs": 26543,
+  "trial_cells": 355,
+  "shared": 263,
+  "unmatched_grid": 391,
+  "trial_only_cells": 92,
+  "unmatched_inside": 391,
+  "unmatched_outside": 0
+ },
+ "union_support": 746,
+ "overall": {
+  "records": 26568,
+  "paired": 26543,
+  "near": 23843,
+  "blocks": 1371,
+  "areas": 9,
+  "statuses": {
+   "0": 26543,
+   "2": 25
+  }
+ },
+ "subsets": {
+  "coe": {
+   "grid": {
+    "areas": 7,
+    "fewer_pairs": 3,
+    "fewer_cells": 5,
+    "hidden_loss": 2,
+    "missing_any": 7,
+    "hidden_inside": 54,
+    "hidden_outside": 0,
+    "grid_paired": 460,
+    "trial_pairs": 25031,
+    "trial_cells": 326,
+    "shared": 234,
+    "unmatched_grid": 226,
+    "trial_only_cells": 92,
+    "unmatched_inside": 226,
+    "unmatched_outside": 0
+   },
+   "paired_in_missing": 689,
+   "missing_blocks": 44
+  },
+  "palm": {
+   "grid": {
+    "areas": 2,
+    "fewer_pairs": 0,
+    "fewer_cells": 2,
+    "hidden_loss": 2,
+    "missing_any": 2,
+    "hidden_inside": 165,
+    "hidden_outside": 0,
+    "grid_paired": 194,
+    "trial_pairs": 1512,
+    "trial_cells": 29,
+    "shared": 29,
+    "unmatched_grid": 165,
+    "trial_only_cells": 0,
+    "unmatched_inside": 165,
+    "unmatched_outside": 0
+   },
+   "paired_in_missing": 0,
+   "missing_blocks": 0
+  }
+ }
+}

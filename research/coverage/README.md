@@ -1,6 +1,10 @@
 # HeartAccess coverage research
 
-**December 26, 2026 · Pass 21 complete · Research only**
+**December 26, 2026 · Pass 22 complete · Research only**
+
+[Pass 22 results, replay and next work](2026-12-26-pass22/README.md) supersede earlier queues. Hidalgo TX has 26,543 experimental pairs in two quarantined subsets. Replacing the grid would lose 391 paired cells. Road disagreement found 15 of 21 large discrepancies versus zero by road gap at 29 reviews. The sparse rule did not reliably beat joint. Keep published routes and all grid cells. No active acquisition or production change.
+
+## Pass 21 archive
 
 [Pass 21 results, replay and next work](2026-12-26-pass21/README.md) supersede earlier queues. Keep published housing, parcel and grid results unchanged. Montgomery County TX has 158,918 quarantined pairs and would lose 466 paired grid cells under replacement. Separate intervals saved 205 m of mean distance width with unchanged observed coverage on 893 competing blocks. Stronger limits lost coverage. No active acquisition or production change.
 

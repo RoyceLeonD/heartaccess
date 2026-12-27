@@ -1,0 +1,124 @@
+{
+  "quarantine": true,
+  "regional": {
+    "rows": 338151,
+    "repeat_prop": 3327,
+    "repeat_geo": 4973,
+    "valid_keys": 333177,
+    "missing_shape": 98,
+    "a1": 0,
+    "class_missing": 338151
+  },
+  "municipal": {
+    "palm26": {
+      "rows": 5804,
+      "repeat_prop": 15,
+      "repeat_geo": 22,
+      "valid_keys": 5782,
+      "missing_shape": 3,
+      "a1": 3941,
+      "class_missing": 0,
+      "not_in_regional": 1,
+      "evidence": 3683,
+      "matched_id": 3683,
+      "attributes": 3683,
+      "geometry": 3667
+    },
+    "palm25": {
+      "rows": 5736,
+      "repeat_prop": 27,
+      "repeat_geo": 43,
+      "valid_keys": 5693,
+      "missing_shape": 2,
+      "a1": 3901,
+      "class_missing": 33,
+      "not_in_regional": 22,
+      "evidence": 3699,
+      "matched_id": 3652,
+      "attributes": 3211,
+      "geometry": 2996
+    },
+    "palm24": {
+      "rows": 5818,
+      "repeat_prop": 119,
+      "repeat_geo": 131,
+      "valid_keys": 5687,
+      "missing_shape": 2,
+      "a1": 3936,
+      "class_missing": 121,
+      "not_in_regional": 115,
+      "evidence": 3745,
+      "matched_id": 2988,
+      "attributes": 2870,
+      "geometry": 1594
+    },
+    "palm23": {
+      "rows": 5837,
+      "repeat_prop": 200,
+      "repeat_geo": 209,
+      "valid_keys": 5628,
+      "missing_shape": 1,
+      "a1": 3870,
+      "class_missing": 199,
+      "not_in_regional": 216,
+      "evidence": 3717,
+      "matched_id": 1590,
+      "attributes": 1570,
+      "geometry": 1520
+    }
+  },
+  "different_ids": 0,
+  "creation_dates": {
+    "2026-11-25": 338151
+  },
+  "edited_dates": {
+    "2026-11-25": 338151
+  },
+  "regional_screen": 253058,
+  "exclusive": 1520,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 8,
+  "failed_block_ok": 0,
+  "unassigned_zcta": 0,
+  "zero_housing": 0,
+  "units": 294902,
+  "paired_units": 285801,
+  "block_zcta_mismatch": 0,
+  "baseline_replayed": 454927,
+  "records": 1512,
+  "status": {
+    "0": 1512
+  },
+  "types": {
+    "A1": 1512
+  },
+  "blocks": 92,
+  "areas": 2,
+  "new_paired_areas": 2,
+  "new_pairs": 1512,
+  "near50": 1376,
+  "gap_p50_p95": [
+    29.0,
+    68.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 2,
+    "fewer_pairs": 0,
+    "fewer_cells": 2,
+    "hidden_loss": 2,
+    "missing_any": 2,
+    "hidden_inside": 165,
+    "hidden_outside": 0,
+    "grid_paired": 194,
+    "trial_pairs": 1512,
+    "trial_cells": 29,
+    "shared": 29,
+    "unmatched_grid": 165,
+    "trial_only_cells": 0,
+    "unmatched_inside": 165,
+    "unmatched_outside": 0
+  }
+}

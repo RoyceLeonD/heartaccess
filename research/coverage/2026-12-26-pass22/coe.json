@@ -1,0 +1,88 @@
+{
+  "quarantine": true,
+  "regional": {
+    "rows": 338151,
+    "repeat_prop": 3327,
+    "repeat_geo": 4973,
+    "valid_keys": 333177,
+    "missing_shape": 98,
+    "a1": 0,
+    "class_missing": 338151
+  },
+  "municipal": {
+    "edinburg": {
+      "rows": 61036,
+      "repeat_prop": 625,
+      "repeat_geo": 1169,
+      "valid_keys": 59867,
+      "missing_shape": 31,
+      "a1": 35465,
+      "class_missing": 605,
+      "not_in_regional": 65,
+      "evidence": 31699,
+      "matched_id": 31515,
+      "attributes": 31392,
+      "geometry": 30957
+    }
+  },
+  "different_ids": 0,
+  "creation_dates": {
+    "2026-11-25": 338151
+  },
+  "edited_dates": {
+    "2026-11-25": 338151
+  },
+  "regional_screen": 253058,
+  "postal_total": 59964,
+  "postal_invalid": 1,
+  "unique_active": 35050,
+  "address_id": 25141,
+  "postal_inside": 25117,
+  "exclusive": 25117,
+  "prior_key_or_lot": 0,
+  "prior_coordinate": 0,
+  "failed_county_ok": 0,
+  "failed_zip_ok": 0,
+  "failed_block_ok": 28,
+  "unassigned_zcta": 0,
+  "zero_housing": 28,
+  "units": 294902,
+  "paired_units": 285801,
+  "postal_mismatch": 61,
+  "baseline_replayed": 454927,
+  "records": 25056,
+  "status": {
+    "0": 25031,
+    "2": 25
+  },
+  "types": {
+    "A1": 25056
+  },
+  "blocks": 1279,
+  "areas": 7,
+  "new_paired_areas": 7,
+  "new_pairs": 25031,
+  "near50": 22467,
+  "gap_p50_p95": [
+    28.0,
+    65.0
+  ],
+  "state_cells": 101768,
+  "grid": {
+    "areas": 7,
+    "fewer_pairs": 3,
+    "fewer_cells": 5,
+    "hidden_loss": 2,
+    "missing_any": 7,
+    "hidden_inside": 54,
+    "hidden_outside": 0,
+    "grid_paired": 460,
+    "trial_pairs": 25031,
+    "trial_cells": 326,
+    "shared": 234,
+    "unmatched_grid": 226,
+    "trial_only_cells": 92,
+    "unmatched_inside": 226,
+    "unmatched_outside": 0
+  }
+}
