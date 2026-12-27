@@ -56,8 +56,18 @@ def verify(version, extracted=None, volumes=None):
               {i['path'] for i in data['shards']}, 'Unlisted Parquet files')
         check((extracted/'views.sql').read_bytes() == (ROOT/'datasets/access/views.sql').read_bytes(), 'SQL views')
     count = len(data['volumes'])
+    start = 1
+    if 'base_release' in data:
+        base = data['base_release']
+        check(re.fullmatch(r'20\d\d\.\d\d\.\d\d', base) and base < version, 'Invalid baseline')
+        prior = json.loads((ROOT/'releases'/base/'research.json').read_text())
+        start = len(prior['volumes']) + 1
+        check(count == start and data['volumes'][:-1] == prior['volumes'], 'Baseline volumes')
+        check([s for s in data['shards'] if s['volume'] < start] == prior['shards'], 'Baseline shards')
+        check(data['volumes'][-1]['name'] == f'HeartAccess-Research-{version}-delta.zip', 'Delta volume')
     for i, item in enumerate(data['volumes'],1):
-        check(item['name'] == f'HeartAccess-Research-{version}-{i:02d}-of-{count:02d}.zip', item['name'])
+        if 'base_release' not in data:
+            check(item['name'] == f'HeartAccess-Research-{version}-{i:02d}-of-{count:02d}.zip', item['name'])
         if volumes:
             match(volumes/item['name'], item)
     return len(data['shards'])
