@@ -4,11 +4,15 @@ import re
 from collections import defaultdict
 from xml.etree import ElementTree as ET
 
+from datasets.lookups.repository import ROOT
+from datasets.lookups.feed import FEED, write_feed
+from datasets.lookups.navigation import INLINE, header
+
 ORIGIN = "https://heartaccess.org/"
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 TOOLS = (
     "search_regions", "get_region_data", "compare_regions", "get_clinics",
-    "get_methodology", "get_citation", "get_data_sources", "export_data",
+    "list_articles", "get_methodology", "get_citation", "get_data_sources", "export_data",
     "navigate_map", "set_map_filters", "get_current_view", "get_coverage",
 )
 
@@ -38,9 +42,11 @@ def discover(root, meta, locations, article):
     if set(groups) != set(meta["states_available"]):
         raise ValueError("Sitemap and manifest disagree")
     # Without a root 404 Pages serves the atlas for nonexistent public paths.
-    (root/"404.html").write_text("""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    (root/"404.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Page not found · HeartAccess</title></head><body><main><h1>Page not found</h1>
+<title>Page not found · HeartAccess</title>{INLINE}
+<style>body{{margin:0;color:#143849;font:16px/1.5 system-ui}}main{{width:min(90%,680px);margin:10vh auto}}a{{color:#006c65}}</style>
+</head><body>{header('404')}<main><h1>Page not found</h1>
 <p><a href="/states">Browse states and ZIP areas</a> or <a href="/">open the atlas</a>.</p>
 </main></body></html>""")
     # Root-level sitemap files can cover all paths, including sibling directories.
@@ -77,7 +83,7 @@ def discover(root, meta, locations, article):
     catalog = {
         "name": "HeartAccess", "snapshot": meta["snapshot"], "version": meta["version"],
         "url": ORIGIN, "citation": citation, "limitations": limits,
-        "articles": [article], "blog": ORIGIN+"blog", "privacy": ORIGIN+"privacy",
+        "articles": [article], "rss": FEED, "blog": ORIGIN+"blog", "privacy": ORIGIN+"privacy",
         "geography": {"directory": ORIGIN+"states", "state": ORIGIN+"states/{ST}",
                       "zcta": ORIGIN+"states/{ST}/{ZCTA}", "map": ORIGIN+"?basis=housing#{ST}/{ZCTA}",
                       "key": "Uppercase two-letter state and five-digit ZCTA, preserving leading zeros",
@@ -88,6 +94,12 @@ def discover(root, meta, locations, article):
         "resources": {k: ORIGIN+v for k,v in resources.items()},
         "webmcp": {"page": ORIGIN, "tools": TOOLS, "availability": "Requires a supporting browser"},
     }
+    write_feed(root, catalog["articles"])
+    # Public IndexNow ownership proof. The protocol requires the key in the filename and body.
+    key = (ROOT/'site/indexnow.txt').read_text().strip()
+    if not re.fullmatch('[a-f0-9]{32}', key):
+        raise ValueError('Invalid public IndexNow key')
+    (root/(key+'.txt')).write_text(key)
     (root/"ai-catalog.json").write_text(json.dumps(catalog, indent=2)+"\n")
     (root/"llms.txt").write_text(f"""# HeartAccess
 
@@ -98,6 +110,7 @@ def discover(root, meta, locations, article):
 ## Articles
 
 - [Research blog]({ORIGIN}blog)
+- [Subscribe to research updates]({FEED})
 - [{article['title']}]({article['url']}) — {article['published']}, using atlas snapshot {article['atlas_snapshot']}. Ten selected ZIP areas. Estimates describe potential travel. The study did not track patients.
 - [Full text in Markdown]({article['markdown']})
 - [Figure captions, images, interactive views and CSVs]({article['figures']})
@@ -111,6 +124,8 @@ def discover(root, meta, locations, article):
 - [Machine-readable catalog and export links]({ORIGIN}ai-catalog.json)
 - [Methods and assumptions]({ORIGIN}methodology)
 - [Source credits]({ORIGIN}data/credits.csv)
+- [Aggregate data archive]({ORIGIN}HeartAccess-data.zip)
+- [Public source code](https://github.com/RoyceLeonD/heartaccess)
 - [Housing-weighted state results]({ORIGIN}data/housing/states.csv)
 - [Housing-weighted ZIP results]({ORIGIN}data/housing/zip_areas.csv)
 - [Sitemap index]({ORIGIN}sitemap.xml)

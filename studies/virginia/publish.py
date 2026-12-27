@@ -1,6 +1,8 @@
 """Publish a fixed edition using an explicit inventory. Never scan the reporting directory."""
 import json
 import zipfile
+from datasets.lookups.navigation import INLINE, header
+from datasets.lookups.feed import FEED
 from . import build as edition
 from .visuals import e, read, titles, tabs, pane
 
@@ -83,9 +85,8 @@ def page(title, path, description, body, extra=''):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | HeartAccess</title>
     <meta name="description" content="{e(description)}"><link rel="canonical" href="{BASE}{path}">
-    <link rel="icon" href="{edition.ico}"><style>{edition.css}{STYLE}</style>{extra}</head>
-    <body><header><div class="bar">{edition.logo}<nav><a href="/blog">Research blog</a>
-    <a class="atlas" href="/">Open atlas ↗</a></nav></div></header><main class="paper">{body}</main>
+    <link rel="icon" href="{edition.ico}"><style>{edition.css}{STYLE}</style>{extra}{INLINE}</head>
+    <body>{header(path)}<main class="paper">{body}</main>
     <footer class="end">{edition.logo}<a href="/methodology">Methodology</a>
     <a href="/privacy">Privacy</a><a href="{REPO}">Research on GitHub ↗</a></footer></body></html>'''
 
@@ -97,14 +98,16 @@ STYLE = """
 .paper p{margin:0 0 20px}.paper h2 a{color:var(--ink);text-decoration:none}.paper h2 a:hover{color:var(--teal)}
 .paper .lead{font:18px/1.6 var(--font);color:var(--muted)}
 .paper .issue{margin-top:46px;padding-top:22px;border-top:2px solid var(--teal)}
+.feed a{display:inline-flex;align-items:center;gap:7px}.feed input{width:100%;padding:10px;font:16px var(--font)}
+.feed [hidden]{display:none}.feed [role=status]{color:var(--teal)}
 .issue h2{margin-top:15px}.issue .tools{margin-bottom:32px}
 .paper img,.exports img{display:block;width:100%;height:auto}
 .exports{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px;font:600 13px var(--font)}
 .exports details{flex-basis:100%;font-weight:400}.exports summary{cursor:pointer;color:var(--teal)}
 .exports img{margin:16px 0}.bounds-plot .ha-band:first-of-type .ha-track div{background:var(--teal)}
 .bounds-plot .ha-tabs{flex-wrap:wrap}.bounds-plot .ha-band strong{color:var(--ink)}
-.end{font-size:14px}.bar nav{flex-wrap:wrap}
-@media(max-width:600px){.paper{font-size:18px}.bar nav{gap:12px}.exports{gap:11px}}
+.end{font-size:14px}#citation{overflow-wrap:anywhere}
+@media(max-width:600px){.paper{font-size:18px}.exports{gap:11px}}
 """
 
 
@@ -124,7 +127,8 @@ def publish(root):
         for path in (*KIT,*PUBLIC):
             archive.writestr(zipfile.ZipInfo(path), (HERE/path).read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
 
-    post = edition.s
+    post = edition.s.replace(edition.offline_header, header("article"))
+    post = post.replace('<div class="tools" id="data"', f'<p id="citation"><strong>Cite this article.</strong> HeartAccess. {edition.title}. December 27, 2026. <a href="{URL}">{URL}</a></p><div class="tools" id="data"')
     markdown = (HERE/'article.md').read_text()
     images, figures = [], []
     for key,(art,table,caption) in CHARTS.items():
@@ -155,13 +159,14 @@ def publish(root):
     schema = dict(edition.meta,url=URL,mainEntityOfPage=URL,datePublished=DATE,dateModified=DATE,
                   image=images,publisher=edition.meta['author'],hasPart=dataset,articleSection='Health care access')
     post = post.replace(json.dumps(edition.meta,ensure_ascii=False),json.dumps(schema,ensure_ascii=False))
+    post = post.replace('<script>'+edition.js+'</script>', '<script type="module">'+edition.js+'</script>')
     post = post.replace('</head>', f'''<link rel="canonical" href="{URL}">
         <link rel="alternate" type="text/markdown" href="{md_url}">
         <link rel="describedby" type="application/json" href="{FILES}figures.json">
         <meta name="robots" content="index,follow,max-image-preview:large">
         <meta property="og:url" content="{URL}"><meta property="og:image" content="{images[0]['contentUrl']}">
         <meta property="og:image:alt" content="{images[0]['caption']}"><meta name="twitter:card" content="summary_large_image">
-        <style>{STYLE}</style></head>''')
+        <style>{STYLE}</style>{INLINE}</head>''')
     post = post.replace('<p><strong>Sensitivity analysis.',bounds()+'<p><strong>Sensitivity analysis.')
     for name in ('population','origins','maps','groups'):
         post = post.replace(edition.data('text/csv;charset=UTF-8',(HERE/'data'/f'{name}.csv').read_bytes()),FILES+'data/'+name+'.csv')
@@ -170,17 +175,25 @@ def publish(root):
         <a href="{REPO}">Study on GitHub ↗</a><button type="button" onclick="window.print()''')
     post = post.replace('href="https://heartaccess.org/methodology.html"', 'href="/blog">Research blog</a><a href="/privacy">Privacy</a><a href="/methodology"')
     (root/(POST+'.html')).write_text(post)
-    blog = f'''<div class="eyebrow">HeartAccess &nbsp; / &nbsp; Research blog</div><h1>Access to heart care</h1>
+    feed_schema = {"@context":"https://schema.org","@type":"Blog","name":"HeartAccess research",
+                   "url":BASE+"blog","inLanguage":"en-US","publisher":edition.meta["author"],
+                   "blogPost":[{"@type":"BlogPosting","headline":edition.title,"url":URL,
+                                "datePublished":DATE,"image":images[0],"author":edition.meta["author"]}]}
+    blog = f''' <div class="eyebrow">HeartAccess &nbsp; / &nbsp; Research blog</div><h1>Access to heart care</h1>
       <p class="lead">Reporting on the distance between finding a specialist and getting to an appointment.</p>
+      <div class="tools feed"><a id="rss" href="{FEED}" type="application/rss+xml"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="16" r="2" fill="currentColor"/><path d="M2 9a9 9 0 0 1 9 9M2 3a15 15 0 0 1 15 15" stroke="currentColor" stroke-width="2.5"/></svg>RSS feed</a>
+      <button type="button" id="copy-feed" hidden>Copy RSS link</button><span id="feed-status" role="status"></span>
+      <input id="feed-url" aria-label="RSS feed URL" readonly hidden></div>
       <section class="issue"><div class="eyebrow">Virginia &nbsp; / &nbsp; December 27, 2026</div>
       <h2><a href="/{POST}">{edition.title}</a></h2><p>{edition.dek}</p>
       <div class="tools"><a href="/{POST}">Read the study →</a><a href="{md_url}">Markdown</a><a href="{download}">Study ZIP</a></div>
-      <a href="/{POST}#drive"><img src="/{POST}/art/{CHARTS['travel'][0]}.png" alt="{images[0]['caption']}" width="2400" height="1530"></a></section>'''
-    (root/'blog.html').write_text(page('Research blog','blog','HeartAccess studies on geographic access to specialty care.',blog))
+      <a href="/{POST}#drive"><img src="/{POST}/art/{CHARTS['travel'][0]}.svg" decoding="async" alt="{images[0]['caption']}" width="2400" height="1530"></a></section>'''
+    (root/'blog.html').write_text(page('Research blog','blog','HeartAccess studies on geographic access to specialty care.',blog,
+        f'<script type="application/ld+json">{json.dumps(feed_schema)}</script><script type="module" src="/feed.js"></script>'))
     privacy = '<div class="eyebrow">Effective December 27, 2026</div><h1>Privacy policy</h1>' + (HERE.parents[1]/'site/privacy-content.html').read_text()
     (root/'privacy.html').write_text(page('Privacy policy','privacy','How HeartAccess handles location searches, research data and feedback.',privacy))
     with (root/'_headers').open('a') as headers:
         headers.write(f'/{POST}/article.md\n  Content-Type: text/markdown; charset=utf-8\n  Link: <{URL}>; rel="canonical"\n/{POST}/study.zip\n  Content-Disposition: attachment; filename="HeartAccess-Virginia-study.zip"\n')
-    return dict(title=edition.title,url=URL,published=DATE,atlas_snapshot='2026-12-23',markdown=md_url,
+    return dict(title=edition.title,description=edition.dek,url=URL,published=DATE,atlas_snapshot='2026-12-23',markdown=md_url,
                 download=download,repository=REPO,figures=FILES+'figures.json',
                 images=[f[k] for f in figures for k in ('png','svg') if k in f],tables=[d['contentUrl'] for d in dataset['distribution']])

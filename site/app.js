@@ -519,7 +519,11 @@ function init(){
  if(Object.hasOwn(keys,options.get('metric')))$('metric').value=options.get('metric')
  if(housing)document.querySelector('.fine').textContent='Each 2020 Census housing unit has equal weight. Drives start at a representative point in its Census block. Individual homes may be closer or farther away. ZIP areas approximate postal ZIP codes. Vacant units are included.'
  $('release').textContent=new Date(meta.snapshot+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',year:'numeric',month:'long',day:'numeric'})
- $('home').onclick=()=>navigate()
+ $('home').onclick=event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
+  event.preventDefault()
+  navigate()
+ }
  $('cite').onclick=sections.cite;$('export').onclick=exportOptions
  $('close').onclick=()=>$('dialog').close()
  $('dialog').onclick=async e=>{
@@ -542,6 +546,7 @@ function init(){
   if(!places.length)loadPlaces().catch(()=>message('Postal lookup unavailable. Try again or select a state.'))
  }
  $('query').oninput=search;$('query').onfocus=search
+ if(document.activeElement===$('query'))search()
  $('query').onkeydown=e=>{
   if(e.key==='Escape')hideMatches()
   if(e.key==='Enter'&&focusList.length){e.preventDefault();chooseMatch(Math.max(0,focusIdx))}
@@ -620,6 +625,7 @@ async function boot(){
  $('revision').textContent=housing?(meta.housing?fmt(meta.housing.blocks)+' Census blocks':'2020 Census housing'):fmt(meta.sources)+' parcel sources'
  return init()
 }
+// Keep the national summary and state links usable while interactive data loads.
 const ready=boot()
 ready.catch(e=>{message('Data could not load. Reload this page to retry.');$('loading').hidden=true;console.error(e)})
 if(location.pathname==='/'&&[window.toolManager,document.modelContext,navigator.modelContext].some(m=>typeof m?.registerTool==='function')){

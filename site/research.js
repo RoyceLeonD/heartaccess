@@ -109,6 +109,13 @@ export function mountResearch({meta,states,get,places,view,navigate,filters},hos
    async({regions,basis})=>({results:await Promise.all(regions.map(r=>read({...r,basis})))})),
   tool('get_clinics','List public ACHA sites by state and accreditation. Use offset to page through results.',
    object({state,accredited:flag,limit,offset:{type:'integer',minimum:0,maximum:10000}}),object({total:number,results:records(object({clinic_id:number,clinic:text,state:text,city:text,accredited_site:flag,profile_url:text}))}),clinics),
+  tool('list_articles','Find HeartAccess research, dated atlas snapshots, full text, figures, data downloads and RSS.',object({}),
+   object({rss:text,articles:records(object({title:text,url:text,published:text,atlas_snapshot:text,markdown:text,figures:text,download:text}))}),
+   async()=>{
+    const {rss,articles}=await get('./ai-catalog.json')
+    return {rss,articles:articles.map(({title,url,published,atlas_snapshot,markdown,figures,download})=>
+      ({title,url,published,atlas_snapshot,markdown,figures,download}))}
+   }),
   tool('get_methodology','Explain the driving model, geography, weighting and limitations.',object({}),
    object({snapshot:text,version:text,methodology:text,model:text,geography:text,housing:text,parcels:text,limitations:text}),
    ()=>({...provenance,model:meta.model,geography:meta.zcta,housing:meta.housing.basis,parcels:meta.coverage,limitations})),

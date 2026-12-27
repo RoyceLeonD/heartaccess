@@ -20,11 +20,13 @@ try{
     window.registered=()=>tools.size
   })
   await page.goto(base.href)
-  await page.waitForFunction(()=>window.registered()===12)
+  await page.waitForFunction(()=>window.registered()===13)
   const result=await page.evaluate(async()=>{
     await window.registration
     const area={state:'VA',zip:'22003'}
     const meta=await (await fetch('./data/manifest.json')).json()
+    const research=await invoke('list_articles')
+    if(!research.rss.endsWith('/blog/feed.xml') || !research.articles[0].markdown.endsWith('/article.md'))throw Error('Missing study')
     const region=await invoke('get_region_data',area)
     const comparison=await invoke('compare_regions',{regions:[area,{state:'US'}]})
     const places=await invoke('search_regions',{query:'02108',state:'MA'})
@@ -62,5 +64,5 @@ try{
   await unsupported.goto(base.href)
   await unsupported.waitForFunction(()=>document.querySelector('#loading').hidden)
   assert.ok(!modules.some(url=>/\/(webmcp|research)\.js$/.test(url)))
-  console.log('PASS 12 WebMCP operations, reviewer isolation and unsupported browser')
+  console.log('PASS 13 WebMCP operations, reviewer isolation and unsupported browser')
 }finally{await browser.close()}
