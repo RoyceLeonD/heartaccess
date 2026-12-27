@@ -194,7 +194,8 @@ function profile(){
  const grid=isGrid(a),rec=count(a),paired=a?.accredited_routes||0,zPlace=Z?(gaz[asID(ST,Z)]?.[2]||a?.place||''):''
  content('trail',sub?'<button data-st="US">United States</button><b>/</b>'+(Z?'<button data-st="'+ST+'">'+clean(nm)+'</button><b>/</b> ZIP area':'ZIP areas'):'<strong>Adult congenital heart care</strong>')
  $('title').textContent=Z?Z+(zPlace?' · '+zPlace:'')+', '+ST:nm
- $('lead').textContent=Z?(fmt(rec)+' '+(housing?'housing units':'covered parcel records')+' in this ZIP area. '+(streetRecord||'Estimates summarize the area.')):fmt(rec)+(housing?' housing units across ':' residential parcel records across ')+fmt(a.covered_areas)+' ZIP areas'+(sub?'.': ' in 50 states and D.C.')
+ const zipUnit=housing?(rec===1?'housing unit':'housing units'):(rec===1?'covered parcel record':'covered parcel records')
+ $('lead').textContent=Z?(fmt(rec)+' '+zipUnit+' in this ZIP area. '+(streetRecord||'Estimates summarize the area.')):fmt(rec)+(housing?' housing units across ':' residential parcel records across ')+fmt(a.covered_areas)+' ZIP areas'+(sub?'.': ' in 50 states and D.C.')
  const pct=a?.area_count?fmt(100*a.covered_areas/a.area_count)+'%':''
  if(grid)$('lead').textContent=(a.parcel_records?'Retained ZIP grid estimate · Parcel data also available. ':'ZIP estimate · No parcel records here. ')+fmt(rec)+' equal-area cells sampled across this ZIP area.'
  const coverage=pct?'<strong>'+pct+' of ZIP areas represented.</strong> ':''

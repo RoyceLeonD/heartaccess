@@ -53,7 +53,8 @@ async function exercise(browser,viewport,{parcel,grid},fixture) {
     await page.goto(new URL('?basis=parcels&metric=miles&destination=clinic'+hash,base).href)
     await openGrid.waitFor()
     assert.equal(await page.locator('.sampleNote').count(),0)
-    assert.ok((await page.locator('#lead').innerText()).includes(parcel.records.toLocaleString('en-US')+' covered parcel records'))
+    const parcelLabel = parcel.records === 1 ? 'covered parcel record' : 'covered parcel records'
+    assert.ok((await page.locator('#lead').innerText()).startsWith(parcel.records.toLocaleString('en-US')+' '+parcelLabel+' in this ZIP area.'))
     // Turning off automatic gap filling must leave the explicit grid accessible.
     await page.locator('#gaps').uncheck()
     assert.equal(new URL(page.url()).searchParams.get('gaps'),'off')
