@@ -4,6 +4,7 @@ import csv
 import json
 from pathlib import Path
 import re
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,18 +25,28 @@ def payload():
     return dict(host=HOST, key=KEY, keyLocation=BASE+KEY+'.txt', urlList=[BASE+p for p in paths])
 
 
+def fetch(url, data=None):
+    headers = {'User-Agent':'HeartAccess-Publisher/1.0 (+https://github.com/RoyceLeonD/heartaccess)'}
+    if data is not None:
+        headers['Content-Type'] = 'application/json; charset=utf-8'
+    try:
+        return urlopen(Request(url, headers=headers, data=data), timeout=30)
+    except HTTPError as error:
+        print('HTTP', error.code, 'for', url, 'CF-Ray', error.headers.get('CF-Ray', 'unavailable'))
+        raise
+
+
 def submit(body):
-    with urlopen(body['keyLocation'], timeout=20) as response:
+    with fetch(body['keyLocation']) as response:
         if response.read(1024).decode().strip() != KEY:
             raise ValueError('The published key is missing')
     for url in body['urlList']:
-        with urlopen(url, timeout=20) as response:
+        with fetch(url) as response:
             html = response.read().decode()
             if response.url != url or f'rel="canonical" href="{url}"' not in html or '/blog/feed.xml' not in html:
                 raise ValueError('Check the deployed page at '+url)
-    request = Request('https://api.indexnow.org/indexnow', data=json.dumps(body).encode(),
-                      headers={'Content-Type':'application/json; charset=utf-8'})
-    with urlopen(request, timeout=30) as response:
+    print('Verified the public ownership proof and',len(body['urlList']),'canonical URLs')
+    with fetch('https://api.indexnow.org/indexnow', json.dumps(body).encode()) as response:
         print('IndexNow HTTP', response.status, 'for', len(body['urlList']), 'URLs')
         if response.status not in (200, 202):
             raise ValueError('Unexpected IndexNow response')

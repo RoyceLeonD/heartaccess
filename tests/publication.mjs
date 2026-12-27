@@ -77,6 +77,7 @@ const key=readFileSync('site/indexnow.txt','utf8').trim()
 assert.equal(read(key+'.txt'),key)
 function profile(html,id){
   navigation(html)
+  assert.ok(!html.includes('rel="stylesheet"'), 'Geography pages must not wait for a stylesheet')
   assert.ok(html.includes('rel="canonical" href="'+origin+'states/'+id+'"'),id)
   assert.ok(html.includes('#'+id+'"')&&html.includes('Cite this page')&&html.includes(meta.snapshot),id)
   assert.doesNotMatch(html,/\/admin|undefined|NaN|@@/)

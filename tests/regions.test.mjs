@@ -16,6 +16,8 @@ test('ZIP routes isolate state prefixes and never forward browser credentials',a
   const p='/states/MA/02108'
   const response=await read(p+'?extra=ignored')
   assert.equal(response.status,200)
+  assert.match(response.headers.get('cache-control'),/no-transform/)
+  assert.match(response.headers.get('content-security-policy'),/default-src 'none'/)
   assert.equal(await response.text(),'<h1>Boston</h1>')
   assert.deepEqual(seen,[url+'/regions/MA/021.json'])
   assert.equal(await (await read(p,'HEAD')).text(),'')

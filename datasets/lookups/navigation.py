@@ -1,15 +1,12 @@
 """Shared, server-rendered navigation. Only the atlas has live dialog controls."""
-import hashlib
 from functools import cache
 
 from datasets.lookups.repository import ROOT
 from datasets.lookups.feed import DISCOVERY
 
 TEMPLATE = (ROOT/'site/header.html').read_text()
-VERSION = hashlib.sha256((ROOT/'site/header.css').read_bytes()).hexdigest()[:16]
-# The map and methods use their bundled asset prefix. Other pages load just this sheet.
+# Static profiles include the header styling in the initial response.
 INLINE = '<style>' + (ROOT/'site/header.css').read_text() + '</style>' + DISCOVERY
-STYLESHEET = DISCOVERY + f'<link rel="stylesheet" href="/header.css?v={VERSION}">'
 
 
 @cache
