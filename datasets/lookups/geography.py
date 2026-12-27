@@ -9,19 +9,19 @@ from itertools import groupby
 import json
 import re
 
+from datasets.lookups.navigation import STYLESHEET, header
+
 ORIGIN = 'https://heartaccess.org'
 STUDY = 'HeartAccess: U.S. driving access to adult congenital heart care'
 
 CSS = """
 *{box-sizing:border-box}
 body{margin:0;background:#f3f7f8;color:#173747;font:1rem/1.55 system-ui,sans-serif}
-main,nav{max-width:64rem;margin:auto;padding:1.2rem}
-nav,.row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
-header{background:white;border-bottom:1px solid #d6e3e7}
+main{max-width:64rem;margin:auto;padding:1.2rem}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
 a{color:#00665f;text-underline-offset:.2em}
 a:focus-visible{outline:3px solid #0755b5;outline-offset:3px}
-.brand,.cta,.links a{text-decoration:none;font-weight:650}
-.brand{font-size:1.25rem;letter-spacing:-.04em;display:flex;align-items:center;gap:.45rem;color:#163848}
+.cta,.links a{text-decoration:none;font-weight:650}
 .cta{display:inline-block;color:white;background:#006a62;border-radius:.6rem;padding:.65rem 1rem}
 .cta:hover{background:#004640}
 h1,h2,p{margin:.45rem 0}h1{line-height:1.12;font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.04em;overflow-wrap:anywhere}
@@ -41,13 +41,8 @@ th{text-align:left;font-weight:500}thead th{text-align:right;font-size:.83rem}th
 .links a:hover{background:#e2f5ef;text-decoration:underline}
 .links span{color:#405d69;font-weight:400;font-size:.92rem}
 footer{border-top:1px solid #c5d9dd;margin:1.6rem 0;padding:1rem 0;overflow-wrap:anywhere}
-@media(max-width:420px){main,nav,article{padding:.8rem}td,th{font-size:.83rem}}
+@media(max-width:420px){main,article{padding:.8rem}td,th{font-size:.83rem}}
 """.replace('\n', '')
-
-BRAND = """<a class="brand" href="/"><svg width="28" height="30" viewBox="0 0 38 40" aria-hidden="true">
-<path fill="#006D66" d="M19 39C15 35 2 22 2 16.5a17 16.5 0 1 1 34 0C36 23 23 36 19 39Z"/>
-<path fill="none" d="M6 17h7l3-7 5 14 3-7h8" stroke="white" stroke-width="2.4"/></svg>HeartAccess</a>"""
-
 
 def document(meta, path, title, description, body):
     url = ORIGIN + path
@@ -65,8 +60,8 @@ def document(meta, path, title, description, body):
 <title>{escape(title)} · Adult congenital heart care · HeartAccess</title>
 <meta name="description" content="{escape(description)}">
 <link rel="canonical" href="{url}">
-<script type="application/ld+json">{structured}</script><style>{CSS}</style></head>
-<body><header><nav>{BRAND}<a href="/methodology">Methodology</a></nav></header>
+<script type="application/ld+json">{structured}</script><style>{CSS}</style>{STYLESHEET}</head>
+<body>{header('states')}
 <main>{body}
 <footer id="citation"><h2>Cite this page</h2><p>{escape(citation)} {url}</p>
 <p><a href="/data/credits.csv">Source credits</a> · <a href="/data/manifest.json">Data manifest</a> · <a href="/methodology">Methods and limitations</a></p>

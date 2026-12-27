@@ -114,3 +114,20 @@ footer .jump {font-size:inherit}
  #regions path {transition:none}
 }
 
+
+/* Location search belongs to the map. Keep it beside the guide on wide displays. */
+.head .helpnav {flex:0 1 560px;min-width:0;flex-flow:row nowrap;gap:12px}
+.helpnav .lookup {min-width:0;order:0;flex:1 1 0;margin:0}
+.helpnav .lookup input {width:100%}
+@media(max-width:1050px){
+ .head .helpnav {flex-basis:46%}
+}
+@media(max-width:860px){
+ .head .helpnav {width:100%;order:-1;flex:0 0 auto;margin:0 0 12px;gap:8px}
+ .helpnav .lookup input {font-size:16px}
+}
+@media(max-width:530px){
+ .helpnav .lookup {padding-left:9px;gap:6px}
+ .helpnav .lookup input {height:38px}
+ #guide .icon {display:none}
+}

@@ -1,0 +1,15 @@
+name: Submit published research to IndexNow
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  submit:
+    if: github.repository_id == '1508557945' && github.actor_id == github.repository_owner_id && github.triggering_actor == github.repository_owner && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check the public release and submit its research URLs
+        run: python3 scripts/indexnow.py --submit

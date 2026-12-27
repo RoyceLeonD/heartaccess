@@ -99,14 +99,38 @@ try {
   assert.equal(await page.locator('.chapters a').count(),10)
   assert.equal(await page.locator('.speeds tbody tr').count(),9)
   assert.doesNotMatch(await page.locator('article').innerText(),/@@/)
-  await page.locator('header a[href="./?panel=cite"]').click()
+  await page.locator('header a[href="/?panel=cite"]').click()
   await page.locator('[data-cite-kind=study]').waitFor()
   // Loading the map and its article must never mix cached modules across builds.
-  assert.ok(assets.size>=9)
+  // Critical CSS is inline, only reader and journey styles need separate requests.
+  assert.ok(assets.size>=7)
+  assert.equal(await page.locator('head link[rel=stylesheet]:not([onload])').count(),0)
   for(const path of assets)assert.match(path,/^\/assets\/[a-f0-9]{16}\/[^/]+\.(css|js)$/)
   assert.equal(new Set([...assets].map(path=>path.split('/')[2])).size,1)
   assert.deepEqual(errors,[])
   console.log('PASS real aggregate lookups and available layers')
+  const offline=await browser.newPage({javaScriptEnabled:false})
+  await offline.goto(base.href)
+  assert.equal(await offline.locator('#tbody a').count(),51)
+  await offline.locator('#details a[href="/states"]').waitFor()
+  await offline.close()
+  for(const width of [320,390,1280]){
+    const reader=await browser.newPage({viewport:{width,height:820}})
+    await reader.context().grantPermissions(['clipboard-read','clipboard-write'])
+    for(const path of ['index.html','methodology.html','states/VA.html','privacy.html','404.html','blog/virginia-heart-care.html','blog.html']){
+      await reader.goto(new URL(path,base).href)
+      const nav=reader.getByRole('navigation',{name:'Main navigation'})
+      const link=nav.getByRole('link',{name:'Blog',exact:true})
+      assert.ok(await link.isVisible())
+      assert.equal(await link.getAttribute('href'),'/blog')
+      assert.ok(await nav.evaluate(el=>el.scrollWidth<=el.clientWidth+1),path)
+    }
+    await reader.locator('#copy-feed').click()
+    await reader.getByText('RSS link copied',{exact:true}).waitFor()
+    assert.equal(await reader.evaluate(()=>navigator.clipboard.readText()),'https://heartaccess.org/blog/feed.xml')
+    await reader.close()
+    console.log('PASS shared navigation and RSS clipboard',width)
+  }
   for(const width of [390,1280]){
     const article=await browser.newPage({viewport:{width,height:860}})
     article.on('pageerror',e=>errors.push(e.message))

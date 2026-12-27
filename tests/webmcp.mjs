@@ -25,7 +25,7 @@ async function setup(){
 }
 test('public tools preserve state, leading zeros, null values and release provenance',async()=>{
  const {call,tools}=await setup()
- assert.equal(Object.keys(tools).length,12)
+ assert.equal(Object.keys(tools).length,13)
  for(const t of Object.values(tools)){
   const props=t.naturalLanguageProperties
   assert.equal(props.inputSchema.additionalProperties,false)

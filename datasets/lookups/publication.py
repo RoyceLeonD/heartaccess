@@ -9,6 +9,8 @@ import re
 import zipfile
 
 from datasets.lookups.repository import ROOT, SITE, table
+from datasets.lookups.navigation import header
+from datasets.lookups.feed import DISCOVERY
 from services.validation.files import check
 
 ARCHIVE = 'HeartAccess-data.zip'
@@ -65,6 +67,31 @@ def methods(root, meta, version):
     (root/'methodology.html').write_text(body)
 
 
+def initial_view(root, markup, national):
+    """Give readers the default housing results even if the interactive layer never loads."""
+    summary = f"""<div class="eyebrow">National housing summary</div>
+    <strong>Median drive</strong><p>{national['accredited_routes']:,} of {national['records']:,} housing units with both routes</p>
+    <div class="stats"><div class="stat"><div class="label">Any ACHA site</div>
+    <div class="value">{national['median_clinic_minutes']:.1f} min</div></div>
+    <div class="stat center"><div class="label">Accredited center</div>
+    <div class="value">{national['median_accredited_minutes']:.1f} min</div></div></div>
+    <div class="extra"><strong>+{national['median_extra_minutes']:.1f} min</strong><p>Median extra time for accreditation</p></div>
+    <p><a href="/states">View all state and ZIP profiles</a></p>"""
+    rows = json.loads((root/'data/housing/states.json').read_text())
+    def minutes(value):
+        return 'Unavailable' if value is None else f'{value:.1f}'
+    body = ''.join(
+        f'<tr><td><a href="/states/{row["state"]}">{escape(row["state_name"])}</a></td>'
+        f'<td>{row["records"]:,}</td><td>{row["accredited_routes"]:,}</td>'
+        f'<td>{minutes(row["median_clinic_minutes"])}</td><td>{minutes(row["median_accredited_minutes"])}</td></tr>'
+        for row in sorted(rows, key=lambda row: -row["records"]))
+    columns = ('State','Housing units','Both routes','Any site · min','Accredited · min')
+    head = ''.join(f'<th scope="col">{title}</th>' for title in columns)
+    return (markup.replace('id="details" aria-live="polite"></aside>', f'id="details" aria-live="polite">{summary}</aside>')
+            .replace('<thead id="thead"></thead><tbody id="tbody"></tbody>',
+                     f'<thead id="thead"><tr>{head}</tr></thead><tbody id="tbody">{body}</tbody>'))
+
+
 def optimize(root, meta):
     """Publish a readable default view and cache only public release files."""
     extra=('unpack.js','webmcp.js','research.js')
@@ -78,6 +105,7 @@ def optimize(root, meta):
     markup=markup.replace('Opening the adult congenital heart care atlas…',
         f"{national['records']:,} housing units across {national['covered_areas']:,} ZIP areas in 50 states and D.C.")
     markup=markup.replace('<p id="basisHelp"></p>',f'<p id="basisHelp"><strong>{coverage:.1f}% of ZIP areas represented.</strong> Each Census block’s drive is weighted by its 2020 housing count. Compare states on the same basis.</p>')
+    markup=initial_view(root,markup,national)
     base='https://heartaccess.org/'
     schema={'@context':'https://schema.org','@type':'Dataset','name':'HeartAccess',
         'url':base,'version':meta['version'],'dateModified':meta['snapshot'],
@@ -85,6 +113,11 @@ def optimize(root, meta):
         'measurementTechnique':base+'methodology',
         'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':base+'data/'+name}
                         for name in ('housing/national.csv','housing/states.csv','housing/zip_areas.csv','states.csv','zip_areas.csv')]}
+    site = {'@context':'https://schema.org', '@type':'WebSite', 'url':base, 'name':'HeartAccess',
+            'publisher':{'@type':'Organization','name':'HeartAccess','url':base},
+            'hasPart':[{'@type':'Blog','url':base+'blog','name':'HeartAccess research'},
+                       {'@type':'WebPage','url':base+'methodology','name':'Methodology'}]}
+    markup=markup.replace('</head>','<script type="application/ld+json">'+json.dumps(site)+'</script></head>')
     page.write_text(markup.replace('</head>','<script type="application/ld+json">'+json.dumps(schema).replace('<',r'\u003c')+'</script></head>'))
     (root/'_headers').write_text("""/assets/*
   Cache-Control: public, max-age=31536000, immutable
@@ -116,15 +149,32 @@ def version_interface(root):
         (root/prefix/name).write_bytes(content)
     for page in (root/'index.html',root/'methodology.html'):
         markup = page.read_text()
-        for name in resources:
+        # Inline only the styles needed for the first view. Fetch modal styling without
+        # holding up the map, and keep it available to readers with scripting disabled.
+        markup = markup.replace('</head>', DISCOVERY+'</head>')
+        for name, content in resources.items():
+            if name.endswith('.css'):
+                tag = f'<link rel="stylesheet" href="./{name}">'
+                if page.name == 'index.html' and name in ('reader.css', 'journey.css'):
+                    replacement = (f'<link rel="stylesheet" href="./{name}" media="print" onload="this.media=\'all\'">'
+                                   f'<noscript>{tag}</noscript>')
+                else:
+                    replacement = f'<style>{content.decode()}</style>'
+                markup = markup.replace(tag, replacement)
             markup = markup.replace(f'"./{name}"', f'"./{prefix}/{name}"')
-        check(f'./{prefix}/' in markup, f'Unversioned interface in {page.name}')
+        if page.name == 'index.html':
+            check(f'./{prefix}/app.js' in markup, 'Unversioned atlas interface')
         page.write_text(markup)
     print('Web assets',prefix)
 
 
 def publish(root, meta, version):
     methods(root, meta, version)
+    for name in ('index', 'methodology'):
+        page = root/(name+'.html')
+        content = page.read_text()
+        check(content.count('<!-- site-header -->') == 1, 'Missing site header in '+name)
+        page.write_text(content.replace('<!-- site-header -->', header(name)))
     optimize(root, meta)
     version_interface(root)
     names = list(PUBLIC_TABLES)
