@@ -10,13 +10,15 @@ function resources(open){
   .catch(()=>{if(visible())openDialog('Panel unavailable','<p>Reload the page to retry.</p>')})
 }
 const options=new URLSearchParams(location.search)
-const housing=(options.get('basis')??(options.get('example')==='estimate'?'parcels':'housing'))!=='parcels'
+const basis=options.get('basis')??(options.get('example')==='estimate'?'parcels':'housing')
+const housing=basis!=='parcels'&&basis!=='grid'
 const unit=housing?'housing units':'parcels'
 const endpoint=housing?'./data/housing/':'./data/'
-function selectBasis(toHousing){
- if(toHousing===housing)return
+function selectBasis(next){
  const u=new URL(location.href)
- u.searchParams.set('basis',toHousing?'housing':'parcels')
+ if(next===(u.searchParams.get('basis')??basis))return
+ u.searchParams.set('basis',next)
+ if(next==='grid')u.searchParams.delete('gaps')
  u.searchParams.set('destination',active)
  u.searchParams.set('metric',$('metric').value)
  location.assign(u.href)
@@ -93,7 +95,7 @@ function mode(){
   if(text){const light=data[key]?.[m.key]!=null&&data[key][m.key]>m.cap*.54
    text.setAttribute('fill',light?'white':'#163746');text.setAttribute('stroke',light?'#18364a40':'#fff4')}
  }
- const dotted=ST!=='US'&&showGaps?Object.keys(gridRows).filter(z=>shapeMap[z]&&data[z]?.[m.key]!=null):[]
+ const dotted=ST!=='US'&&showGaps?Object.keys(gridRows).filter(z=>shapeMap[z]&&isGrid(data[z])&&data[z]?.[m.key]!=null):[]
  $('gridKey').hidden=!dotted.length
  content('patterned',dotted.length?'<path fill="url(#dots)" transform="scale(.1)" d="'+dotted.map(z=>layer[z][0]).join(' ')+'"/>':'')
  const more=meta.estimates?.by_state?.[ST]?.with_drive
@@ -194,7 +196,7 @@ function profile(){
  $('title').textContent=Z?Z+(zPlace?' · '+zPlace:'')+', '+ST:nm
  $('lead').textContent=Z?(fmt(rec)+' '+(housing?'housing units':'covered parcel records')+' in this ZIP area. '+(streetRecord||'Estimates summarize the area.')):fmt(rec)+(housing?' housing units across ':' residential parcel records across ')+fmt(a.covered_areas)+' ZIP areas'+(sub?'.': ' in 50 states and D.C.')
  const pct=a?.area_count?fmt(100*a.covered_areas/a.area_count)+'%':''
- if(grid)$('lead').textContent='ZIP estimate · No parcel records here. '+fmt(rec)+' equal-area cells sampled across this ZIP area.'
+ if(grid)$('lead').textContent=(a.parcel_records?'Retained ZIP grid estimate · Parcel data also available. ':'ZIP estimate · No parcel records here. ')+fmt(rec)+' equal-area cells sampled across this ZIP area.'
  const coverage=pct?'<strong>'+pct+' of ZIP areas represented.</strong> ':''
  content('basisHelp',coverage+(housing?'Each Census block’s drive is weighted by its 2020 housing count. Compare states on the same basis.': 'Each covered parcel counts once. County coverage varies. Use Census housing units for statewide comparisons.'))
  if(!housing&&!Z&&countyStats[ST]){
@@ -203,10 +205,17 @@ function profile(){
   $('showCoverage').onclick=coveragePanel
  }
  if(grid)content('basisHelp','<strong>ZIP estimate.</strong> Each sampled cell counts once. State and national totals stay parcel-only. <button class="jump" data-trace>How this works</button>')
+ if(Z&&!housing&&gridRows[Z]?.sample_cells&&gridRows[Z].parcel_records){
+  const link=document.createElement('button')
+  link.className='jump'
+  link.textContent=grid?'View parcel results':'View retained grid estimate'
+  link.onclick=()=>selectBasis(grid?'parcels':'grid')
+  $('basisHelp').append(' ',link)
+ }
  if(!rec){
  const canEstimate=!housing&&gridRows[Z]?.sample_cells
  content('basisHelp',housing?'No housing units were assigned to this ZIP area in the 2020 Census.':canEstimate?'No parcel data. <button class="jump" id="switchGap">Show ZIP estimate</button>':'No qualifying parcels in this area. <button class="jump" id="switchGap">Check Census housing units</button>')
- if(!housing)$('switchGap').onclick=()=>canEstimate?toggleGaps(true):selectBasis(true)
+ if(!housing)$('switchGap').onclick=()=>canEstimate?toggleGaps(true):selectBasis('housing')
  content('details','<div class="detailHead"><div class="eyebrow">Coverage</div><button class="trace" data-trace>Trace the data</button></div><h2>Data unavailable</h2><div class="emptydetail"><p>No qualifying records in this layer. No drive time was calculated.</p></div><button class="outline" data-st="'+ST+'">View state</button>');return}
  let html='<div class="detailHead"><div class="eyebrow'+(grid?' badge':'')+'">'+(grid?'ZIP estimate':(Z?'ZIP area':sub?'State':'National')+' summary')+'</div><button class="trace" data-trace>Trace the data</button></div>'
  if(grid)html+='<div class="sampleNote"><strong>'+fmt(rec)+' sampled cells</strong> from '+fmt(a.source_blocks)+' residential block points. '+(gridCautions(a).join(' ')||'Every sampled cell has the same weight.')+'</div>'
@@ -240,7 +249,10 @@ function profile(){
 function toggleGaps(on){
  showGaps=!!meta.estimates&&on&&!housing;$('gaps').checked=showGaps
  const u=new URL(location.href)
- if(showGaps)u.searchParams.delete('gaps');else u.searchParams.set('gaps','off')
+ if(showGaps)u.searchParams.delete('gaps');else{
+  u.searchParams.set('gaps','off')
+  if(u.searchParams.get('basis')==='grid')u.searchParams.set('basis','parcels')
+ }
  history.replaceState({},'',u)
  return navigate(ST,Z,false,pin,streetRecord)
 }
@@ -258,9 +270,12 @@ async function navigate(st='US',z='',push=true,where=null,phrase=''){
   else{
    layer=geos;data=Object.fromEntries(vals.filter(v=>v.zcta).map(v=>[v.zcta,v]))
    if(!extra&&showGaps){message('ZIP estimates did not load. Showing confirmed records only.');delete siteCache[st]}
-   for(const r of extra||[])if(r.state===st&&layer[r.zcta]&&!data[r.zcta]){
+   // Only an explicit link to this ZIP may replace a parcel result with its grid.
+   const url=new URL(location.href)
+   const preferGrid=url.searchParams.get('basis')==='grid'&&url.hash==='#'+ST+'/'+Z
+   for(const r of extra||[])if(r.state===st&&layer[r.zcta]){
     gridRows[r.zcta]=r
-    if(showGaps&&r.sample_cells)data[r.zcta]=r
+    if(showGaps&&r.sample_cells&&(!data[r.zcta]?.records||(preferGrid&&r.zcta===Z)))data[r.zcta]=r
    }
    const blanks=Object.keys(layer).filter(k=>!data[k]).map(k=>({zcta:k,place:gaz[asID(st,k)]?.[2]||'',state:st,state_name:states[st].state_name,records:0}))
    source=[...Object.values(data),...blanks]
@@ -271,7 +286,13 @@ async function navigate(st='US',z='',push=true,where=null,phrase=''){
   if(prev!==ST||!Object.keys(shapeMap).length)drawMap()
   else{if(!Z){redraw();content('focused','')}mode()}
   if(Z)focusZip(Z)
-  profile();if(push)history.pushState({},'','#'+ST+(Z?'/'+Z:''))
+  profile()
+  if(push){
+   const url=new URL(location.href)
+   if(url.searchParams.get('basis')==='grid'&&!isGrid(current()))url.searchParams.set('basis','parcels')
+   url.hash=ST+(Z?'/'+Z:'')
+   history.pushState({},'',url)
+  }
  }catch(e){message('This region did not finish loading. Check the connection and choose it again.');console.error(e)}
  finally{if(seq===run)$('loading').hidden=true}
 }
@@ -463,7 +484,7 @@ function init(){
  $('gaps').checked=showGaps
  $('gaps').onchange=()=>toggleGaps($('gaps').checked)
  if(!housing&&meta.estimates)get('./data/estimates/index.json').then(v=>{gapIndex=v;if(document.activeElement===$('query'))suggest()}).catch(()=>{})
- if(!housing&&meta.estimates)document.querySelector('.fine').textContent='Each parcel counts once. Dotted ZIP areas have no qualifying parcels and use equally weighted grid cells. These estimates stay separate from state and national totals. ZIP areas approximate postal ZIP codes. Results describe modeled access, not individual trips.'
+ if(!housing&&meta.estimates)document.querySelector('.fine').textContent='Each parcel counts once. Dotted ZIP areas display equally weighted grid cells, including retained estimates where requested. These estimates stay separate from state and national totals. ZIP areas approximate postal ZIP codes. Results describe modeled access, not individual trips.'
  addHelp(explain)
  $('metricHelp').onclick=()=>explain(3)
  document.addEventListener('click',e=>{
@@ -491,8 +512,8 @@ function init(){
   },message})
  $('useHousing').setAttribute('aria-pressed',String(housing))
  $('useParcels').setAttribute('aria-pressed',String(!housing))
- $('useHousing').onclick=()=>selectBasis(true)
- $('useParcels').onclick=()=>selectBasis(false)
+ $('useHousing').onclick=()=>selectBasis('housing')
+ $('useParcels').onclick=()=>selectBasis('parcels')
  if(options.get('destination')==='clinic')active='clinic'
  if(Object.hasOwn(keys,options.get('metric')))$('metric').value=options.get('metric')
  if(housing)document.querySelector('.fine').textContent='Each 2020 Census housing unit has equal weight. Drives start at a representative point in its Census block. Individual homes may be closer or farther away. ZIP areas approximate postal ZIP codes. Vacant units are included.'
@@ -603,7 +624,7 @@ ready.catch(e=>{message('Data could not load. Reload this page to retry.');$('lo
 if(location.pathname==='/'&&[window.toolManager,document.modelContext,navigator.modelContext].some(m=>typeof m?.registerTool==='function')){
   const loaded=ready.then(()=>import('./research.js')).then(({mountResearch})=>mountResearch({
    meta,states,get,navigate,places:async()=>{await loadPlaces();return places},
-   view:()=>({state:ST,zip:Z,basis:housing?'housing':'parcels',metric:$('metric').value,
+   view:()=>({state:ST,zip:Z,basis:isGrid(current())?'grid':housing?'housing':'parcels',metric:$('metric').value,
     destination:active,clinics:$('showclinics').checked,gaps:showGaps}),
    filters:({metric,destination,clinics})=>{
     if(metric)$('metric').value=metric

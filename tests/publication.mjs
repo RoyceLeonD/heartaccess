@@ -5,6 +5,7 @@ import {join} from 'node:path'
 import {gunzipSync} from 'node:zlib'
 import {mountResearch} from '../site/research.js'
 import worker from '../site/_worker.js'
+import {retainedGrids} from './retained-grid-data.mjs'
 
 const root=process.argv[2]||'build/site'
 const read=path=>readFileSync(join(root,path),'utf8')
@@ -57,6 +58,7 @@ for(const st of Object.keys(states).sort()){
 }
 assert.deepEqual(locs('sitemap.xml'),expected.map(path=>origin+path))
 assert.equal(count,catalog.geography.state_zip_count)
+if (meta.estimates) retainedGrids(root)
 const tools={}
 await mountResearch({meta,states},{toolManager:{registerTool(t){tools[t.name]=t}}})
 assert.deepEqual(Object.keys(tools).sort(),catalog.webmcp.tools.sort())

@@ -23,7 +23,7 @@ Use the CSV files directly from the repository. Each ZIP directory contains nine
 | --- | --- | --- |
 | How do covered residential parcels compare? | [Parcel summaries](datasets/access/parcels/2026.12.23/) | One qualifying parcel record |
 | How does access vary across states on a common basis? | [Housing summaries](datasets/access/housing/2026.12.23/) | One 2020 housing unit, including vacant units |
-| Where are there no qualifying parcels? | [ZIP gap estimates](datasets/access/grid/2026.12.23/) | One sampled cell in a state and ZCTA with no parcels |
+| Where are there no qualifying parcels? | [ZIP gap estimates](datasets/access/grid/2026.12.23/) | One sampled cell from an original gap, retained as parcel coverage expands |
 | Which publisher contributed these records? | [Sources and filters](datasets/parcels/sources/2026.12.23/) | A source identified by source_id |
 | How complete is local coverage? | [County coverage](datasets/parcels/coverage/2026.12.23/) | A county or equivalent |
 
@@ -58,11 +58,21 @@ python3 scripts/package.py
 (cd build/release && sha256sum --check SHA256SUMS)
 ```
 
-## Publish from GitHub Actions
+## Verify and publish from GitHub Actions
 
-The repository is public for reading. Only **@RoyceLeonD** can update `main` or run these Actions jobs. Owner pushes to `main` run **Verify HeartAccess** automatically. Pull requests do not start verification. Both workflows check the original actor’s account ID, the user starting a rerun, the repository ID and the branch before jobs can run. The publishing jobs repeat these checks before accessing credentials.
+Open a same-repository pull request to `main` as **@RoyceLeonD**. [Verify HeartAccess](.github/workflows/verify.yml) tests the proposed merge on open, update, reopen and ready for review. It checks both parents and rejects stale heads and bases. The owner and repository checks also apply to reruns. Candidate runs use read-only permissions, never use deployment credentials and do not upload a release artifact.
 
-A successful run retains the tested atlas ZIP and its checksum in the **heartaccess-static** artifact for 14 days. Publication requires a separate manual run of [Publish HeartAccess](https://github.com/RoyceLeonD/heartaccess/actions/workflows/publish.yml) on main. Select **Run workflow** and choose a destination.
+Before merging, confirm the successful **verify** job for the current PR head and base, including both Playwright steps and the final freshness check. If `main` advances, update the branch and retest. A skipped job does not count. The desktop and mobile tests run against the extracted, checksummed ZIP. The retained-grid test always exercises a simulated overlap. It also checks every real overlap profile and opens a sampled overlap on both screen sizes when present. Look for `PASS retained grid real` in the logs on a release with sampled overlaps.
+
+For a local browser run after packaging, use the Playwright setup in the workflow, then run
+
+```sh
+HEARTACCESS_TEST_SITE=build/site bash scripts/browser-tests.sh smoke atlas research-browser retained-grid
+```
+
+After merging, the owner push builds and verifies the exact `main` commit. Its **heartaccess-static** artifact contains the atlas ZIP and SHA-256 file for 14 days. For automated promotion, the release process pins the successful main push's `commit`, `run_id` and archive `sha256` in a separate `.github/heartaccess-release.json` PR. An owner merge of that pin triggers [Publish HeartAccess](.github/workflows/publish.yml) for Pages and GitHub Releases. A normal merge does not deploy.
+
+For a manual run on `main`, select **Run workflow** and choose a destination.
 
 | Destination | Effect after verification |
 | --- | --- |
@@ -70,6 +80,7 @@ A successful run retains the tested atlas ZIP and its checksum in the **heartacc
 | `preview` | Upload the tested site to the preview branch of the heartaccess Pages project. |
 | `production` | Publish the tested site to the main branch of that project. |
 | `github-release` | Create a GitHub release with the static ZIP and SHA-256 file, tagged with the snapshot date and short commit ID. |
+| `full-release` | Publish the same verified archive to Pages and GitHub Releases. |
 
 Pages uses the repository secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` with Pages Edit permission. The release job uses the built-in GitHub token. The [publication workflow](.github/workflows/publish.yml) keeps the directory of research files outside all web artifacts. See [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) and [running a workflow manually](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
 

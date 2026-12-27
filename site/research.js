@@ -47,7 +47,7 @@ export function mountResearch({meta,states,get,places,view,navigate,filters},hos
  const dataset=b=>b==='housing'?'data/housing/':b==='grid'?'data/estimates/':'data/'
  const publicUrl=({state,zip})=>state==='US'?root:root+'states/'+state+(zip?'/'+zip:'')
  const map=({state,zip,basis,metric,destination,gaps})=>{
-  const params=new URLSearchParams({basis:basis==='grid'?'parcels':basis})
+  const params=new URLSearchParams({basis})
   if(metric)params.set('metric',metric)
   if(destination)params.set('destination',destination)
   if(basis==='parcels'&&gaps===false)params.set('gaps','off')

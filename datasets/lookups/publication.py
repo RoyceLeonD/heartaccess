@@ -35,8 +35,8 @@ def grid_notes(meta):
     if not meta.get('estimates'):
         return '<p>This snapshot contains no grid layer.</p>'
     g = meta['estimates']
-    return f"""<h3>Where a parcel estimate is missing</h3>
-    <p>Only the {g['state_zip_gaps']:,} state and ZIP combinations with zero qualifying parcels can receive a grid estimate. A parcel with a failed route still counts as a parcel. The grid leaves housing, state and national results unchanged.</p>
+    return f"""<h3>ZIP grid estimates</h3>
+    <p>The parcel map uses the grid for {g['state_zip_gaps']:,} state and ZIP combinations without qualifying parcels. A parcel with a failed route still counts as a parcel. Where coverage expands, the map shows parcels first and keeps the original grid available separately. Grid cells never enter housing, state or national totals.</p>
     <p>Project block points with housing to EPSG 6933 and divide each coordinate by 1,000 meters, rounding down. In each occupied cell within the state and ZIP area, take the block point nearest the cell center, breaking ties by block ID. Choose before checking routes. Each selected cell contributes one vote, regardless of the number of homes.</p>
     <p>Of {g['sample_cells']:,} sampled cells, {g['accredited_routes']:,} had both drives. We flag areas with one to four paired drives and areas with positive paired coverage below half. Both cautions can apply. In <a href="./?basis=parcels#TX/77833">Brenham, TX 77833</a>, 352 cells represent 820 block points. Only 202 cells have both drives. <a href="./data/estimates/method.json">Grid settings and counts</a></p>"""
 

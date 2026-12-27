@@ -6,7 +6,7 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from datasets.access.service import check_row, convert, reconcile
+from datasets.access.service import check_row, check_grid_coverage, convert, reconcile
 from datasets.clinics.service import eligible
 from datasets.lookups.publication import ARCHIVE, publish
 from datasets.lookups.repository import ROOT, SHAPES, SITE, BASES, files, inventory, table, write_csv, zip_files
@@ -48,7 +48,7 @@ def assemble(version, root):
     clinics = eligible(table(dest/'clinics.csv'),meta)
     dump(dest/'clinics.json',clinics)
     clinic_ids = {r['clinic_id']:r for r in clinics}
-    covered=set()
+    parcel_counts={}
     for basis,prefix in BASES.items():
         if basis=='grid' and not grid:
             continue
@@ -62,11 +62,16 @@ def assemble(version, root):
             seen.add((st,z))
             by_state[st].append(row)
         if basis=='parcels':
-            covered = {k for k in seen if k[1]}
+            parcel_counts = {(r['state'],r['zcta']):r['records'] for r in records if r['zcta'] and r['records']}
         if basis=='grid':
-            check(seen==locations-covered,'A ZIP estimate is missing or overlaps parcels')
-            check(sum(r['sample_cells'] for r in records)==manifest['counts']['grid_cells'],'Grid sample mismatch')
-            dump(data/'index.json',{st:{r['zcta']:r['estimate_status'] for r in rows}
+            fallback = check_grid_coverage(locations,parcel_counts,records)
+            estimates = meta['estimates']
+            check(len(fallback)==estimates['state_zip_gaps'], 'Grid gap count mismatch')
+            check(len(seen)-len(fallback)==estimates.get('retained_overlap_state_zip_areas',0),
+                  'Retained grid count mismatch')
+            check(sum(r['sample_cells'] for r in records)==manifest['counts']['grid_cells']==estimates['sample_cells'],
+                  'Grid sample mismatch')
+            dump(data/'index.json',{st:{r['zcta']:r['estimate_status'] for r in rows if (st,r['zcta']) in fallback}
                                     for st,rows in sorted(by_state.items())})
         else:
             national, = [convert(r) for r in table(data/'national.csv')]
