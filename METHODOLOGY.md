@@ -35,7 +35,7 @@ Where usable identifiers exist, the standard deduplication rule retains the lowe
 
 ## Where the map estimates a gap
 
-Only a state and ZCTA combination with zero qualifying parcels can receive a grid estimate. A parcel with a missing route still counts as a parcel. When the next release adds that area's first parcel, the grid row drops out.
+The grid originally sampled state and ZCTA combinations without qualifying parcels. A parcel with a missing route still counts as a parcel. When coverage expands, the parcel map shows the parcel result first. The original grid stays available separately through **View retained grid estimate**. The gap index includes only areas that still lack parcels. Grid cells never enter parcel or housing totals.
 
 1. Link blocks with housing to the [Census block and ZCTA relationship file](https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tabblock20_natl.txt). Keep eligible gaps.
 2. Project block points to EPSG 6933. Divide each projected coordinate by 1,000 meters and round down to select the cell.

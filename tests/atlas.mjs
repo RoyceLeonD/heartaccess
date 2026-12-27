@@ -71,7 +71,11 @@ try {
   await page.keyboard.press('Escape')
   const meta=await (await page.request.get(new URL('data/manifest.json',base).href)).json()
   if(meta.estimates){
+    // This reference grid must survive even if a later release adds parcels here.
+    const texas=await (await page.request.get(new URL('data/zip/TX.json',base).href)).json()
+    const records=texas.find(r=>r.zcta==='77833')?.records ?? 0
     await page.goto(new URL('?basis=parcels#TX/77833',base).href)
+    if(records)await page.getByRole('button',{name:'View retained grid estimate'}).click()
     await page.locator('.sampleNote').filter({hasText:'352'}).waitFor()
     await page.locator('#export').click()
     const [download]=await Promise.all([page.waitForEvent('download'),page.locator('[data-file=json]').click()])
@@ -79,7 +83,7 @@ try {
     assert.equal(row.zcta,'77833')
     assert.equal(row.basis,'equal_area_grid')
     assert.equal(row.snapshot_version,meta.version)
-    assert.equal(row.parcel_records,0)
+    assert.equal(row.parcel_records,records)
     assert.equal(row.sample_cells,352)
     assert.equal(row.accredited_routes,202)
     assert.equal(row.median_clinic_minutes,59.23)

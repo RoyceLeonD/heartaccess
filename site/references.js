@@ -8,7 +8,7 @@ const layerName={housing:'2020 Census housing units',parcel:'Residential parcels
 const singular={housing:'housing units',parcel:'parcel records',grid:'sampled cells'}
 export function mapLink({st,z,basis,gaps,metric,active}){
   const url=new URL(site)
-  url.searchParams.set('basis',basis==='housing'?'housing':'parcels')
+  url.searchParams.set('basis',basis==='grid'?'grid':basis==='housing'?'housing':'parcels')
   url.searchParams.set('destination',active)
   url.searchParams.set('metric',metric)
   if(basis!=='housing'&&!gaps) url.searchParams.set('gaps','off')

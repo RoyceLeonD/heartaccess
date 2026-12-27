@@ -113,6 +113,6 @@ test('citations distinguish missing route shares, empty areas, zero and grid rel
   const grid=citations({...context,basis:'grid',gaps:true,row:{sample_cells:12,accredited_routes:3,median_extra_minutes:0}})
   assert.match(grid.page.plain,/0 min\. 3 of 12 sampled cells with both drives/)
   assert.match(grid.page.plain,/Fewer than five paired routes\. Paired coverage below 50%/)
-  assert.match(grid.page.url,/basis=parcels/)
+  assert.match(grid.page.url,/basis=grid/)
   assert.doesNotMatch(grid.page.url,/gaps=off/)
 })

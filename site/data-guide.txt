@@ -7,8 +7,9 @@ Start with housing/states.csv to compare the 50 states and Washington, D.C.
 Choose one layer at a time. Housing counts include vacant units. Each block drive
 is repeated according to its housing count. The top-level national, state, county
 and ZIP tables instead count qualifying residential parcel records. If included,
-estimates/zip_areas.csv reports equally weighted grid cells only for state and
-ZIP combinations with no qualifying parcel records.
+estimates/zip_areas.csv reports equally weighted grid cells for original gaps.
+A positive parcel_records value identifies a grid retained alongside newer
+parcel coverage. Keep the two results separate. The gap index excludes overlaps.
 
 Keep ZCTAs (five characters), FIPS codes and other identifiers as text. Use
 state and zcta together. Files with no assigned ZCTA can contain a blank code.

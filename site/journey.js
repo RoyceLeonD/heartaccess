@@ -42,7 +42,7 @@ function introduction(r, kind, n) {
   if (!n) return kind === 'housing'
     ? 'This area has no assigned housing units in the Census layer. Try a nearby ZIP area or check for parcel coverage.'
     : 'This area has no qualifying records in the current layer. Check the Census housing layer for a separate estimate.'
-  if (kind === 'grid') return `No parcels qualified in this state’s part of the ZIP area. From ${fmt(r.source_blocks)} Census blocks with housing, we chose the block point nearest the center of each occupied 1 km² cell. Each cell counts once.`
+  if (kind === 'grid') return `${r.parcel_records?'This grid predates parcel coverage in this area.':'No parcels qualified in this state’s part of the ZIP area.'} From ${fmt(r.source_blocks)} Census blocks with housing, we chose the block point nearest the center of each occupied 1 km² cell. Each cell counts once.`
   if (kind === 'housing') return `We start at one point in each of ${fmt(r.blocks_with_housing)} Census blocks with housing. Its drive counts once for every housing unit in that block, including vacant units.`
   const matches = r.building_screen ? ` ${fmt(r.building_screen)} qualified through a mapped residential building.` : ''
   return `We check local property records for residential use, remove duplicates and check each parcel against geographic boundaries. Each qualifying parcel counts once.${matches}`

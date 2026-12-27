@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id)
 
 const topics = {
-  grid: ['ZIP estimates', 0, 'Only areas with zero qualifying parcels in the selected state can receive a grid estimate. State and national summaries exclude these cells.'],
+  grid: ['ZIP estimates', 0, 'The grid fills gaps in parcel coverage. When parcels are added, you can still open the original grid separately. State and national summaries exclude these cells.'],
   median: ['Median drive', 1, 'Half of the successful drives are at or below the median and half are at or above it. Miles follow the fastest route.'],
   sites: ['Any ACHA site', 1, 'The fastest drive to an eligible main or satellite location in the saved ACHA directory. This group includes accredited sites.'],
   accredited: ['Accredited center', 1, 'Only individually accredited locations count here. Other locations of the same program may have a different status.'],
@@ -99,7 +99,7 @@ export async function showTrace({a,st,z,meta,housing,openDialog,anchor,fmt,clean
   const total = (grid ? a.sample_cells : a?.records) ?? 0
   const cen = list('housing/sources.csv','Census block files')+' · '+anchor('https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_tabblock20_natl.txt','Block to ZIP crosswalk')
   const origin = grid
-    ? `This ZIP area has no qualifying parcel records in ${clean(st)}. We selected ${fmt(total)} equally weighted cells from ${fmt(a.source_blocks)} Census blocks with housing. ${cen} · ${anchor('./data/estimates/method.json','Grid calculation')}`
+    ? `${a.parcel_records?'The original grid remains available alongside parcel results.':'This ZIP area has no qualifying parcel records in '+clean(st)+'.'} We selected ${fmt(total)} equally weighted cells from ${fmt(a.source_blocks)} Census blocks with housing. ${cen} · ${anchor('./data/estimates/method.json','Grid calculation')}`
     : housing
       ? `${fmt(total)} housing units across ${fmt(a?.blocks_with_housing??0)} blocks with housing. The count includes vacant units. ${cen}`
       : `${fmt(total)} parcels passed the residential filters. ${a?.building_screen ? fmt(a.building_screen)+' qualified through mapped residential buildings. ' : ''}${st==='US' ? 'Select a state or ZIP area to inspect its publishers. ' : ''}${list('sources.csv','Publisher register')} · ${list('selection.csv','Exact filters')}`

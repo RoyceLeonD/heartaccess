@@ -1,5 +1,8 @@
 name: Verify HeartAccess
 on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
     paths-ignore: [.github/heartaccess-release.json]
@@ -24,8 +27,11 @@ jobs:
       github.repository_owner_id == '24839871' &&
       github.actor_id == github.repository_owner_id &&
       github.triggering_actor == github.repository_owner &&
-      github.ref == 'refs/heads/main' &&
-      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+      ((github.event_name == 'pull_request' && github.base_ref == 'main' &&
+        github.event.pull_request.head.repo.id == github.event.repository.id &&
+        github.event.pull_request.user.id == github.event.repository.owner.id) ||
+       (github.ref == 'refs/heads/main' &&
+        (github.event_name == 'push' || github.event_name == 'workflow_dispatch')))
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     outputs:
@@ -53,6 +59,18 @@ jobs:
         if: '!steps.previous.outputs.id'
         with:
           persist-credentials: false
+          fetch-depth: 2
+      - name: Confirm the candidate merge and both parents
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^1)" = "$BASE_SHA"
+          test "$(git rev-parse HEAD^2)" = "$HEAD_SHA"
+          echo "Testing merge $GITHUB_SHA of $HEAD_SHA into $BASE_SHA"
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         if: '!steps.previous.outputs.id'
         with:
@@ -63,21 +81,34 @@ jobs:
           python3 -m compileall -q datasets services scripts
           make verify routing build
           python3 scripts/package.py
-      - name: Exercise the guide on desktop and mobile
+          (cd build/release && sha256sum --check SHA256SUMS)
+          unzip -q 'build/release/HeartAccess-*.zip' -d build/test-site
+      - name: Install Playwright and Chromium
         if: '!steps.previous.outputs.id'
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1
           npx playwright install --only-shell chromium
           node -e "require('playwright').chromium.launch().then(b => b.close())" || npx playwright install-deps chromium
-          python3 -m http.server 8000 --bind 127.0.0.1 --directory build/site >build/http.log 2>&1 &
-          server=$!
-          trap 'kill "$server"' EXIT
-          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8000/ -o /dev/null
-          node tests/smoke.mjs http://127.0.0.1:8000/
-          node tests/atlas.mjs http://127.0.0.1:8000/
-          node tests/research-browser.mjs http://127.0.0.1:8000/
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      - name: Desktop and mobile Playwright, atlas and WebMCP
         if: '!steps.previous.outputs.id'
+        run: bash scripts/browser-tests.sh smoke atlas research-browser
+      - name: Retained-grid regression on desktop and mobile
+        if: '!steps.previous.outputs.id'
+        run: bash scripts/browser-tests.sh retained-grid
+      - name: Reject a stale candidate
+        if: github.event_name == 'pull_request'
+        env:
+          PR: ${{ github.event.number }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          refs=$(git ls-remote origin refs/heads/main "refs/pull/$PR/head")
+          test "$(awk '$2 == "refs/heads/main" {print $1}' <<<"$refs")" = "$BASE_SHA"
+          test "$(awk -v ref="refs/pull/$PR/head" '$2 == ref {print $1}' <<<"$refs")" = "$HEAD_SHA"
+          echo "Passed PR #$PR at $HEAD_SHA against main $BASE_SHA (merge $GITHUB_SHA)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: github.event_name != 'pull_request' && !steps.previous.outputs.id
         with:
           name: heartaccess-static
           path: build/release/

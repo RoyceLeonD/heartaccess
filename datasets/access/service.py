@@ -32,7 +32,7 @@ def check_row(row, basis, refs, clinics):
     if basis=='housing':
         check(n==row['housing_units'] and 0<row['blocks_with_housing']<=n, key)
     if basis=='grid':
-        check(row['parcel_records']==0 and n<=row['source_blocks'],key)
+        check(isinstance(row['parcel_records'],int) and row['parcel_records']>=0 and n<=row['source_blocks'],key)
         check(row['few_paired_routes']==int(0<b<5) and row['low_paired_coverage']==int(0<2*b<n), key)
     for name,count in [('clinic',a),('accredited',b)]:
         cid = row['top_'+name+'_id']
@@ -47,6 +47,19 @@ def check_row(row, basis, refs, clinics):
     extra=row['median_extra_minutes']
     check((extra is not None and extra>=0) if b else extra is None, (key,extra))
     return key
+
+
+def check_grid_coverage(locations, parcels, rows):
+    """Return the fallback index after reconciling overlaps with the parcel layer."""
+    seen = set()
+    for row in rows:
+        key = (row['state'],row['zcta'])
+        check(key in locations and key not in seen, (key,'duplicate or invalid grid geography'))
+        check(row['parcel_records']==parcels.get(key,0), (key,'grid parcel count mismatch'))
+        seen.add(key)
+    fallback = set(locations) - parcels.keys()
+    check(fallback <= seen, 'A ZIP estimate is missing')
+    return fallback
 
 
 def reconcile(total, parts):

@@ -82,7 +82,7 @@ def card(row, layer, st, anchor):
     title, unit, prefix, basis = {
         'housing': ('2020 Census housing', 'housing units', 'housing/', 'housing'),
         'parcel': ('Residential parcels', 'covered parcel records', '', 'parcels'),
-        'grid': ('Grid estimate', 'sampled cells', 'estimates/', 'parcels')
+        'grid': ('Grid estimate', 'sampled cells', 'estimates/', 'grid')
     }[layer]
     if not row:
         return f'<article><h2>{title}</h2><p>No qualifying {unit} in this area.</p></article>'
@@ -99,7 +99,7 @@ def card(row, layer, st, anchor):
     if row.get('area_count'):
         cautions.append(f"{value(row['covered_areas'])} of {value(row['area_count'])} ZIP areas represented.")
     if layer == 'grid':
-        cautions.append('No qualifying parcels. Sampled cells have equal weight and do not contribute to state totals.')
+        cautions.append(('Retained alongside parcel observations. ' if row.get('parcel_records') else 'No qualifying parcels. ') + 'Sampled cells have equal weight and do not contribute to state totals.')
         if row.get('few_paired_routes'):
             cautions.append('Fewer than five paired routes.')
         if row.get('low_paired_coverage'):
@@ -135,7 +135,7 @@ def profile(meta, st, state, z, housing, parcels, grid=None, directory=''):
 <p class="tag">Adult congenital heart care · {escape(meta['snapshot'])}</p>
 <div class="row"><h1>{escape(title)}</h1><a class="cta" href="/?basis={basis}#{anchor}">Explore on map →</a></div>{label}
 <p>Compare modeled drives to any eligible ACHA site and to an individually accredited center.</p>
-<div class="pair">{card(housing, 'housing', st, anchor)}{card(grid or parcels, 'grid' if grid else 'parcel', st, anchor)}</div>
+<div class="pair">{card(housing, 'housing', st, anchor)}{card(parcels, 'parcel', st, anchor) if parcels or not grid else ''}{card(grid, 'grid', st, anchor) if grid else ''}</div>
 <h2>How to read these results</h2>
 <p>Medians and the share over 60 minutes use only records with a route to that destination.
 N/A means unavailable. Travel times assume uncongested roads and describe areas, not individual trips.</p>
