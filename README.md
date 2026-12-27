@@ -4,9 +4,9 @@
 
 How much longer would the drive to adult congenital heart care be if the destination had to be individually accredited? HeartAccess compares the fastest modeled drive to any eligible site in the Adult Congenital Heart Association directory with the fastest drive to an accredited location.
 
-[Open HeartAccess](https://heartaccess.org/) · **December 23, 2026** · [Release manifest](releases/2026.12.23/manifest.json) · [Methods and limitations](METHODOLOGY.md) · [Citation](CITATION.cff)
+[Open HeartAccess](https://heartaccess.org/) · **December 26, 2026** · [Release manifest](releases/2026.12.26/manifest.json) · [Methods and limitations](METHODOLOGY.md) · [Citation](CITATION.cff)
 
-The default Census housing layer represents 140,498,736 housing units. Both drives were available for 127,823,395 of them, with a median additional drive of **12.63 minutes**. The separate residential parcel layer has 63,118,498 pairs among 64,373,071 covered records and a median additional drive of 13.68 minutes. Coverage varies by county. This independent study describes geographic access. It cannot establish how many patients need care or whether a clinic can see them.
+The default Census housing layer represents 140,498,736 housing units. Both drives were available for 127,823,395 of them, with a median additional drive of **12.63 minutes**. The separate residential parcel layer has 63,246,855 pairs among 64,501,483 covered records and a median additional drive of 13.63 minutes. Coverage varies by county. This independent study describes geographic access. It cannot establish how many patients need care or whether a clinic can see them.
 
 ## Explore a result
 
@@ -21,18 +21,18 @@ Use the CSV files directly from the repository. Each ZIP directory contains nine
 
 | Question | Table | Each observation represents |
 | --- | --- | --- |
-| How do covered residential parcels compare? | [Parcel summaries](datasets/access/parcels/2026.12.23/) | One qualifying parcel record |
-| How does access vary across states on a common basis? | [Housing summaries](datasets/access/housing/2026.12.23/) | One 2020 housing unit, including vacant units |
-| Where are there no qualifying parcels? | [ZIP gap estimates](datasets/access/grid/2026.12.23/) | One sampled cell from an original gap, retained as parcel coverage expands |
-| Which publisher contributed these records? | [Sources and filters](datasets/parcels/sources/2026.12.23/) | A source identified by source_id |
-| How complete is local coverage? | [County coverage](datasets/parcels/coverage/2026.12.23/) | A county or equivalent |
+| How do covered residential parcels compare? | [Parcel summaries](datasets/access/parcels/2026.12.26/) | One qualifying parcel record |
+| How does access vary across states on a common basis? | [Housing summaries](datasets/access/housing/2026.12.26/) | One 2020 housing unit, including vacant units |
+| Where are grid samples available? | [ZIP gap estimates](datasets/access/grid/2026.12.26/) | One sampled cell from an original gap, retained as parcel coverage expands |
+| Which publisher contributed these records? | [Sources and filters](datasets/parcels/sources/2026.12.26/) | A source identified by source_id |
+| How complete is local coverage? | [County coverage](datasets/parcels/coverage/2026.12.26/) | A county or equivalent |
 
 Run this DuckDB query from the repository root.
 
 ```sql
 SELECT state, zcta, records, accredited_routes AS paired,
        median_clinic_minutes, median_accredited_minutes, median_extra_minutes
-FROM read_csv('datasets/access/parcels/2026.12.23/zip/*.csv',
+FROM read_csv('datasets/access/parcels/2026.12.26/zip/*.csv',
               types = {'zcta': 'VARCHAR'})
 WHERE state = 'VA' AND zcta = '22003';
 ```
@@ -89,6 +89,6 @@ Pages uses the repository secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TO
 - [datasets](datasets/) owns the source registers, versioned tables, dataset-specific code and map inputs. [services](services/) contains geography, routing, statistics and validation.
 - [site](site/) contains the reader interface and [guide design](site/CINETIC.md). [tests](tests/) exercises the data contracts, map, controls and exports.
 - [releases/active](releases/active) selects a snapshot. A presentation change can reuse its data ID. To change data, freeze a new dated set, check the source terms, run the validation suite and update the pointer and citation together. Reverting that change restores the earlier input set.
-- [Research catalog](releases/2026.12.23/research.json) records keys, counts and hashes for all 1,213 Parquet files and six separately stored ZIPs. The static build uses aggregate inputs only.
+- [Research catalog](releases/2026.12.26/research.json) records keys, counts and hashes for all 1,215 Parquet files in six private baseline archives and one private San Francisco update. The static build uses aggregate inputs only.
 
-When citing a result, include the [study citation](CITATION.cff), commit or release tag, data date, area, layer, measure and number of successful drives. [Credits and terms](datasets/parcels/sources/2026.12.23/credits.csv) vary by publisher.
+When citing a result, include the [study citation](CITATION.cff), commit or release tag, data date, area, layer, measure and number of successful drives. [Credits and terms](datasets/parcels/sources/2026.12.26/credits.csv) vary by publisher.

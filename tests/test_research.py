@@ -15,6 +15,7 @@ class ResearchCatalog(unittest.TestCase):
 
     def test_research_shards(self):
         self.assertEqual(verify('2026.12.23'), 1213)
+        self.assertEqual(verify('2026.12.26'), 1215)
 
     def test_duckdb_joins(self):
         # DuckDB resolves each read_parquet as the same table name without aliases.
