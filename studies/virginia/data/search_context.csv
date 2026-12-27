@@ -1,0 +1,3 @@
+region,query,index,units,window,snapshot,source
+Delaware,cardiologist near me,100,"indexed state interest, U.S. comparison, 0-100",rolling five years,2026-12-26,https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=cardiologist%20near%20me
+Virginia,cardiologist near me,66,"indexed state interest, U.S. comparison, 0-100",rolling five years,2026-12-26,https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=cardiologist%20near%20me

@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="550.8pt" viewBox="0 0 864 550.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T00:18:17.043302</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 550.8
+L 864 550.8
+L 864 0
+L 0 0
+z
+" style="fill: #fcfbf6"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 44.928 50.1228
+L 819.072 50.1228
+" style="fill: none; stroke: #142f41; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 263.305964 198.288
+L 560.142982 198.288
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 263.305964 198.288
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <defs>
+    <path id="m8e0431947d" d="M 0 3.5
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874
+C 3.131218 1.81853 3.5 0.928211 3.5 0
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874
+C -1.81853 3.131218 -0.928211 3.5 0 3.5
+z
+" style="stroke: #fcfbf6; stroke-width: 0.6"/>
+   </defs>
+   <g>
+    <use xlink:href="#m8e0431947d" x="263.305964" y="198.288" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_4">
+   <path d="M 560.142982 198.288
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <defs>
+    <path id="mb4b046aa64" d="M -0 4.949747
+L 4.949747 0
+L 0 -4.949747
+L -4.949747 -0
+z
+" style="stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </defs>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="560.142982" y="198.288" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_5">
+   <path d="M 266.902036 223.6248
+L 428.295927 223.6248
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 266.902036 223.6248
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="266.902036" y="223.6248" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_7">
+   <path d="M 428.295927 223.6248
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="428.295927" y="223.6248" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_8">
+   <path d="M 268.780582 248.9616
+L 278.602691 248.9616
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_9">
+   <path d="M 268.780582 248.9616
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="268.780582" y="248.9616" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_10">
+   <path d="M 278.602691 248.9616
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="278.602691" y="248.9616" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_11">
+   <path d="M 285.768 274.2984
+L 288.532145 274.2984
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_12">
+   <path d="M 285.768 274.2984
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="285.768" y="274.2984" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_13">
+   <path d="M 288.532145 274.2984
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="288.532145" y="274.2984" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_14">
+   <path d="M 44.928 294.1272
+L 819.072 294.1272
+" style="fill: none; stroke: #d5dfde"/>
+  </g>
+  <g id="line2d_15">
+   <path d="M 383.962255 312.8544
+L 411.603709 312.8544
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_16">
+   <path d="M 383.962255 312.8544
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="383.962255" y="312.8544" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_17">
+   <path d="M 411.603709 312.8544
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="411.603709" y="312.8544" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_18">
+   <path d="M 402.0768 338.1912
+L 572.299855 338.1912
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_19">
+   <path d="M 402.0768 338.1912
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="402.0768" y="338.1912" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_20">
+   <path d="M 572.299855 338.1912
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="572.299855" y="338.1912" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_21">
+   <path d="M 408.463855 363.528
+L 531.642764 363.528
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_22">
+   <path d="M 408.463855 363.528
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="408.463855" y="363.528" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_23">
+   <path d="M 531.642764 363.528
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="531.642764" y="363.528" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_24">
+   <path d="M 419.144727 388.8648
+L 597.418691 388.8648
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_25">
+   <path d="M 419.144727 388.8648
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="419.144727" y="388.8648" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_26">
+   <path d="M 597.418691 388.8648
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="597.418691" y="388.8648" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_27">
+   <path d="M 435.461236 414.2016
+L 457.923273 414.2016
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_28">
+   <path d="M 435.461236 414.2016
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="435.461236" y="414.2016" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_29">
+   <path d="M 457.923273 414.2016
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="457.923273" y="414.2016" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_30">
+   <path d="M 439.996582 439.5384
+L 523.9944 439.5384
+" style="fill: none; stroke: #b3c6ca; stroke-width: 2"/>
+  </g>
+  <g id="line2d_31">
+   <path d="M 439.996582 439.5384
+" style="fill: none; stroke: #046f68; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#m8e0431947d" x="439.996582" y="439.5384" style="fill: #046f68; stroke: #fcfbf6; stroke-width: 0.6"/>
+   </g>
+  </g>
+  <g id="line2d_32">
+   <path d="M 523.9944 439.5384
+" style="fill: none; stroke: #b34122; stroke-width: 1.5; stroke-linecap: square"/>
+   <g>
+    <use xlink:href="#mb4b046aa64" x="523.9944" y="439.5384" style="fill: #b34122; stroke: #fcfbf6; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+  </g>
+  <g id="line2d_33">
+   <path d="M 44.928 484.704
+L 819.072 484.704
+" style="fill: none; stroke: #d5dfde; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #046f68" x="44.928" y="34.430913" transform="rotate(-0 44.928 34.430913)">HeartAccess    /    VIRGINIA                                     TRAVEL TIMES</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d6572" x="819.072" y="34.154975" transform="rotate(-0 819.072 34.154975)">FIELD NOTES    /    03</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 25px; font-family: 'DejaVu Serif'; text-anchor: start; fill: #142f41" x="44.928" y="93.196303" transform="rotate(-0 44.928 93.196303)">The destination changes the trip</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="125.58885" transform="rotate(-0 44.928 125.58885)">Median minutes from routed housing units. The right column shows how much housing contributed.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="172.405775" transform="rotate(-0 44.928 172.405775)">AREA</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #046f68" x="255.744" y="172.405775" transform="rotate(-0 255.744 172.405775)">●  Listed clinic</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="411.264" y="172.405775" transform="rotate(-0 411.264 172.405775)">◆  Accredited site</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d6572" x="817.344" y="172.405775" transform="rotate(-0 817.344 172.405775)">ROUTED / HOUSING</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="201.047375" transform="rotate(-0 44.928 201.047375)">Urban</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="201.323312" transform="rotate(-0 103.68 201.323312)">Norfolk</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="252.937964" y="201.047375" transform="rotate(-0 252.937964 201.047375)">2.5</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="570.510982" y="201.047375" transform="rotate(-0 570.510982 201.047375)">186.9</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="201.323312" transform="rotate(-0 817.344 201.323312)">5,183 / 5,183</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="226.384175" transform="rotate(-0 44.928 226.384175)">Urban</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="226.660113" transform="rotate(-0 103.68 226.660113)">Richmond</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="256.534036" y="226.384175" transform="rotate(-0 256.534036 226.384175)">4.8</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="438.663927" y="226.384175" transform="rotate(-0 438.663927 226.384175)">105.0</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="226.660113" transform="rotate(-0 817.344 226.660113)">18,631 / 18,690</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="251.720975" transform="rotate(-0 44.928 251.720975)">Urban</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="251.953944" transform="rotate(-0 103.68 251.953944)">Arlington</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="258.412582" y="251.720975" transform="rotate(-0 258.412582 251.720975)">6.0</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="288.970691" y="251.720975" transform="rotate(-0 288.970691 251.720975)">12.1</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="251.996913" transform="rotate(-0 817.344 251.996913)">21,891 / 22,023</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="277.057775" transform="rotate(-0 44.928 277.057775)">Urban</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="277.333712" transform="rotate(-0 103.68 277.333712)">Alexandria</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="275.4" y="277.057775" transform="rotate(-0 275.4 277.057775)">16.5</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="298.900145" y="277.057775" transform="rotate(-0 298.900145 277.057775)">18.2</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="277.333712" transform="rotate(-0 817.344 277.333712)">21,352 / 21,357</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="315.613775" transform="rotate(-0 44.928 315.613775)">Rural</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="315.846744" transform="rotate(-0 103.68 315.846744)">Rileyville</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="373.594255" y="315.613775" transform="rotate(-0 373.594255 315.613775)">77.5</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="421.971709" y="315.613775" transform="rotate(-0 421.971709 315.613775)">94.7</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="315.889713" transform="rotate(-0 817.344 315.889713)">506 / 561</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="340.950575" transform="rotate(-0 44.928 340.950575)">Rural</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="341.140575" transform="rotate(-0 103.68 341.140575)">Monterey</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="391.7088" y="340.950575" transform="rotate(-0 391.7088 340.950575)">88.7</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="582.667855" y="340.950575" transform="rotate(-0 582.667855 340.950575)">194.4</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="341.226513" transform="rotate(-0 817.344 341.226513)">247 / 974</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="366.287375" transform="rotate(-0 44.928 366.287375)">Rural</text>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="366.563313" transform="rotate(-0 103.68 366.563313)">Jonesville</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="398.095855" y="366.287375" transform="rotate(-0 398.095855 366.287375)">92.7</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="542.010764" y="366.287375" transform="rotate(-0 542.010764 366.287375)">169.2</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="366.563313" transform="rotate(-0 817.344 366.563313)">1,954 / 3,004</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="391.624175" transform="rotate(-0 44.928 391.624175)">Rural</text>
+  </g>
+  <g id="text_45">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="391.857144" transform="rotate(-0 103.68 391.857144)">Warm Springs</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="408.776727" y="391.624175" transform="rotate(-0 408.776727 391.624175)">99.3</text>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="607.786691" y="391.624175" transform="rotate(-0 607.786691 391.624175)">210.1</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="391.900113" transform="rotate(-0 817.344 391.900113)">297 / 613</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="416.960975" transform="rotate(-0 44.928 416.960975)">Rural</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="417.236913" transform="rotate(-0 103.68 417.236913)">Independence</text>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="425.093236" y="416.960975" transform="rotate(-0 425.093236 416.960975)">109.5</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="468.291273" y="416.960975" transform="rotate(-0 468.291273 416.960975)">123.4</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="417.236913" transform="rotate(-0 817.344 417.236913)">1,424 / 2,401</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="442.297775" transform="rotate(-0 44.928 442.297775)">Rural</text>
+  </g>
+  <g id="text_55">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="103.68" y="442.573713" transform="rotate(-0 103.68 442.573713)">Damascus</text>
+  </g>
+  <g id="text_56">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #046f68" x="429.628582" y="442.297775" transform="rotate(-0 429.628582 442.297775)">112.3</text>
+  </g>
+  <g id="text_57">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="534.3624" y="442.297775" transform="rotate(-0 534.3624 442.297775)">164.4</text>
+  </g>
+  <g id="text_58">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142f41" x="817.344" y="442.573713" transform="rotate(-0 817.344 442.573713)">1,067 / 1,606</text>
+  </g>
+  <g id="text_59">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="44.928" y="506.741375" transform="rotate(-0 44.928 506.741375)">Listed locations include satellites. The second destination uses only the locations explicitly marked accredited by ACHA.</text>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="528.084606" transform="rotate(-0 44.928 528.084606)">Source   /   HeartAccess, December 23, 2026   •   Housing-weighted one-way minutes   •   Selected areas only</text>
+  </g>
+ </g>
+</svg>

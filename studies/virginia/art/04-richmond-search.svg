@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="550.8pt" viewBox="0 0 864 550.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-27T00:18:17.362872</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 550.8
+L 864 550.8
+L 864 0
+L 0 0
+z
+" style="fill: #fcfbf6"/>
+  </g>
+  <g id="line2d_1">
+   <path d="M 44.928 50.1228
+L 819.072 50.1228
+" style="fill: none; stroke: #142f41; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 44.928 300.7368
+L 402.624 300.7368
+" style="fill: none; stroke: #d5dfde; stroke-width: 0.8"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 44.928 376.1964
+L 402.624 376.1964
+" style="fill: none; stroke: #d5dfde; stroke-width: 0.8"/>
+  </g>
+  <g id="line2d_4">
+   <path d="M 445.824 300.7368
+L 803.52 300.7368
+" style="fill: none; stroke: #d5dfde; stroke-width: 0.8"/>
+  </g>
+  <g id="line2d_5">
+   <path d="M 445.824 376.1964
+L 803.52 376.1964
+" style="fill: none; stroke: #d5dfde; stroke-width: 0.8"/>
+  </g>
+  <g id="line2d_6">
+   <path d="M 44.928 484.704
+L 819.072 484.704
+" style="fill: none; stroke: #d5dfde; stroke-linecap: square"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #046f68" x="44.928" y="34.430913" transform="rotate(-0 44.928 34.430913)">HeartAccess    /    VIRGINIA                                     SEARCH VISIBILITY</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #4d6572" x="819.072" y="34.154975" transform="rotate(-0 819.072 34.154975)">FIELD NOTES    /    04</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 25px; font-family: 'DejaVu Serif'; text-anchor: start; fill: #142f41" x="44.928" y="93.196303" transform="rotate(-0 44.928 93.196303)">One location, two ways to ask</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="125.58885" transform="rotate(-0 44.928 125.58885)">Richmond 23220   /   First three Google Maps cards in one signed-in desktop session.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #046f68" x="44.928" y="181.166038" transform="rotate(-0 44.928 181.166038)">Cardiologist</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="206.280512" transform="rotate(-0 44.928 206.280512)">near Richmond, VA 23220</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="255.852512" transform="rotate(-0 44.928 255.852512)">01</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="81.216" y="256.081575" transform="rotate(-0 81.216 256.081575)">Bon Secours Cardiology</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="81.216" y="283.392513" transform="rotate(-0 81.216 283.392513)">1510 N 28th St</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="331.312113" transform="rotate(-0 44.928 331.312113)">02</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="81.216" y="331.541175" transform="rotate(-0 81.216 331.541175)">James River Cardiology - Richmond</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="81.216" y="358.852113" transform="rotate(-0 81.216 358.852113)">8006 Discovery Dr Ste 300</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="406.771713" transform="rotate(-0 44.928 406.771713)">03</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="81.216" y="407.000775" transform="rotate(-0 81.216 407.000775)">Virginia Cardiovascular Specialists</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="81.216" y="434.311713" transform="rotate(-0 81.216 434.311713)">7611 Forest Ave Ste 100</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #046f68" x="445.824" y="181.166038" transform="rotate(-0 445.824 181.166038)">Adult congenital heart disease clinic</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="445.824" y="206.280512" transform="rotate(-0 445.824 206.280512)">near Richmond, VA 23220</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="445.824" y="255.852512" transform="rotate(-0 445.824 255.852512)">01</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="482.112" y="256.081575" transform="rotate(-0 482.112 256.081575)">Bon Secours Cardiology</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="482.112" y="283.392513" transform="rotate(-0 482.112 283.392513)">7001 Forest Ave Suite 200</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="445.824" y="331.312113" transform="rotate(-0 445.824 331.312113)">02</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="482.112" y="331.58805" transform="rotate(-0 482.112 331.58805)">Chiwon Hahn, MD</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="482.112" y="358.852113" transform="rotate(-0 482.112 358.852113)">7611 Forest Ave Suite 250</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="445.824" y="406.771713" transform="rotate(-0 445.824 406.771713)">03</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="482.112" y="407.000775" transform="rotate(-0 482.112 407.000775)">Sangeeta Shah, MD</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b34122" x="482.112" y="434.311713" transform="rotate(-0 482.112 434.311713)">417 N 11th St</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="44.928" y="463.182375" transform="rotate(-0 44.928 463.182375)">417 N 11th St matches the listed VCU address. The result names a physician.</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #142f41" x="44.928" y="506.741375" transform="rotate(-0 44.928 506.741375)">The searches specified a place. Personalization, date and location can change results. A street match cannot confirm an appointment.</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4d6572" x="44.928" y="528.084606" transform="rotate(-0 44.928 528.084606)">Source   /   Google Maps, December 2026 session   •   ACHA directory snapshot, December 19, 2026   •   VCU Health</text>
+  </g>
+ </g>
+</svg>

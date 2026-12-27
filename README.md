@@ -8,6 +8,12 @@ How much longer would the drive to adult congenital heart care be if the destina
 
 The default Census housing layer represents 140,498,736 housing units. Both drives were available for 127,823,395 of them, with a median additional drive of **12.63 minutes**. The separate residential parcel layer has 63,246,855 pairs among 64,501,483 covered records and a median additional drive of 13.63 minutes. Coverage varies by county. This independent study describes geographic access. It cannot establish how many patients need care or whether a clinic can see them.
 
+## Virginia study
+
+[Research blog](https://heartaccess.org/blog) · [Rural and urban travel times](https://heartaccess.org/blog/virginia-heart-care) · [Download the study](https://heartaccess.org/blog/virginia-heart-care/study.zip) · [Notebooks, tables and source code](studies/virginia/) · [Editorial notes](studies/virginia/EDITORIAL.md)
+
+The December 27 article uses the December 23 atlas snapshot. The site build packages a fixed study edition alongside the current atlas. Visit the [privacy policy](https://heartaccess.org/privacy) for details on location searches.
+
 ## Explore a result
 
 1. Open [Annandale, Virginia 22003](https://heartaccess.org/?basis=housing&metric=extra#VA/22003). Choose **Trace the data** to see how 19,769 paired housing units yield a median difference of 17.85 minutes. The separate [parcel result](https://heartaccess.org/?basis=parcels&metric=extra#VA/22003) uses 16,530 paired drives and reports 17.63 minutes.
