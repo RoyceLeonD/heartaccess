@@ -1,5 +1,9 @@
 name: Submit published research to IndexNow
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/indexnow-urls.txt]
 permissions:
   contents: read
 jobs:

@@ -90,6 +90,12 @@ For a manual run on `main`, select **Run workflow** and choose a destination.
 
 Pages uses the repository secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` with Pages Edit permission. The release job uses the built-in GitHub token. The [publication workflow](.github/workflows/publish.yml) keeps the directory of research files outside all web artifacts. See [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) and [running a workflow manually](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
 
+## Notify search engines after publishing
+
+[Research RSS](https://heartaccess.org/blog/feed.xml) · [Sitemap index](https://heartaccess.org/sitemap.xml) · [Discovery catalog](https://heartaccess.org/ai-catalog.json)
+
+For IndexNow, list only new or changed canonical pages in [the submission file](.github/indexnow-urls.txt) after deployment. Review with `python3 scripts/indexnow.py`. An owner push to main that changes that file triggers the read-only [submission workflow](.github/workflows/indexnow.yml). It verifies the live ownership proof and canonical URLs before notifying IndexNow. An ordinary site release does not resubmit the list. The workflow can also be run manually. A successful response acknowledges receipt. Search engines decide when and whether to index each URL.
+
 ## Repository guide
 
 - [datasets](datasets/) owns the source registers, versioned tables, dataset-specific code and map inputs. [services](services/) contains geography, routing, statistics and validation.

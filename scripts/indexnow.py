@@ -1,6 +1,5 @@
 """Notify IndexNow only about the published study and its affected entry points."""
 import argparse
-import csv
 import json
 from pathlib import Path
 import re
@@ -16,13 +15,15 @@ KEY = (ROOT/'site/indexnow.txt').read_text().strip()
 def payload():
     if not re.fullmatch('[a-f0-9]{32}', KEY):
         raise ValueError('Invalid ownership key')
-    paths = ['', 'blog', 'blog/virginia-heart-care', 'methodology', 'privacy', 'states', 'states/VA']
-    with (ROOT/'studies/virginia/data/areas.csv').open() as stream:
-        for row in csv.DictReader(stream):
-            if not re.fullmatch('[0-9]{5}', row['zcta']):
-                raise ValueError('Invalid study geography')
-            paths.append('states/VA/' + row['zcta'])
-    return dict(host=HOST, key=KEY, keyLocation=BASE+KEY+'.txt', urlList=[BASE+p for p in paths])
+    urls = (ROOT/'.github/indexnow-urls.txt').read_text().splitlines()
+    if not 1 <= len(urls) <= 10000 or len(set(urls)) != len(urls):
+        raise ValueError('Use 1 to 10,000 distinct URLs')
+    for url in urls:
+        if not url.startswith(BASE) or not re.fullmatch(
+                r'(|methodology|privacy|blog(?:/[a-z0-9-]+)?|states(?:/[A-Z]{2}(?:/[0-9]{5})?)?)',
+                url[len(BASE):]):
+            raise ValueError('Only public HeartAccess pages may be submitted')
+    return dict(host=HOST, key=KEY, keyLocation=BASE+KEY+'.txt', urlList=urls)
 
 
 def fetch(url, data=None):
